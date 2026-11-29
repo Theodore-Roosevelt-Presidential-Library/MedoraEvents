@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-28",
+ "fetched": "2026-11-29",
  "events": [
   {
    "source": "runsignup",
@@ -250,7 +250,7 @@
    "all_day": true,
    "timezone": "America/Denver",
    "url": "https://runsignup.com/Race/MT/Sidney/SantaFunRun2016",
-   "description": "Bring your holiday cheer to Reynolds on December 6th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas Classic! There will be both a 5k course as well as a 1 mile route for families!\n\nRun as Santa himself, one of his many Elves, or maybe in an ugly sweater! The real Santa and Mrs. Claus will be there to kick off the run!\n\nA portion of the proceeds from the run benefit the local Christmas Coalition. The Richland County Christmas Coalition \"Gifts from the Heart\" event is an annual gift distribution to those in need in the community. Recipients are allowed to choose gifts for a child that resides full time in their home and under the age of 18. We have been incredibly grateful to donate over $1000 the last couple years!",
+   "description": "Bring your holiday cheer to Reynolds on December 5th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas Classic! There will be both a 5k course as well as a 1 mile route for families!\n\nRun as Santa himself, one of his many Elves, or maybe in an ugly sweater! The real Santa and Mrs. Claus will be there to kick off the run!\n\nA portion of the proceeds from the run benefit the local Christmas Coalition. The Richland County Christmas Coalition \"Gifts from the Heart\" event is an annual gift distribution to those in need in the community. Recipients are allowed to choose gifts for a child that resides full time in their home and under the age of 18. We have been incredibly grateful to donate over $1000 the last couple years!",
    "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-47582-1793930249.6251-0.bQ7tqj.png",
    "attendance": "in_person",
    "online_url": null,
@@ -286,7 +286,7 @@
     "runsignup_id": 40856
    },
    "id": "16d64f84c698e0e0",
-   "summary": "Bring your holiday cheer to Reynolds on December 6th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas…",
+   "summary": "Bring your holiday cheer to Reynolds on December 5th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas…",
    "source_name": "RunSignup (races near Medora)"
   }
  ]
