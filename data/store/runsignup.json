@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29",
+ "fetched": "2026-11-30",
  "events": [
   {
    "source": "runsignup",
@@ -118,7 +118,7 @@
    "registration_url": "https://runsignup.com/Race/ND/Medora/MAAHDAAHHEY100",
    "venue": {
     "name": null,
-    "address": "3389 Pool Drive",
+    "address": "3410 Chateau Road",
     "city": "Medora",
     "region": "ND",
     "postal_code": "58645",
@@ -166,7 +166,7 @@
    "registration_url": "https://runsignup.com/Race/ND/Medora/MAAHDAAHHEYTrailRun",
    "venue": {
     "name": null,
-    "address": "3389 Pool Drive",
+    "address": "3410 Chateau Road",
     "city": "Medora",
     "region": "ND",
     "postal_code": "58645",
