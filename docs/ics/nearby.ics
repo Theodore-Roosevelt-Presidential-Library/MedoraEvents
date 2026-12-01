@@ -11,132 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/nearby.ics
 BEGIN:VEVENT
-UID:374373ebccdbfa61@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261101T050000Z
-DTEND:20270115T070000Z
-SUMMARY:Deck the Hall | Christmas Tree Competition
-DESCRIPTION:In person · Paid\n\nGet ready to deck the halls and show off y
- our holiday creativity! Deck the Halls is a festive Christmas tree decorat
- ing competition where teams\, businesses\, organizations\, and community m
- embers can transform a Christmas…\n\nListed by Watford City events\n\nht
- tps://www.visitwatfordcity.com/Calendar/Details/4726/Deck-the-Hall-Christm
- as-Tree-Competition
-LOCATION:Watford City\, ND
-URL:https://www.visitwatfordcity.com/Calendar/Details/4726/Deck-the-Hall-Ch
- ristmas-Tree-Competition
-CATEGORIES:Watford City events,In person,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f63c5fde3f124db9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261130T170000Z
-DTEND:20261130T173000Z
-SUMMARY:Tiny Tots Storytime
-DESCRIPTION:In person\n\n20-30 minutes in length. Stories\, music and movem
- ent activities\, and finger plays for children ages 0 to 2. It is recommen
- ded that parents/guardians sit with their child/children during Storytime 
- in the Easy Book Room.\n\nListed by The Dickinson Press community calendar
- \n\nhttps://www.facebook.com/events/1625177648793263/1625177652126596/?act
- ive_tab=about
-LOCATION:Dickinson Area Public Library\, 139 3rd St W\, Dickinson\, ND
-URL:https://www.facebook.com/events/1625177648793263/1625177652126596/?acti
- ve_tab=about
-GEO:46.8819015473;-102.787194103
-CATEGORIES:The Dickinson Press community calendar,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:c783acb4d3b23f9e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261201T000000Z
-DTEND:20261201T020000Z
-SUMMARY:Dickinson State University Women's JV Basketball vs Dakota College 
- at Bottineau
-DESCRIPTION:In person\n\nDickinson State University Women's JV Basketball v
- s Dakota College at Bottineau Streaming Video: www.youtube.com…\n\nListe
- d by Dickinson State University\n\nhttps://dickinsonstate.edu/events/?trum
- baEmbed=view%3Devent%26eventid%3D210779008
-LOCATION:Scott Gymnasium\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D210779008
-GEO:46.87918;-102.78962
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:59c7ad006e368963@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261201T010000Z
-DTEND:20261201T020000Z
-SUMMARY:Adult Book Club: In a Dark\, Dark Wood
-DESCRIPTION:In person\n\nRead the book and come discuss it with other adult
- s. The next month’s selection will be announced at the monthly meeting. 
- IN ADULT FICTION\n\nListed by The Dickinson Press community calendar\n\nht
- tps://www.facebook.com/events/1683590573337921/
-LOCATION:Dickinson Area Public Library\, 139 3rd St W\, Dickinson\, ND
-URL:https://www.facebook.com/events/1683590573337921/
-GEO:46.8819015473;-102.787194103
-CATEGORIES:The Dickinson Press community calendar,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8b2a03d344509ac6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261201T010000Z
-DTEND:20261201T040000Z
-SUMMARY:Auditions Clue
-DESCRIPTION:In person\n\nAUDITION INFORMATION Monday\, November 30\, 2026 |
-  6:00–9:00 PM Location: Beck Auditorium\, Klinefelter Hall Callbacks: Tu
- esday\, December 1 | 6:00–9:00 PM Cast Announcement: Thursday\, December
-  3 SIGN UP FOR YOUR AUDITION…\n\nListed by Dickinson State University\n\
- nhttps://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D2
- 13554133
-LOCATION:Klinefelter Hall\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D213554133
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:422b1ed12565ad97@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261201T013000Z
-DTEND:20261201T023000Z
-SUMMARY:CAB Weekly Meetings
-DESCRIPTION:In person\n\nJoin the Campus Activities Board for our weekly me
- eting! We’ll plan upcoming events\, share ideas\, make decisions\, and w
- ork together to create fun and engaging experiences for the DSU community.
- \n\nListed by Dickinson State University\n\nhttps://dickinsonstate.edu/eve
- nts/?trumbaEmbed=view%3Devent%26eventid%3D206874604
-LOCATION:Student Center\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D206874604
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:02a6b029ea7379d3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261201T020000Z
-DTEND:20261201T040000Z
-SUMMARY:Dickinson State University Men's JV Basketball vs Dakota College at
-  Bottineau
-DESCRIPTION:In person\n\nDickinson State University Men's JV Basketball vs 
- Dakota College at Bottineau Streaming Video: www.youtube.com…\n\nListed 
- by Dickinson State University\n\nhttps://dickinsonstate.edu/events/?trumba
- Embed=view%3Devent%26eventid%3D207473539
-LOCATION:Scott Gymnasium\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D207473539
-GEO:46.87918;-102.78962
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:5aaa56f8047f0bb1@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261201T173000Z
 DTEND:20261201T180000Z
 SUMMARY:Pre-School Storytime
@@ -153,7 +29,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:678c64c9bf4bcdd0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261201T230000Z
 DTEND:20261202T000000Z
 SUMMARY:Craftivity: Snowy Blowy Snowglobes
@@ -169,7 +45,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c3fb1e676cdd3f06@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261201T230000Z
 DTEND:20261202T043000Z
 SUMMARY:Girls Basketball @ South Heart
@@ -183,7 +59,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:392d841e976a8c56@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261202T000000Z
 DTEND:20261202T020000Z
 SUMMARY:Santa Hotline
@@ -200,7 +76,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:67c44dcfd5ed33e0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261202T000000Z
 DTEND:20261202T020000Z
 SUMMARY:Calming Watercolor Workshop
@@ -218,7 +94,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:02f4862d93fb081c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261202T010000Z
 DTEND:20261202T040000Z
 SUMMARY:Auditions Clue: Call Backs
@@ -235,26 +111,8 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:11284d543f0e19f7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261202T003030Z
-DTEND:20261202T023030Z
-SUMMARY:Trivia Tuesday at Stonehome Brewing Co.
-DESCRIPTION:In person\n\nDecember 1 – Jake & Katie Walters and Karen Anth
- ony December 8 – Kristin Rhone & Sarah Skarda December 15 – Nick Ybarr
- a All Trivia Tuesdays begin at 6:30 PM. Call 701-444-2337 to reserve your 
- spot! Bring your team\, test…\n\nListed by Watford City events\n\nhttps:
- //www.visitwatfordcity.com/Calendar/Details/4796/Trivia-Tuesday-at-Stoneho
- me-Brewing-Co.
-LOCATION:Watford City\, ND
-URL:https://www.visitwatfordcity.com/Calendar/Details/4796/Trivia-Tuesday-a
- t-Stonehome-Brewing-Co.
-CATEGORIES:Watford City events,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:c462edcaa1a11aa4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
 SUMMARY:Santa Hotline
@@ -273,7 +131,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c626546edf0aa63@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T013030Z
 DTEND:20261203T033030Z
 SUMMARY:Magical Medora Christmas
@@ -290,7 +148,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:32e32c34a1afa0b1@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T030000Z
 DTEND:20261203T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -308,7 +166,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:75ac07099bbab49e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T230000Z
 DTEND:20261204T010000Z
 SUMMARY:Dickinson State University Women's Basketball at Dakota Sta te Univ
@@ -326,7 +184,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b5d2409e7d07b5d4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T230000Z
 DTEND:20261204T010000Z
 SUMMARY:Clay Christmas Tree Class
@@ -343,7 +201,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:db4251dd8505bd9b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261204T000000Z
 DTEND:20261204T040000Z
 SUMMARY:NFR WATCH PARTY
@@ -360,7 +218,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb7780681c398fc@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261204T000000Z
 DTEND:20261204T020000Z
 SUMMARY:Santa Hotline
@@ -377,7 +235,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:34e9f5ade87e5a1b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261204T010000Z
 DTEND:20261204T030000Z
 SUMMARY:Dickinson State University Men's Basketball at Dakota State Univers
@@ -395,7 +253,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:685d70052257f221@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261204T160000Z
 DTEND:20261204T190000Z
 SUMMARY:Dickinson State University Women's Wrestling at Doane Open
@@ -412,7 +270,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bf8fc7629dff57de@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261204T210000Z
 DTEND:20261204T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -430,7 +288,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:05c4803ef5819c72@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261204T230000Z
 DTEND:20261205T010000Z
 SUMMARY:Dickinson State University Women's Basketball at Dakota Sta te Univ
@@ -448,7 +306,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c7818c4d4dcec520@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Clay Bird Sculpting Class
@@ -466,7 +324,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:16d64f84c698e0e0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Santa Fun Run
@@ -483,7 +341,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:273f02519e229e1e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T140000Z
 DTEND:20261205T160000Z
 SUMMARY:Gingerbread House: Display and Contest
@@ -501,7 +359,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb40cbde7b70d85@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T160000Z
 DTEND:20261205T190000Z
 SUMMARY:Dickinson State University Men's Wrestling at Doane Open
@@ -518,7 +376,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6b7992aa1df01fbf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T160000Z
 DTEND:20261205T183030Z
 SUMMARY:A Starry Christmas Family Celebration
@@ -536,7 +394,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c8908a29b34a7859@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Clay Sculpting Open Studio -December
@@ -554,7 +412,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3d05e8f8d1ad2d31@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T173000Z
 DTEND:20261205T183000Z
 SUMMARY:Jingle Bell 5K
@@ -571,7 +429,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:80ea7e3475cfe320@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T210000Z
 DTEND:20261205T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -589,7 +447,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:28eed3dfacc73b47@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:Dickinson State University Women's Basketball at Bellevue U niversi
@@ -607,7 +465,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:be64a5770f820ce3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T223030Z
 DTEND:20261206T020000Z
 SUMMARY:La Posada 2026
@@ -623,7 +481,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:93f2b5660335dbdb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:Christmas Garland Class
@@ -640,7 +498,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4765bdc10e2f52e4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Dickinson State University Men's Basketball at Bellevue Uni versity
@@ -657,7 +515,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bbf511069d5c7989@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Mug Glazing & Caffeine
@@ -674,7 +532,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fc67f485052b2848@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261207T233500Z
 DTEND:20261208T003500Z
 SUMMARY:Badlands Big Sticks
@@ -690,7 +548,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:be6962ed30937843@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261208T013000Z
 DTEND:20261208T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -707,7 +565,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b885c7cab82e5792@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
 SUMMARY:Child sexual abuse: Prevention is possible training
@@ -722,7 +580,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6684210daffd597a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261209T180000Z
 DTEND:20261209T210000Z
 SUMMARY:Decorate Your Own Ornament
@@ -740,7 +598,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b3aab5dddcbdc1@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261209T220000Z
 DTEND:20261210T020000Z
 SUMMARY:Artist's Open Studio: December
@@ -758,7 +616,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ea6af122ffe35cc9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261210T030000Z
 DTEND:20261210T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -776,7 +634,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:918ed6610ee7acf9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261210T060000Z
 DTEND:20261211T020000Z
 SUMMARY:Elkhorn Evenings: Branding Market and Charcuterie
@@ -794,7 +652,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:29d520990f766368@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261211T000000Z
 DTEND:20261211T030000Z
 SUMMARY:Home for the Hawkidays
@@ -810,7 +668,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b085d6975f578e70@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261211T210000Z
 DTEND:20261211T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -828,7 +686,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:85453fe08ffa3953@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Rocky Mountain Col
@@ -847,7 +705,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:317de0192bffca44@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Home Alone
@@ -866,7 +724,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0f2fd8eb87538f55@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T020000Z
 DTEND:20261212T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Rocky Mountain Colle
@@ -885,7 +743,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b119efd99c63224b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -902,7 +760,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:38e47cdfc8f3674d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:ACT Testing
@@ -918,7 +776,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:befdf9ad2784af5e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T150000Z
 DTEND:20261212T180000Z
 SUMMARY:American Legion Oratorical Scholarship Contest
@@ -935,7 +793,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d3afcc41d96d291c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:Christmas Fest
@@ -951,7 +809,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0a10dd76df3ab75e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T190000Z
 DTEND:20261212T230000Z
 SUMMARY:Private Guitar Lessons: December
@@ -969,7 +827,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a3f7d8f3affa2d6f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T210000Z
 DTEND:20261212T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -987,7 +845,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c1f3a27a8a7c814@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T233000Z
 DTEND:20261213T065500Z
 SUMMARY:2026 Yuletyme Decemberfest
@@ -1006,7 +864,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c8cd2ad1e1c7693e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Carroll College (M
@@ -1025,7 +883,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9d7fa6edb46a567c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:The Nightmare Before Christmas
@@ -1044,7 +902,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ea50cf1e8e291c29@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Carroll College (Mon
@@ -1063,7 +921,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:789701f384bbed92@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261213T180000Z
 DTEND:20261215T010000Z
 SUMMARY:Wrap\, Sip & Be Merry
@@ -1080,7 +938,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9e4b1a38e6467992@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:The Matrix
@@ -1099,7 +957,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9737fb81d21fa8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final examinations
@@ -1113,7 +971,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:65ab9c8528890a2b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1130,7 +988,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4bcefae5282fbe8a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1148,7 +1006,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:47d4e98532a65751@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261217T060000Z
 DTEND:20261217T070000Z
 SUMMARY:Elkhorn Evenings: Branding Market and Charcuterie
@@ -1166,7 +1024,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:626f95dd258ac5cd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261217T233000Z
 DTEND:20261218T003000Z
 SUMMARY:Fall 2026 Pinning Ceremony
@@ -1181,7 +1039,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ff97fadac94e03aa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Commencement/Semester ends
@@ -1195,7 +1053,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:831a1ff91c51298a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261218T210000Z
 DTEND:20261218T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -1213,7 +1071,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:29a00bc148807dc3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Bismarck State Col
@@ -1232,7 +1090,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aa0d9049de296dc0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Bismarck State Colle
@@ -1251,7 +1109,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e29b7a4e5d0d79ae@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Fil-AM CHRISTMAS PARTY
@@ -1267,7 +1125,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab9684fb90e0768@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261219T190000Z
 DTEND:20261219T230000Z
 SUMMARY:Private Guitar Lessons: December
@@ -1285,7 +1143,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b0cd269bd0467f90@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261219T210000Z
 DTEND:20261219T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -1303,7 +1161,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bd48fbf74775600d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Carroll Co llege (
@@ -1321,7 +1179,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5d8a918d6202a2da@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261222T013000Z
 DTEND:20261222T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1337,8 +1195,25 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aee8db25854bdddf@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261222T220000Z
+DTEND:20261223T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6fc482ef63080def@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
 SUMMARY:Vintage Christmas Tree Cutting Board - Sip 'n Paint
@@ -1355,8 +1230,25 @@ CATEGORIES:Watford City events,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1c9fa30a70df0623@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261223T220000Z
+DTEND:20261224T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:53c8ef7fc7355e13@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261224T030000Z
 DTEND:20261224T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1373,8 +1265,59 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:97b156cb8bc410a7@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261226T190000Z
+DTEND:20261226T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6f48f3fb03957f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261227T190000Z
+DTEND:20261227T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c08c226bb31d0d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261228T220000Z
+DTEND:20261229T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:10004c4baf2c34a9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1390,8 +1333,25 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:517ba41288d0442f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261229T220000Z
+DTEND:20261230T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:558a803121e6fe31@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261230T060000Z
 DTEND:20261230T070000Z
 SUMMARY:WRBC Winter Bucking Bonanza
@@ -1407,8 +1367,25 @@ CATEGORIES:Watford City events,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7d57f1b6fbc21272@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261230T220000Z
+DTEND:20261231T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2725d7bd44e7a820@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261231T030000Z
 DTEND:20261231T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1425,8 +1402,25 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:4b297b56e66a07e9@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261231T170000Z
+DTEND:20261231T210000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:13d4400b06f91914@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Year's Eve Skating Party
@@ -1444,7 +1438,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4dbf76945d46194@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270101T020000Z
 DTEND:20270101T030000Z
 SUMMARY:2026 Leather & Lace
@@ -1461,7 +1455,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:08171582482f6498@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270101T040000Z
 DTEND:20270101T071500Z
 SUMMARY:Teen After Hours: NYE Party Edition
@@ -1479,7 +1473,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4716914c21787f3d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270102T000000Z
 DTEND:20270102T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Valley City State 
@@ -1498,7 +1492,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e0cdded97f24e1ff@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270102T020000Z
 DTEND:20270102T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Valley City State Un
@@ -1516,8 +1510,25 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:10857648b3e05ed8@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270102T190000Z
+DTEND:20270102T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1eb6d861e31e7123@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Mayville State Uni
@@ -1536,7 +1547,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:01e9504fecfd875a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Mayville State Unive
@@ -1554,8 +1565,25 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e00f0f855523f537@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270103T190000Z
+DTEND:20270103T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:e995005f7bf49eb5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270105T013000Z
 DTEND:20270105T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1572,7 +1600,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:423440fe6cdaf2e3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
 SUMMARY:Dickinson State University Men's Wrestling vs Montana State Univers
@@ -1590,7 +1618,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aa86f4d21e89badf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1608,7 +1636,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6b57bb998760e6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Dickinson State University Men's Wrestling at University of Jamesto
@@ -1624,7 +1652,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:68027ad477aca766@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270110T070000Z
 DTEND:20270118T065500Z
 SUMMARY:2027 DSU Alumni & Friends Caribbean Cruise
@@ -1642,7 +1670,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:40e98a9fd78d3c3c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270110T210000Z
 DTEND:20270111T000000Z
 SUMMARY:Dickinson State University Women's Wrestling vs University of James
@@ -1659,7 +1687,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0c7d718dbb6fb850@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Residual registration
@@ -1673,7 +1701,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d1dd43c9267ff08b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1690,7 +1718,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7b69188d02cfc8de@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1708,7 +1736,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:30f1b1afde23250d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Dickinson State University Men's Wrestling vs Dakota Wesley an Univ
@@ -1726,7 +1754,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bacfeb0b52b7c749@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270115T200000Z
 DTEND:20270115T230000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Dual
@@ -1744,7 +1772,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd0d5c0d726f42f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270115T230000Z
 DTEND:20270116T033000Z
 SUMMARY:Girls Basketball @ Killdeer
@@ -1758,7 +1786,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f1b539fb5c254298@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270116T000000Z
 DTEND:20270116T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs University of Prov
@@ -1777,7 +1805,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5575d0cfe6bd9148@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270116T020000Z
 DTEND:20270116T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs University of Provid
@@ -1796,7 +1824,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad97377490eeb9f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270116T040000Z
 DTEND:20270116T060000Z
 SUMMARY:Teen After Hours
@@ -1813,7 +1841,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:21834c410db1be53@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270116T150000Z
 DTEND:20270116T160000Z
 SUMMARY:Winter Optimist Basketball Tournament
@@ -1830,7 +1858,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:266b06d684c00048@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:American Legion Oratorical Scholarship Contest
@@ -1847,7 +1875,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:510a71fc3b844d7a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Open
@@ -1864,7 +1892,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:97237114f570e076@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Montana State Univ
@@ -1884,7 +1912,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1665bb9733941816@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270117T020000Z
 DTEND:20270117T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Montana State Univer
@@ -1904,7 +1932,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:626c1ab47476c1c5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270117T140000Z
 DTEND:20270118T030000Z
 SUMMARY:Winter Optimist Youth Basketball
@@ -1918,7 +1946,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f0ffb69a2e764927@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Martin Luther King Jr. holiday
@@ -1932,7 +1960,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f28f1cf65f639118@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270119T013000Z
 DTEND:20270119T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1949,7 +1977,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cd3af472487e063@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270119T200000Z
 DTEND:20270119T230000Z
 SUMMARY:Intelligent Design Book event
@@ -1966,7 +1994,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:42cc9b2f863c2440@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1984,7 +2012,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:70829b67e9a06345@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270122T060000Z
 DTEND:20270123T060000Z
 SUMMARY:McKenzie County Ag Expo Arenacross
@@ -2001,7 +2029,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:53d42209e62683d3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270122T230000Z
 DTEND:20270123T011500Z
 SUMMARY:Boys Basketball @ Killdeer
@@ -2015,7 +2043,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:582aa58bbf424297@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Dickinson State University Women's Wrestling vs Bismarck State Coll
@@ -2032,7 +2060,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0979bddfa6575f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270123T150000Z
 DTEND:20270124T010000Z
 SUMMARY:Beat the Winter Blues
@@ -2049,7 +2077,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0ef15d9c141cfbe3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270123T150000Z
 DTEND:20270123T190000Z
 SUMMARY:DSU Blue Hawks Cheer Invite Home Competition
@@ -2064,7 +2092,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b365fc7ee04c57eb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270124T200000Z
 DTEND:20270124T220000Z
 SUMMARY:Dickinson State University Women's JV Basketball vs Dawson Communit
@@ -2082,7 +2110,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:105ddfdbda6b5c11@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270124T220000Z
 DTEND:20270125T000000Z
 SUMMARY:Dickinson State University Men's JV Basketball vs Dawson Community 
@@ -2100,7 +2128,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8298bb6f63c5d222@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -2117,7 +2145,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec206ca3024dda7b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270127T020000Z
 DTEND:20270127T031500Z
 SUMMARY:Investment Workshop
@@ -2133,7 +2161,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4f6a6d0e256f5f3e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -2150,8 +2178,25 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b8bf54b937080fa4@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270130T060000Z
+DTEND:20270130T070000Z
+SUMMARY:Sippin' Singin' Slayin'
+DESCRIPTION:In person\n\nGet ready for a night of great music\, good food\,
+  and even better company! Join us on January 30 for Sippin'\, Singin'\, & 
+ Slayin' — an evening packed with fun\, food\, and entertainment. Grab th
+ e mic and show off your…\n\nListed by Watford City events\n\nhttps://www
+ .visitwatfordcity.com/Calendar/Details/4804/Sippin-Singin-Slayin-
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4804/Sippin-Singin-Sl
+ ayin-
+CATEGORIES:Watford City events,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b09a43978365a7f5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270130T160000Z
 DTEND:20270130T190000Z
 SUMMARY:Dickinson State University Men's Wrestling vs Tyler Plummer Classic
@@ -2166,8 +2211,8 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:d745d761f48e6562@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+UID:d2ff01074de77a60@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
 DTSTART:20270130T160000Z
 DTEND:20270130T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -2184,7 +2229,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a535e615a3ad5eaf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270201T160000Z
 DTEND:20270201T190000Z
 SUMMARY:Buccaneer Day!
@@ -2200,8 +2245,59 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:8f7b5e1b30ba7eb4@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270202T013000Z
+DTEND:20270202T023000Z
+SUMMARY:CAB Weekly Meetings
+DESCRIPTION:In person\n\nJoin the Campus Activities Board for our weekly me
+ eting! We’ll plan upcoming events\, share ideas\, make decisions\, and w
+ ork together to create fun and engaging experiences for the DSU community.
+ \n\nListed by Dickinson State University\n\nhttps://dickinsonstate.edu/eve
+ nts/?trumbaEmbed=view%3Devent%26eventid%3D206874613
+LOCATION:Student Center\, Dickinson\, ND
+URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
+ D206874613
+CATEGORIES:Dickinson State University,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9317483f639bb832@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270202T160000Z
+DTEND:20270203T000000Z
+SUMMARY:Farm & Ranch Show 2027
+DESCRIPTION:In person · Free\n\nJoin us at the McKenzie County Ag Expo for
+  our annual Farm & Ranch Show! This two-day event brings together farmers\
+ , ranchers\, and agricultural professionals for an opportunity to connect 
+ with vendors\, explore the…\n\nListed by Watford City events\n\nhttps://
+ www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-2027
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-
+ 2027
+CATEGORIES:Watford City events,In person,Free,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:251fcb2c17fe1c6d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270203T160000Z
+DTEND:20270203T220000Z
+SUMMARY:Farm & Ranch Show 2027
+DESCRIPTION:In person · Free\n\nJoin us at the McKenzie County Ag Expo for
+  our annual Farm & Ranch Show! This two-day event brings together farmers\
+ , ranchers\, and agricultural professionals for an opportunity to connect 
+ with vendors\, explore the…\n\nListed by Watford City events\n\nhttps://
+ www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-2027
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-
+ 2027
+CATEGORIES:Watford City events,In person,Free,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1e450a333f098c07@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270205T230000Z
 DTEND:20270206T040000Z
 SUMMARY:Girls Basketball @ Dickinson Trinity
@@ -2215,7 +2311,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a59129c8229ac5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rogina Cusic Memorial Tennis Tournament
@@ -2232,7 +2328,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8db9e65778b67c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270213T040000Z
 DTEND:20270213T060000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -2249,7 +2345,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:61cb0831002115bf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270213T233030Z
 DTEND:20270214T003030Z
 SUMMARY:Lover's Lane | Valentine's Day Comedy Show
@@ -2267,7 +2363,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:04f290f1ad6fa8e7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270214T010000Z
 DTEND:20270214T030000Z
 SUMMARY:Tap Into Soul
@@ -2285,7 +2381,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1ff6881942aa35@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270219T230000Z
 DTEND:20270220T040000Z
 SUMMARY:Boys Basketball @ Dickinson Trinity
@@ -2299,7 +2395,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:608611dd0cebecfa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270220T020000Z
 DTEND:20270220T033000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -2316,7 +2412,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7f557a1e1dd70c98@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270222T230000Z
 DTEND:20270223T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -2332,7 +2428,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:100966317341d28f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270223T230000Z
 DTEND:20270224T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -2348,7 +2444,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f66845f0115c0ce9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270225T230000Z
 DTEND:20270226T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -2364,7 +2460,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a039c4ccd212b1c7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270301T160000Z
 DTEND:20270301T190000Z
 SUMMARY:Buccaneer Day!
@@ -2380,8 +2476,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:9b7096139c9207e8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+UID:d50d7fefa37e017d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
 DTSTART:20270306T160000Z
 DTEND:20270306T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -2398,7 +2494,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2cb384141a8c98f2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270312T060000Z
 DTEND:20270313T060000Z
 SUMMARY:His Gun and Her Vendor Show | 4th Annual
@@ -2416,7 +2512,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ccb32f8bc1bedd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270313T020000Z
 DTEND:20270313T033000Z
 SUMMARY:CTRL Play: Grades 6-8
@@ -2433,7 +2529,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:025f77bcfbeb8ff3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270313T060000Z
 DTEND:20270313T070000Z
 SUMMARY:McKenzie County Day of The Cowboy
@@ -2451,7 +2547,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc9c1ee68405adf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270320T030000Z
 DTEND:20270320T050000Z
 SUMMARY:Teen After Hours
@@ -2468,7 +2564,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7edf8775bbda9211@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270405T150000Z
 DTEND:20270405T180000Z
 SUMMARY:Buccaneer Day!
@@ -2485,7 +2581,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:27e237f3ab27a740@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270410T030000Z
 DTEND:20270410T050000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -2502,7 +2598,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:346afb272c2f115c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:"It's a Big Dill" Pickleball Tournament
@@ -2519,7 +2615,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5ea7fbeef654063e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20271031
 SUMMARY:Mdh Buck-Fifty Ultra Endurance Race
@@ -2536,7 +2632,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:edf5711f51e9aa1f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270501T010000Z
 DTEND:20270501T023000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -2553,7 +2649,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beef747a5bd8e0a7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270503T150000Z
 DTEND:20270503T180000Z
 SUMMARY:Buccaneer Day!
@@ -2570,7 +2666,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8d9927956e05e55a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270514T000000Z
 DTEND:20270514T020000Z
 SUMMARY:One of these Nights: The Ultimate Tribute to the Eagles
@@ -2587,8 +2683,25 @@ CATEGORIES:Watford City events,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6b75268650c8b495@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Williston Marathon
+DESCRIPTION:In person · Paid · Race registration fee\n\nThe Williston Mar
+ athon is a premier endurance event in Williston\, North Dakota. This cours
+ e is held at the Williston Basin International Airport. Runners will get t
+ he unique experience of running on the runway of the…\n\nListed by RunSi
+ gnup (races near Medora)\n\nhttps://runsignup.com/Race/ND/Williston/Willis
+ tonMarathon
+LOCATION:14151 Commerce Dr\, Williston\, ND
+URL:https://runsignup.com/Race/ND/Williston/WillistonMarathon
+CATEGORIES:RunSignup (races near Medora),In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3bf25a325a73708c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270809T170000Z
 DTEND:20270809T180000Z
 SUMMARY:11th European Heart Congress
@@ -2604,7 +2717,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c521affd45622fe@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270810T030000Z
 DTEND:20270810T040000Z
 SUMMARY:11th European Heart Congress
@@ -2621,7 +2734,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae9aad552f07a388@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270811T000000Z
 DTEND:20270811T010000Z
 SUMMARY:11th European Heart Congress
@@ -2638,7 +2751,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1e833048ec6af2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270811T150000Z
 DTEND:20270812T000000Z
 SUMMARY:3rd European Congress on Infectious Diseases & Immunology

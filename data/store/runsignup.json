@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "events": [
   {
    "source": "runsignup",
@@ -287,6 +287,54 @@
    },
    "id": "16d64f84c698e0e0",
    "summary": "Bring your holiday cheer to Reynolds on December 5th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas…",
+   "source_name": "RunSignup (races near Medora)"
+  },
+  {
+   "source": "runsignup",
+   "source_event_id": "142534",
+   "title": "Williston Marathon",
+   "start": "2027-06-05",
+   "end": null,
+   "all_day": true,
+   "timezone": "America/Chicago",
+   "url": "https://runsignup.com/Race/ND/Williston/WillistonMarathon",
+   "description": "The Williston Marathon is a premier endurance event in Williston, North Dakota. This course is held at the Williston Basin International Airport. Runners will get the unique experience of running on the runway of the airport!\n\nThe Williston Marathon is a non-profit event and all proceeds go directly to Upper Missouri Relay For Life in Williston, ND. Our race day events are Marathon, Half Marathon, 10K, and 5K. The Williston Marathon is a USATF-Certified Course and a Boston Qualifier! Healthy living can help prevent cancer and the marathon is a great way to keep our community active and support and healthy lifestyle.\n\nThe Upper Missouri Relay For Life is a fundraising event put on through American Cancer Society and funds raised are used towards patient care, travel expenses cancer patients may need and towards other things that are given to patients at our local cancer treatment center here in Williston, North Dakota.\n\nPACKET PICKUP:\n\nMore information disclosed closer to event. Packet pick up the evening of June 4th and morning of race day!\n\nAll runners registered for the marathon, half marathon,10K, or 5K will receive a 2027 finisher metal and event t-shirt!\n\n**Must register by April 25, 2027 to receive a shirt!\n\nRaces: All events will start and finish at the Overland Aviation building on the Williston Basin International Airport campus. There is ample parking at the event plus areas for family and friends to cheer on our runners! Please do not block any driveways, intersect",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-149103-1780948228.5778-0.bQjX0e.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": "Race registration fee",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://runsignup.com/Race/ND/Williston/WillistonMarathon",
+   "venue": {
+    "name": null,
+    "address": "14151 Commerce Dr",
+    "city": "Williston",
+    "region": "ND",
+    "postal_code": "58801",
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": null,
+   "kind": "event",
+   "categories": [
+    "Races"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "9028004d39f1",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "runsignup_id": 142534
+   },
+   "id": "6b75268650c8b495",
+   "summary": "The Williston Marathon is a premier endurance event in Williston, North Dakota. This course is held at the Williston Basin International Airport. Runners will get the unique experience of running on the runway of the…",
    "source_name": "RunSignup (races near Medora)"
   }
  ]

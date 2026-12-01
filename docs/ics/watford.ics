@@ -10,26 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/watford.ics
 BEGIN:VEVENT
-UID:374373ebccdbfa61@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261101T050000Z
-DTEND:20270115T070000Z
-SUMMARY:Deck the Hall | Christmas Tree Competition
-DESCRIPTION:In person · Paid\n\nGet ready to deck the halls and show off y
- our holiday creativity! Deck the Halls is a festive Christmas tree decorat
- ing competition where teams\, businesses\, organizations\, and community m
- embers can transform a Christmas…\n\nListed by Watford City events\n\nht
- tps://www.visitwatfordcity.com/Calendar/Details/4726/Deck-the-Hall-Christm
- as-Tree-Competition
-LOCATION:Watford City\, ND
-URL:https://www.visitwatfordcity.com/Calendar/Details/4726/Deck-the-Hall-Ch
- ristmas-Tree-Competition
-CATEGORIES:Watford City events,In person,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:67c44dcfd5ed33e0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261202T000000Z
 DTEND:20261202T020000Z
 SUMMARY:Calming Watercolor Workshop
@@ -46,26 +28,8 @@ CATEGORIES:Watford City events,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:11284d543f0e19f7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
-DTSTART:20261202T003030Z
-DTEND:20261202T023030Z
-SUMMARY:Trivia Tuesday at Stonehome Brewing Co.
-DESCRIPTION:In person\n\nDecember 1 – Jake & Katie Walters and Karen Anth
- ony December 8 – Kristin Rhone & Sarah Skarda December 15 – Nick Ybarr
- a All Trivia Tuesdays begin at 6:30 PM. Call 701-444-2337 to reserve your 
- spot! Bring your team\, test…\n\nListed by Watford City events\n\nhttps:
- //www.visitwatfordcity.com/Calendar/Details/4796/Trivia-Tuesday-at-Stoneho
- me-Brewing-Co.
-LOCATION:Watford City\, ND
-URL:https://www.visitwatfordcity.com/Calendar/Details/4796/Trivia-Tuesday-a
- t-Stonehome-Brewing-Co.
-CATEGORIES:Watford City events,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:2c626546edf0aa63@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T013030Z
 DTEND:20261203T033030Z
 SUMMARY:Magical Medora Christmas
@@ -82,7 +46,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b5d2409e7d07b5d4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261203T230000Z
 DTEND:20261204T010000Z
 SUMMARY:Clay Christmas Tree Class
@@ -99,7 +63,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c7818c4d4dcec520@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Clay Bird Sculpting Class
@@ -117,7 +81,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:273f02519e229e1e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T140000Z
 DTEND:20261205T160000Z
 SUMMARY:Gingerbread House: Display and Contest
@@ -135,7 +99,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6b7992aa1df01fbf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T160000Z
 DTEND:20261205T183030Z
 SUMMARY:A Starry Christmas Family Celebration
@@ -153,7 +117,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c8908a29b34a7859@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Clay Sculpting Open Studio -December
@@ -171,7 +135,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:be64a5770f820ce3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T223030Z
 DTEND:20261206T020000Z
 SUMMARY:La Posada 2026
@@ -187,7 +151,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:93f2b5660335dbdb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:Christmas Garland Class
@@ -204,7 +168,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bbf511069d5c7989@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Mug Glazing & Caffeine
@@ -221,7 +185,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b885c7cab82e5792@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
 SUMMARY:Child sexual abuse: Prevention is possible training
@@ -236,7 +200,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b3aab5dddcbdc1@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261209T220000Z
 DTEND:20261210T020000Z
 SUMMARY:Artist's Open Studio: December
@@ -254,7 +218,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:918ed6610ee7acf9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261210T060000Z
 DTEND:20261211T020000Z
 SUMMARY:Elkhorn Evenings: Branding Market and Charcuterie
@@ -272,7 +236,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d3afcc41d96d291c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:Christmas Fest
@@ -288,7 +252,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0a10dd76df3ab75e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261212T190000Z
 DTEND:20261212T230000Z
 SUMMARY:Private Guitar Lessons: December
@@ -306,7 +270,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:789701f384bbed92@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261213T180000Z
 DTEND:20261215T010000Z
 SUMMARY:Wrap\, Sip & Be Merry
@@ -323,7 +287,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:47d4e98532a65751@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261217T060000Z
 DTEND:20261217T070000Z
 SUMMARY:Elkhorn Evenings: Branding Market and Charcuterie
@@ -341,7 +305,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab9684fb90e0768@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261219T190000Z
 DTEND:20261219T230000Z
 SUMMARY:Private Guitar Lessons: December
@@ -358,8 +322,25 @@ CATEGORIES:Watford City events,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aee8db25854bdddf@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261222T220000Z
+DTEND:20261223T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6fc482ef63080def@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
 SUMMARY:Vintage Christmas Tree Cutting Board - Sip 'n Paint
@@ -376,8 +357,93 @@ CATEGORIES:Watford City events,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1c9fa30a70df0623@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261223T220000Z
+DTEND:20261224T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:97b156cb8bc410a7@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261226T190000Z
+DTEND:20261226T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6f48f3fb03957f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261227T190000Z
+DTEND:20261227T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c08c226bb31d0d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261228T220000Z
+DTEND:20261229T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:517ba41288d0442f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261229T220000Z
+DTEND:20261230T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:558a803121e6fe31@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20261230T060000Z
 DTEND:20261230T070000Z
 SUMMARY:WRBC Winter Bucking Bonanza
@@ -393,8 +459,42 @@ CATEGORIES:Watford City events,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7d57f1b6fbc21272@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261230T220000Z
+DTEND:20261231T010000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4b297b56e66a07e9@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20261231T170000Z
+DTEND:20261231T210000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:e4dbf76945d46194@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270101T020000Z
 DTEND:20270101T030000Z
 SUMMARY:2026 Leather & Lace
@@ -410,8 +510,42 @@ CATEGORIES:Watford City events,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:10857648b3e05ed8@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270102T190000Z
+DTEND:20270102T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e00f0f855523f537@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270103T190000Z
+DTEND:20270103T230000Z
+SUMMARY:Holiday Mini Golf
+DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
+ for something fun to do over Christmas break? Grab your family and friends
+  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
+ liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
+ ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
+ f
+CATEGORIES:Watford City events,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:70829b67e9a06345@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270122T060000Z
 DTEND:20270123T060000Z
 SUMMARY:McKenzie County Ag Expo Arenacross
@@ -427,8 +561,59 @@ CATEGORIES:Watford City events,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b8bf54b937080fa4@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270130T060000Z
+DTEND:20270130T070000Z
+SUMMARY:Sippin' Singin' Slayin'
+DESCRIPTION:In person\n\nGet ready for a night of great music\, good food\,
+  and even better company! Join us on January 30 for Sippin'\, Singin'\, & 
+ Slayin' — an evening packed with fun\, food\, and entertainment. Grab th
+ e mic and show off your…\n\nListed by Watford City events\n\nhttps://www
+ .visitwatfordcity.com/Calendar/Details/4804/Sippin-Singin-Slayin-
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4804/Sippin-Singin-Sl
+ ayin-
+CATEGORIES:Watford City events,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9317483f639bb832@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270202T160000Z
+DTEND:20270203T000000Z
+SUMMARY:Farm & Ranch Show 2027
+DESCRIPTION:In person · Free\n\nJoin us at the McKenzie County Ag Expo for
+  our annual Farm & Ranch Show! This two-day event brings together farmers\
+ , ranchers\, and agricultural professionals for an opportunity to connect 
+ with vendors\, explore the…\n\nListed by Watford City events\n\nhttps://
+ www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-2027
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-
+ 2027
+CATEGORIES:Watford City events,In person,Free,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:251fcb2c17fe1c6d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261201T103151Z
+DTSTART:20270203T160000Z
+DTEND:20270203T220000Z
+SUMMARY:Farm & Ranch Show 2027
+DESCRIPTION:In person · Free\n\nJoin us at the McKenzie County Ag Expo for
+  our annual Farm & Ranch Show! This two-day event brings together farmers\
+ , ranchers\, and agricultural professionals for an opportunity to connect 
+ with vendors\, explore the…\n\nListed by Watford City events\n\nhttps://
+ www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-2027
+LOCATION:Watford City\, ND
+URL:https://www.visitwatfordcity.com/Calendar/Details/4805/Farm-Ranch-Show-
+ 2027
+CATEGORIES:Watford City events,In person,Free,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:61cb0831002115bf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270213T233030Z
 DTEND:20270214T003030Z
 SUMMARY:Lover's Lane | Valentine's Day Comedy Show
@@ -446,7 +631,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:04f290f1ad6fa8e7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270214T010000Z
 DTEND:20270214T030000Z
 SUMMARY:Tap Into Soul
@@ -464,7 +649,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2cb384141a8c98f2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270312T060000Z
 DTEND:20270313T060000Z
 SUMMARY:His Gun and Her Vendor Show | 4th Annual
@@ -482,7 +667,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:025f77bcfbeb8ff3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270313T060000Z
 DTEND:20270313T070000Z
 SUMMARY:McKenzie County Day of The Cowboy
@@ -500,7 +685,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8d9927956e05e55a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261130T102520Z
+DTSTAMP:20261201T103151Z
 DTSTART:20270514T000000Z
 DTEND:20270514T020000Z
 SUMMARY:One of these Nights: The Ultimate Tribute to the Eagles
