@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "events": [
   {
    "source": "trpl",
@@ -4442,6 +4442,57 @@
    "source": "trpl",
    "source_event_id": "free-final-hour",
    "title": "Free Final Hour",
+   "start": "2027-04-01T15:00:00-06:00",
+   "end": "2027-04-01T16:00:00-06:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
+   "description": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-06/TRPL-MainGuest_Threefold-004.jpg.webp?h=2b7c700d",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": null,
+   "price_min": 0.0,
+   "price_max": 0.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "program",
+   "categories": [
+    "Daily Activity"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "c11d7fcc3324",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Accessibility",
+    "setting": "Indoor"
+   },
+   "id": "75c4c214f24d0e78",
+   "summary": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
+   "source_name": "Theodore Roosevelt Presidential Library"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "free-final-hour",
+   "title": "Free Final Hour",
    "start": "2027-03-06T17:00:00-07:00",
    "end": "2027-03-06T18:00:00-07:00",
    "all_day": false,
@@ -4951,6 +5002,159 @@
    },
    "id": "f7d2ef1c9099aa8d",
    "summary": "SOLD OUT | Looking for a gift for the person who already owns every kitchen gadget? Consider a butchery workshop. In this hands-on class, participants learn to break down locally raised beef and take home what they cut.",
+   "source_name": "Theodore Roosevelt Presidential Library"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-eats-streets-and-ornament-decorating",
+   "title": "Cowboy Christmas: Eats on the Streets and Ornament Decorating",
+   "start": "2026-12-05T11:00:00-07:00",
+   "end": "2026-12-05T13:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "description": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the tree. Eats on the Streets offerings will have something delicious to enjoy while you craft.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "59992f1a71b1",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor"
+   },
+   "id": "69d26c51eea51e71",
+   "summary": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the…",
+   "source_name": "Theodore Roosevelt Presidential Library"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-storytelling",
+   "title": "Cowboy Christmas: Storytelling",
+   "start": "2026-12-04T16:30:00-07:00",
+   "end": "2026-12-04T18:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-storytelling",
+   "description": "Settle in for a festive story time at the Theodore Roosevelt Presidential Library Field Office! Kids of all ages are welcome to listen to a variety of Christmas and winter-themed stories, from cozy snowy-day tales to classic holiday favorites",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-storytelling",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "46f349dab895",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor"
+   },
+   "id": "951071b5fef900cf",
+   "summary": "Settle in for a festive story time at the Theodore Roosevelt Presidential Library Field Office! Kids of all ages are welcome to listen to a variety of Christmas and winter-themed stories, from cozy snowy-day tales to…",
+   "source_name": "Theodore Roosevelt Presidential Library"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-sugar-cookie-decorating",
+   "title": "Cowboy Christmas: Sugar Cookie Decorating",
+   "start": "2026-12-06T10:00:00-07:00",
+   "end": "2026-12-06T12:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+   "description": "Start at the Theodore Roosevelt Presidential Library Field Office to pick up a candy cane and a family-friendly scavenger hunt, then explore the charming town of Medora as you search for each clue.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "6d6c3c405bb7",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor & Outdoor"
+   },
+   "id": "385aa27c9dd89fe7",
+   "summary": "Start at the Theodore Roosevelt Presidential Library Field Office to pick up a candy cane and a family-friendly scavenger hunt, then explore the charming town of Medora as you search for each clue.",
    "source_name": "Theodore Roosevelt Presidential Library"
   },
   {

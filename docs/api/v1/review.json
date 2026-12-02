@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-01T10:31:51+00:00",
+ "generated": "2026-12-02T10:30:11+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
  "note": "Events where calendars disagree on the start time (see extra.time_conflicts), and dates read from prose. Fix in config/overrides.yaml.",
- "count": 3,
+ "count": 5,
  "events": [
   {
    "source": "chateau",
@@ -64,7 +64,7 @@
     }
    ],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -72,6 +72,154 @@
    "drive_label": null,
    "lat": 46.9124256,
    "lon": -103.5347822,
+   "geo_precision": "venue"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-eats-streets-and-ornament-decorating",
+   "title": "Cowboy Christmas: Eats on the Streets and Ornament Decorating",
+   "start": "2026-12-05T11:00:00-07:00",
+   "end": "2026-12-05T13:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "description": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the tree. Eats on the Streets offerings will have something delicious to enjoy while you craft.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "59992f1a71b1",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor",
+    "time_conflicts": [
+     {
+      "source": "facebook",
+      "start": "2026-12-05T12:00:00-07:00"
+     }
+    ]
+   },
+   "id": "69d26c51eea51e71",
+   "summary": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [
+    {
+     "source": "facebook",
+     "url": "https://www.facebook.com/events/1695001898813749/",
+     "title": "Cowboy Christmas Vendor Show"
+    }
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Medora, ND",
+   "area": "medora",
+   "area_label": "In Medora",
+   "drive_minutes": 0,
+   "drive_label": null,
+   "lat": 46.9173441,
+   "lon": -103.5494133,
+   "geo_precision": "venue"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-sugar-cookie-decorating",
+   "title": "Cowboy Christmas: Sugar Cookie Decorating",
+   "start": "2026-12-06T10:00:00-07:00",
+   "end": "2026-12-06T12:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+   "description": "Start at the Theodore Roosevelt Presidential Library Field Office to pick up a candy cane and a family-friendly scavenger hunt, then explore the charming town of Medora as you search for each clue.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "6d6c3c405bb7",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor & Outdoor",
+    "time_conflicts": [
+     {
+      "source": "medora",
+      "start": "2026-12-05T00:00:00-07:00"
+     }
+    ]
+   },
+   "id": "385aa27c9dd89fe7",
+   "summary": "Start at the Theodore Roosevelt Presidential Library Field Office to pick up a candy cane and a family-friendly scavenger hunt, then explore the charming town of Medora as you search for each clue.",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [
+    {
+     "source": "medora",
+     "url": "https://medora.com/calendar/cowboy-christmas/",
+     "title": "Medora’s Cowboy Christmas"
+    }
+   ],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Medora, ND",
+   "area": "medora",
+   "area_label": "In Medora",
+   "drive_minutes": 0,
+   "drive_label": null,
+   "lat": 46.9173441,
+   "lon": -103.5494133,
    "geo_precision": "venue"
   },
   {
@@ -148,7 +296,7 @@
     }
    ],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -221,7 +369,7 @@
     }
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
