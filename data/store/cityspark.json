@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02",
+ "fetched": "2026-12-03",
  "events": [
   {
    "source": "cityspark",
@@ -7054,57 +7054,6 @@
    "extra": {},
    "id": "75ac07099bbab49e",
    "summary": "Category: Athletics Link: https://dsubluehawks.com/calendar.aspx?game\\_id=5526andsport\\_id=13 Dickinson State University Women's Basketball at Dakota State University",
-   "source_name": "The Dickinson Press community calendar"
-  },
-  {
-   "source": "cityspark",
-   "source_event_id": "261122lPeFThhYg0G0IpyF6cHRfQ",
-   "title": "Santa Hotline",
-   "start": "2026-12-02T17:00:00-07:00",
-   "end": "2026-12-02T19:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.facebook.com/events/1458156332809687/1458156342809686/?active_tab=about",
-   "description": "Hey Kids! Santa wants to know what’s on your Christmas list! Sign up to receive a phone call from the North Pole and help Santa and his elves get ready for Christmas Day. Phone calls will be made to registered participants from 5:00-7:00 pm on the night you choose. We only ask that you are available from 5-7 pm as we cannot guarantee a return call for missed calls. REGISTER ONLINE Deadline to register is 4:00 pm on day of event.",
-   "image": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/r7Czw9bs0UyyTXkxJ-Tz6g.large.png",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "unknown",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": "https://dickinsonparks.org/event/santa-hotline/",
-   "venue": {
-    "name": "West River Community Center",
-    "address": "2004 Fairway Street",
-    "city": "Dickinson",
-    "region": "ND",
-    "postal_code": "58601",
-    "country": "US",
-    "lat": 46.888736,
-    "lon": -102.81416
-   },
-   "organizer": {
-    "name": "Dickinson Parks & Recreation",
-    "url": "https://www.facebook.com/DickinsonParks",
-    "sId": 0,
-    "revP": 0,
-    "ourTix": false,
-    "type": 0
-   },
-   "kind": "event",
-   "categories": [],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "ee0b49cfffee",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {},
-   "id": "c462edcaa1a11aa4",
-   "summary": "Hey Kids! Santa wants to know what’s on your Christmas list! Sign up to receive a phone call from the North Pole and help Santa and his elves get ready for Christmas Day. Phone calls will be made to registered…",
    "source_name": "The Dickinson Press community calendar"
   }
  ]

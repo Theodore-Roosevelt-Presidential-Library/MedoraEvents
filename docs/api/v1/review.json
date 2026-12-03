@@ -1,153 +1,11 @@
 {
- "generated": "2026-12-02T10:30:11+00:00",
+ "generated": "2026-12-03T10:31:33+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
  "note": "Events where calendars disagree on the start time (see extra.time_conflicts), and dates read from prose. Fix in config/overrides.yaml.",
- "count": 5,
+ "count": 2,
  "events": [
-  {
-   "source": "chateau",
-   "source_event_id": "1bf27ubg1uc26ilg9dptath1c9@google.com",
-   "title": "'Cowboy Christmas' Activities",
-   "start": "2026-12-04T09:00:00-07:00",
-   "end": "2026-12-04T17:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.history.nd.gov/events/calendar.html",
-   "description": "The public is invited to celebrate Medora's \"Old Fashioned Cowboy Christmas\" on Dec. 4 and 5 from 9 a.m. to 5 p.m. MT at Chateau de Morès State Historic Site, Medora. Held in conjunction with events in the Medora community, visitors can participate in a gingerbread competition voting and other open house activities.\n\nDuring the event, admission to the galleries, including the new exhibit “Medora: Artist. Heiress. Bear Hunter. Namesake of a Wild West Town,” is free to the public, courtesy of the State Historical Society of North Dakota Foundation.\n\nFriday, Dec. 4Vote in the 8th Annual Chateau Gingerbread Competition in person or any time at facebook.com/ChateauDeMores.\n\nSaturday, Dec. 5 Vote in the 8th Annual Chateau Gingerbread Competition in person or any time at facebook.com/ChateauDeMores.\n\nEnjoy gingerbread cookies, coffee, cider, and hot chocolate.\n\nJoin in on holiday-themed crafts, including Victorian Christmas cards and paper Lebkuchenherzen (German gingerbread hearts.)\n\nWhile you’re here, stop by the Museum Store and enjoy 10% off a great selection of books, clothing, food items, North Dakota merchandise, children’s games, mugs, and unique holiday gift ideas.",
-   "image": "https://scontent-iev1-1.xx.fbcdn.net/v/t39.30808-6/932959341_1783686039945680_6807562596523720257_n.jpg?stp=dst-jpg_tt6&cstp=mx1199x1312&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=75d36f&_nc_ohc=hpwsnKP2aywQ7kNvwEM2Hpb&_nc_oc=Ado8anlR7ZpZdtK2RxYcWFO-YqSIWMUgslNZHcUfTNnwNc7-qvLof_gjAlpqD-DPGTQ&_nc_zt=23&_nc_ht=scontent-iev1-1.xx&_nc_gid=63Oca4fmiwb8PPJyG9DRjg&_nc_ss=73389&oh=00_AQUYEeA4oCZsZ7ogiOrYb3cT89erTg9JPXiS1i_NV0WAOA&oe=6B146CC5",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": "Chateau de Mores State Historic Site",
-    "address": "365 Main St, Medora, ND 58645, United States",
-    "city": null,
-    "region": null,
-    "postal_code": null,
-    "country": "US",
-    "lat": 46.91415,
-    "lon": -103.52579
-   },
-   "organizer": "Chateau de Morès State Historic Site (State Historical Society of North Dakota)",
-   "kind": "event",
-   "categories": [],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "8e3b6fd4a809",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "time_conflicts": [
-     {
-      "source": "facebook",
-      "start": "2026-12-04T10:00:00-07:00"
-     }
-    ]
-   },
-   "id": "6993d89cc38cdc03",
-   "summary": "The public is invited to celebrate Medora's \"Old Fashioned Cowboy Christmas\" on Dec. 4 and 5 from 9 a.m. to 5 p.m. MT at Chateau de Morès State Historic Site, Medora. Held in conjunction with events in the Medora…",
-   "source_name": "Chateau de Morès State Historic Site (State Historical Society of North Dakota)",
-   "also_listed": [
-    {
-     "source": "facebook",
-     "url": "https://www.facebook.com/events/4626688684276376/",
-     "title": "Gingerbread Fun @ Bike Shop (Medora Cowboy Christmas)"
-    }
-   ],
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
-   "region_label": "Medora, ND",
-   "area": "medora",
-   "area_label": "In Medora",
-   "drive_minutes": 0,
-   "drive_label": null,
-   "lat": 46.9124256,
-   "lon": -103.5347822,
-   "geo_precision": "venue"
-  },
-  {
-   "source": "trpl",
-   "source_event_id": "cowboy-christmas-eats-streets-and-ornament-decorating",
-   "title": "Cowboy Christmas: Eats on the Streets and Ornament Decorating",
-   "start": "2026-12-05T11:00:00-07:00",
-   "end": "2026-12-05T13:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
-   "description": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the tree. Eats on the Streets offerings will have something delicious to enjoy while you craft.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "event",
-   "categories": [
-    "Special Event"
-   ],
-   "audiences": [
-    "Family"
-   ],
-   "recurring": false,
-   "series_id": "59992f1a71b1",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Not accessible for all",
-   "extra": {
-    "room": "350 3rd Ave, Medora, ND 58645",
-    "setting": "Indoor",
-    "time_conflicts": [
-     {
-      "source": "facebook",
-      "start": "2026-12-05T12:00:00-07:00"
-     }
-    ]
-   },
-   "id": "69d26c51eea51e71",
-   "summary": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the…",
-   "source_name": "Theodore Roosevelt Presidential Library",
-   "also_listed": [
-    {
-     "source": "facebook",
-     "url": "https://www.facebook.com/events/1695001898813749/",
-     "title": "Cowboy Christmas Vendor Show"
-    }
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "region_label": "Medora, ND",
-   "area": "medora",
-   "area_label": "In Medora",
-   "drive_minutes": 0,
-   "drive_label": null,
-   "lat": 46.9173441,
-   "lon": -103.5494133,
-   "geo_precision": "venue"
-  },
   {
    "source": "trpl",
    "source_event_id": "cowboy-christmas-sugar-cookie-decorating",
@@ -207,12 +65,12 @@
    "also_listed": [
     {
      "source": "medora",
-     "url": "https://medora.com/calendar/cowboy-christmas/",
+     "url": "https://medora.com/cowboychristmas/",
      "title": "Medora’s Cowboy Christmas"
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -288,15 +146,10 @@
      "source": "watford",
      "url": "https://www.visitwatfordcity.com/Calendar/Details/4798/Santa-Mrs.-Claus-Meet-and-Greet",
      "title": "Santa & Mrs. Claus Meet and Greet"
-    },
-    {
-     "source": "facebook",
-     "url": "https://www.facebook.com/events/1155199517016529/",
-     "title": "Visit with Santa Claus at Elkhorn Evenings"
     }
    ],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -304,79 +157,6 @@
    "drive_label": null,
    "lat": 46.9173441,
    "lon": -103.5494133,
-   "geo_precision": "venue"
-  },
-  {
-   "source": "medora",
-   "source_event_id": "MEC-737014b6a940e365341bafb671377514@medora.com",
-   "title": "Romance in Medora: A Valentine’s Getaway",
-   "start": "2027-02-06T16:00:00-07:00",
-   "end": "2027-02-06T21:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://medora.com/valentines/",
-   "description": "Plan a memorable Valentine’s getaway in Medora with an all-inclusive evening of dinner, wine, and a cozy stay at the Rough Riders Hotel.   Romance in Medora brings couples together for a Valentine’s celebration filled with great food and a relaxing stay.",
-   "image": "https://medora.com/wp-content/uploads/2023/01/2020-Theodores-Dining-Room-Flowers-tables-fireplace-15-scaled.jpg",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": null,
-   "price_min": 129.95,
-   "price_max": 358.9,
-   "registration_required": null,
-   "registration_url": "https://medora.com/valentines/",
-   "venue": {
-    "name": "Rough Riders Hotel",
-    "address": "Medora, ND",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": null,
-    "country": "US",
-    "lat": 46.914997303746,
-    "lon": -103.52407163368
-   },
-   "organizer": "Theodore Roosevelt Medora Foundation",
-   "kind": "event",
-   "categories": [
-    "Daily",
-    "Entertainment",
-    "Events",
-    "Featured Events"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "1a173ad7763a",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "time_conflicts": [
-     {
-      "source": "facebook",
-      "start": "2027-02-06T17:00:00-07:00"
-     }
-    ]
-   },
-   "id": "e63c779bc59414b2",
-   "summary": "Plan a memorable Valentine’s getaway in Medora with an all-inclusive evening of dinner, wine, and a cozy stay at the Rough Riders Hotel. Romance in Medora brings couples together for a Valentine’s celebration filled…",
-   "source_name": "Theodore Roosevelt Medora Foundation",
-   "also_listed": [
-    {
-     "source": "facebook",
-     "url": "https://www.facebook.com/events/2586148955199290/",
-     "title": "Romance in Medora: A Valentine’s Getaway"
-    }
-   ],
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-12-02",
-   "region_label": "Medora, ND",
-   "area": "medora",
-   "area_label": "In Medora",
-   "drive_minutes": 0,
-   "drive_label": null,
-   "lat": 46.914997303746,
-   "lon": -103.52407163368,
    "geo_precision": "venue"
   }
  ]
