@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:24:06+00:00",
+ "generated": "2026-12-05T10:24:27+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
@@ -11,69 +11,14 @@
   "type": "partner",
   "region": "Medora, ND",
   "ok": true,
-  "count": 65,
+  "count": 64,
   "error": null,
-  "last_success": "2026-12-04",
-  "checked": "2026-12-04T10:23:46+00:00",
-  "seconds": 0.8
+  "last_success": "2026-12-05",
+  "checked": "2026-12-05T10:22:51+00:00",
+  "seconds": 0.7
  },
- "count": 65,
+ "count": 64,
  "events": [
-  {
-   "source": "chateau",
-   "source_event_id": "1bf27ubg1uc26ilg9dptath1c9@google.com",
-   "title": "'Cowboy Christmas' Activities",
-   "start": "2026-12-04T09:00:00-07:00",
-   "end": "2026-12-04T17:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.history.nd.gov/events/calendar.html",
-   "description": "The public is invited to celebrate Medora's \"Old Fashioned Cowboy Christmas\" on Dec. 4 and 5 from 9 a.m. to 5 p.m. MT at Chateau de Morès State Historic Site, Medora. Held in conjunction with events in the Medora community, visitors can participate in a gingerbread competition voting and other open house activities.\n\nDuring the event, admission to the galleries, including the new exhibit “Medora: Artist. Heiress. Bear Hunter. Namesake of a Wild West Town,” is free to the public, courtesy of the State Historical Society of North Dakota Foundation.\n\nFriday, Dec. 4Vote in the 8th Annual Chateau Gingerbread Competition in person or any time at facebook.com/ChateauDeMores.\n\nSaturday, Dec. 5 Vote in the 8th Annual Chateau Gingerbread Competition in person or any time at facebook.com/ChateauDeMores.\n\nEnjoy gingerbread cookies, coffee, cider, and hot chocolate.\n\nJoin in on holiday-themed crafts, including Victorian Christmas cards and paper Lebkuchenherzen (German gingerbread hearts.)\n\nWhile you’re here, stop by the Museum Store and enjoy 10% off a great selection of books, clothing, food items, North Dakota merchandise, children’s games, mugs, and unique holiday gift ideas.",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": "Chateau de Mores State Historic Site",
-    "address": null,
-    "city": null,
-    "region": null,
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": "Chateau de Morès State Historic Site (State Historical Society of North Dakota)",
-   "kind": "event",
-   "categories": [],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "8e3b6fd4a809",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {},
-   "id": "6993d89cc38cdc03",
-   "summary": "The public is invited to celebrate Medora's \"Old Fashioned Cowboy Christmas\" on Dec. 4 and 5 from 9 a.m. to 5 p.m. MT at Chateau de Morès State Historic Site, Medora. Held in conjunction with events in the Medora…",
-   "source_name": "Chateau de Morès State Historic Site (State Historical Society of North Dakota)",
-   "also_listed": [],
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04",
-   "region_label": "Medora, ND",
-   "area": "medora",
-   "area_label": "In Medora",
-   "drive_minutes": 0,
-   "drive_label": null,
-   "lat": 46.9124256,
-   "lon": -103.5347822,
-   "geo_precision": "venue"
-  },
   {
    "source": "chateau",
    "source_event_id": "3640qk0u949j0t7kefh9jitai2@google.com",
@@ -119,7 +64,7 @@
    "source_name": "Chateau de Morès State Historic Site (State Historical Society of North Dakota)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -180,7 +125,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -235,7 +180,7 @@
    "source_name": "Chateau de Morès State Historic Site (State Historical Society of North Dakota)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -296,7 +241,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -357,7 +302,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -418,7 +363,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -479,7 +424,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -540,7 +485,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -601,7 +546,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -662,7 +607,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -723,7 +668,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -784,7 +729,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -845,7 +790,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -906,7 +851,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -967,7 +912,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1028,7 +973,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1089,7 +1034,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1150,7 +1095,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1211,7 +1156,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1272,7 +1217,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1333,7 +1278,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1394,7 +1339,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1455,7 +1400,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1516,7 +1461,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1577,7 +1522,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1638,7 +1583,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1699,7 +1644,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1760,7 +1705,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1821,7 +1766,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1882,7 +1827,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -1943,7 +1888,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2004,7 +1949,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2065,7 +2010,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2126,7 +2071,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2187,7 +2132,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2248,7 +2193,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2309,7 +2254,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2370,7 +2315,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2431,7 +2376,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2492,7 +2437,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2553,7 +2498,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2614,7 +2559,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2675,7 +2620,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2736,7 +2681,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2797,7 +2742,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2858,7 +2803,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2919,7 +2864,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -2980,7 +2925,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3041,7 +2986,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3102,7 +3047,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3163,7 +3108,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3224,7 +3169,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3285,7 +3230,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3346,7 +3291,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3407,7 +3352,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3468,7 +3413,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3529,7 +3474,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3590,7 +3535,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3651,7 +3596,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3712,7 +3657,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3773,7 +3718,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3834,7 +3779,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3895,7 +3840,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -3956,7 +3901,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
