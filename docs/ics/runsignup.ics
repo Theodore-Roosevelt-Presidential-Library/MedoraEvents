@@ -10,42 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/runsignup.ics
 BEGIN:VEVENT
-UID:65439edee043e81d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Bold St. Nick'S Fatbike Race
-DESCRIPTION:In person · Paid · Race registration fee\n\nBE BOLD\, BRAVE T
- HE COLD AT THE 11th ANNUAL WINTER FATBIKE RACE IN THE NORTH DAKOTA BADLAND
- S. WHETHER YOU’RE ON BOLD ST. NICK’S NAUGHTY LIST OR NICE LIST\, YOU W
- ILL EXPERIENCE THE WORLD-FAMOUS MAAH DAAH HEY LIKE FEW…\n\nListed by Run
- Signup (races near Medora)\n\nhttps://runsignup.com/Race/ND/Medora/BoldStN
- icksFatbikeRace
-LOCATION:Theodore Roosevelt National Library\, Medora\, ND
-URL:https://runsignup.com/Race/ND/Medora/BoldStNicksFatbikeRace
-CATEGORIES:RunSignup (races near Medora),In person,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:16d64f84c698e0e0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Santa Fun Run
-DESCRIPTION:In person · Paid · Race registration fee\n\nBring your holida
- y cheer to Reynolds on December 5th for the 11th Annual Santa Fun Run! The
-  Sidney Run Club is teaming up with Reynolds and High Caliber Sports for a
- nother festive fun run during the annual Christmas…\n\nListed by RunSign
- up (races near Medora)\n\nhttps://runsignup.com/Race/MT/Sidney/SantaFunRun
- 2016
-LOCATION:414 N Central Ave\, Sidney\, MT
-URL:https://runsignup.com/Race/MT/Sidney/SantaFunRun2016
-CATEGORIES:RunSignup (races near Medora),In person,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:5ea7fbeef654063e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
+DTSTAMP:20261206T102355Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20271031
 SUMMARY:Mdh Buck-Fifty Ultra Endurance Race
@@ -62,7 +28,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6d74f5742fbc87e4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
+DTSTAMP:20261206T102355Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Badlands Gravel Battle
@@ -79,7 +45,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6b75268650c8b495@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
+DTSTAMP:20261206T102355Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Williston Marathon
@@ -96,7 +62,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8f5c52f7eb494b68@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
+DTSTAMP:20261206T102355Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270801
 SUMMARY:Maah Daah Hey Trail Run(S)
@@ -113,7 +79,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:739763c097877cef@medoraevents.labs.trlibrary.com
-DTSTAMP:20261205T102427Z
+DTSTAMP:20261206T102355Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:Maah Daah Hey 100 Mtb Race(S)

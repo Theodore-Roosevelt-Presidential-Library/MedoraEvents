@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "events": [
   {
    "source": "runsignup",
@@ -47,54 +47,6 @@
    },
    "id": "6d74f5742fbc87e4",
    "summary": "If you like riding on Badlands singletrack, you will love grinding Badlands gravel! All of the same gorgeous North Dakota scenery you see on the Maah Daah Hey trail, but with the freedom of wide, open, red scoria gravel…",
-   "source_name": "RunSignup (races near Medora)"
-  },
-  {
-   "source": "runsignup",
-   "source_event_id": "103573",
-   "title": "Bold St. Nick'S Fatbike Race",
-   "start": "2026-12-05",
-   "end": null,
-   "all_day": true,
-   "timezone": "America/Denver",
-   "url": "https://runsignup.com/Race/ND/Medora/BoldStNicksFatbikeRace",
-   "description": "BE BOLD, BRAVE THE COLD AT THE 11th ANNUAL WINTER FATBIKE RACE IN THE NORTH DAKOTA BADLANDS. WHETHER YOU’RE ON BOLD ST. NICK’S NAUGHTY LIST OR NICE LIST, YOU WILL EXPERIENCE THE WORLD-FAMOUS MAAH DAAH HEY LIKE FEW BIKERS HAVE… FROZEN!\n\nRacers on the NICE LIST will enjoy the fun and challenging course for 2 hours. Those on the NAUGHTY LIST will be punished for 4 grueling hours. Riders who want to work together as a group can sign up for the REINDEER TEAM OPTION: teams of 2 or more will send out one rider on course, at a time, while the others stay warm and cozy by the outside fire pit or in their warming house.",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race103573-logo-0.bLsbHa.png",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": "Race registration fee",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://runsignup.com/Race/ND/Medora/BoldStNicksFatbikeRace",
-   "venue": {
-    "name": null,
-    "address": "Theodore Roosevelt National Library",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": null,
-   "kind": "event",
-   "categories": [
-    "Races"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "965155e57fef",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "runsignup_id": 103573
-   },
-   "id": "65439edee043e81d",
-   "summary": "BE BOLD, BRAVE THE COLD AT THE 11th ANNUAL WINTER FATBIKE RACE IN THE NORTH DAKOTA BADLANDS. WHETHER YOU’RE ON BOLD ST. NICK’S NAUGHTY LIST OR NICE LIST, YOU WILL EXPERIENCE THE WORLD-FAMOUS MAAH DAAH HEY LIKE FEW…",
    "source_name": "RunSignup (races near Medora)"
   },
   {
@@ -239,54 +191,6 @@
    },
    "id": "5ea7fbeef654063e",
    "summary": "How do you make the RADDEST race, in the BADDEST place just a little bit RADDER and whole lot BADDER? Add on 50 more miles of rugged Badlands single track, and then give people the option to complete it all in one day…",
-   "source_name": "RunSignup (races near Medora)"
-  },
-  {
-   "source": "runsignup",
-   "source_event_id": "40856",
-   "title": "Santa Fun Run",
-   "start": "2026-12-05",
-   "end": null,
-   "all_day": true,
-   "timezone": "America/Denver",
-   "url": "https://runsignup.com/Race/MT/Sidney/SantaFunRun2016",
-   "description": "Bring your holiday cheer to Reynolds on December 5th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas Classic! There will be both a 5k course as well as a 1 mile route for families!\n\nRun as Santa himself, one of his many Elves, or maybe in an ugly sweater! The real Santa and Mrs. Claus will be there to kick off the run!\n\nA portion of the proceeds from the run benefit the local Christmas Coalition. The Richland County Christmas Coalition \"Gifts from the Heart\" event is an annual gift distribution to those in need in the community. Recipients are allowed to choose gifts for a child that resides full time in their home and under the age of 18. We have been incredibly grateful to donate over $1000 the last couple years!",
-   "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-47582-1793930249.6251-0.bQ7tqj.png",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": "Race registration fee",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://runsignup.com/Race/MT/Sidney/SantaFunRun2016",
-   "venue": {
-    "name": null,
-    "address": "414 N Central Ave",
-    "city": "Sidney",
-    "region": "MT",
-    "postal_code": "59270",
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": null,
-   "kind": "event",
-   "categories": [
-    "Races"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "7cca6f44943f",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "runsignup_id": 40856
-   },
-   "id": "16d64f84c698e0e0",
-   "summary": "Bring your holiday cheer to Reynolds on December 5th for the 11th Annual Santa Fun Run! The Sidney Run Club is teaming up with Reynolds and High Caliber Sports for another festive fun run during the annual Christmas…",
    "source_name": "RunSignup (races near Medora)"
   },
   {
