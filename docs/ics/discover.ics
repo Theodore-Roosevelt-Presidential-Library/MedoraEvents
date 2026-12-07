@@ -10,20 +10,4 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/discover.ics
-BEGIN:VEVENT
-UID:1269683f6acfe91c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261206T102355Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:Medora’s Old Fashioned Cowboy Christmas
-DESCRIPTION:In person\n\nListed by Discover Medora (Medora Convention & Vis
- itors Bureau)\n\nhttps://medorachamber.org/event/medoras-old-fashioned-cow
- boy-christmas-2/
-LOCATION:Medora\, ND\, Medora\, ND
-URL:https://medorachamber.org/event/medoras-old-fashioned-cowboy-christmas-
- 2/
-CATEGORIES:Discover Medora (Medora Convention & Visitors Bureau),In person,
- Event
-STATUS:CONFIRMED
-END:VEVENT
 END:VCALENDAR

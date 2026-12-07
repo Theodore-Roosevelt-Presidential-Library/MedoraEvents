@@ -1,52 +1,6 @@
 {
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "events": [
-  {
-   "source": "watford",
-   "source_event_id": "4788",
-   "title": "Mug Glazing & Caffeine",
-   "start": "2026-12-06T14:00:00-06:00",
-   "end": "2026-12-06T16:00:00-06:00",
-   "all_day": false,
-   "timezone": "America/Chicago",
-   "url": "https://www.visitwatfordcity.com/Calendar/Details/4788/Mug-Glazing-Caffeine-",
-   "description": "Grab a friend and join us for a cozy, creative Sunday afternoon at Meg-A-Latte! Long X Arts is bringing the mugs and glazes, and all you have to bring is your creativity! Choose your favorite mug from our selection, pick your colors, and make something uniquely yours. While you’re creating, enjoy a delicious drink from Meg-A-Latte with a $2 OFF drink coupon included with your registration! Whether you’re catching up with a friend, planning a fun afternoon out, or just looking for a little creative time, this is the perfect way to spend your Sunday!\n\nEVENT DETAILS Date: December 6th Time: 2–4 PM Location: Meg-A-Latte Cost: $30 per person. Limited seats available!!\n\nIncludes: One mug to glaze and a $2 off Meg-A-Latte drink coupon! No pottery experience needed! We’ll provide the mugs, glazes and everything you need to create your own special mug. Good coffee, good company and a whole lot of creativity!\n\nWe can’t wait to see you there!",
-   "image": "https://watfordcalendar.blob.core.windows.net/public-images/4788/mug@4x.png",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": null,
-   "price_min": 2.0,
-   "price_max": 30.0,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": null,
-    "address": null,
-    "city": "Watford City",
-    "region": "ND",
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": null,
-   "kind": "event",
-   "categories": [
-    "Activities"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "862ebae19b8b",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {},
-   "id": "bbf511069d5c7989",
-   "summary": "Grab a friend and join us for a cozy, creative Sunday afternoon at Meg-A-Latte! Long X Arts is bringing the mugs and glazes, and all you have to bring is your creativity! Choose your favorite mug from our selection…",
-   "source_name": "Watford City events"
-  },
   {
    "source": "watford",
    "source_event_id": "4789",
