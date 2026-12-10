@@ -10,60 +10,24 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/dsu.ics
 BEGIN:VEVENT
-UID:6684210daffd597a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20261209T180000Z
-DTEND:20261209T210000Z
-SUMMARY:Decorate Your Own Ornament
-DESCRIPTION:In person\n\n🎄✨ Get creative and make it your own! Join us
-  for Decorate Your Own Ornament and add a little extra sparkle to your hol
- iday season. ❤️ Whether you go festive\, fun\, or totally unique\, you
- ’ll leave with a one-of-a-kind…\n\nListed by Dickinson State Universit
- y\n\nhttps://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid
- %3D213993455
-LOCATION:Student Center\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D213993455
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ea6af122ffe35cc9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20261210T030000Z
-DTEND:20261210T040000Z
-SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
-DESCRIPTION:In person\n\n🎭 August – Find Your Stage 🎤 September –
-  Spotlight Season 👻 October – Fear Factory 🛠️ November – Build
-  the Magic 🎄 December – Guild Traditions ✈️ January – ACTF Adve
- nture 🔍 February – Behind the Curtain ⭐ March – Master…\n\nList
- ed by Dickinson State University\n\nhttps://dickinsonstate.edu/events/?tru
- mbaEmbed=view%3Devent%26eventid%3D205917560
-LOCATION:May Hall\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D205917560
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bb869539c41f2558@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+UID:29d520990f766368@medoraevents.labs.trlibrary.com
+DTSTAMP:20261210T102826Z
 DTSTART:20261211T000000Z
 DTEND:20261211T030000Z
 SUMMARY:Home for the Hawkidays
 DESCRIPTION:In person\n\nBlue Hawk Connections is hosting a holiday movie a
  nd activities event! Stop by for a festive time with treats provided!\n\nL
  isted by Dickinson State University\n\nhttps://dickinsonstate.edu/events/?
- trumbaEmbed=view%3Devent%26eventid%3D213040776
+ trumbaEmbed=view%3Devent%26eventid%3D212958967
 LOCATION:Student Center\, Dickinson\, ND
 URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D213040776
+ D212958967
 CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:85453fe08ffa3953@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Rocky Mountain Col
@@ -82,7 +46,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:317de0192bffca44@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Home Alone
@@ -101,7 +65,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0f2fd8eb87538f55@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261212T020000Z
 DTEND:20261212T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Rocky Mountain Colle
@@ -120,7 +84,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:38e47cdfc8f3674d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:ACT Testing
@@ -136,7 +100,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c1f3a27a8a7c814@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261212T233000Z
 DTEND:20261213T065500Z
 SUMMARY:2026 Yuletyme Decemberfest
@@ -155,7 +119,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c8cd2ad1e1c7693e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Carroll College (M
@@ -174,7 +138,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9d7fa6edb46a567c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:The Nightmare Before Christmas
@@ -193,7 +157,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ea50cf1e8e291c29@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Carroll College (Mon
@@ -212,7 +176,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9e4b1a38e6467992@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:The Matrix
@@ -231,7 +195,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b3806bd1688272d4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261214T020000Z
 DTEND:20261214T043000Z
 SUMMARY:Badlands Opera Project 4th Annual A Night of Music Christmas Concer
@@ -250,7 +214,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9737fb81d21fa8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261219
 SUMMARY:Final examinations
@@ -264,7 +228,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:65ab9c8528890a2b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -281,7 +245,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4bcefae5282fbe8a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -299,7 +263,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:626f95dd258ac5cd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261217T233000Z
 DTEND:20261218T003000Z
 SUMMARY:Fall 2026 Pinning Ceremony
@@ -314,7 +278,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ff97fadac94e03aa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Commencement/Semester ends
@@ -328,7 +292,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:29a00bc148807dc3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Bismarck State Col
@@ -347,7 +311,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aa0d9049de296dc0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Bismarck State Colle
@@ -366,7 +330,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5d8a918d6202a2da@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261222T013000Z
 DTEND:20261222T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -383,7 +347,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:53c8ef7fc7355e13@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261224T030000Z
 DTEND:20261224T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -401,7 +365,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:10004c4baf2c34a9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -418,7 +382,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2725d7bd44e7a820@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20261231T030000Z
 DTEND:20261231T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -436,7 +400,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4716914c21787f3d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270102T000000Z
 DTEND:20270102T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Valley City State 
@@ -455,7 +419,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e0cdded97f24e1ff@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270102T020000Z
 DTEND:20270102T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Valley City State Un
@@ -474,7 +438,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb6d861e31e7123@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Mayville State Uni
@@ -493,7 +457,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:01e9504fecfd875a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Mayville State Unive
@@ -512,7 +476,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e995005f7bf49eb5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270105T013000Z
 DTEND:20270105T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -529,7 +493,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:423440fe6cdaf2e3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
 SUMMARY:Dickinson State University Men's Wrestling vs Montana State Univers
@@ -547,7 +511,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aa86f4d21e89badf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -565,7 +529,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6b57bb998760e6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Dickinson State University Men's Wrestling at University of Jamesto
@@ -581,7 +545,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:68027ad477aca766@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270110T070000Z
 DTEND:20270118T065500Z
 SUMMARY:2027 DSU Alumni & Friends Caribbean Cruise
@@ -599,7 +563,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:40e98a9fd78d3c3c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270110T210000Z
 DTEND:20270111T000000Z
 SUMMARY:Dickinson State University Women's Wrestling vs University of James
@@ -616,7 +580,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0c7d718dbb6fb850@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Residual registration
@@ -630,7 +594,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d1dd43c9267ff08b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -647,7 +611,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7b69188d02cfc8de@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -665,7 +629,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f1b539fb5c254298@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270116T000000Z
 DTEND:20270116T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs University of Prov
@@ -684,7 +648,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5575d0cfe6bd9148@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270116T020000Z
 DTEND:20270116T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs University of Provid
@@ -703,7 +667,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:97237114f570e076@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Montana State Univ
@@ -723,7 +687,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1665bb9733941816@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270117T020000Z
 DTEND:20270117T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Montana State Univer
@@ -743,7 +707,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:626c1ab47476c1c5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270117T140000Z
 DTEND:20270118T030000Z
 SUMMARY:Winter Optimist Youth Basketball
@@ -757,7 +721,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f0ffb69a2e764927@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Martin Luther King Jr. holiday
@@ -771,7 +735,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f28f1cf65f639118@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270119T013000Z
 DTEND:20270119T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -788,7 +752,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cd3af472487e063@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270119T200000Z
 DTEND:20270119T230000Z
 SUMMARY:Intelligent Design Book event
@@ -805,7 +769,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:42cc9b2f863c2440@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -823,7 +787,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:582aa58bbf424297@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Dickinson State University Women's Wrestling vs Bismarck State Coll
@@ -840,7 +804,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0ef15d9c141cfbe3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270123T150000Z
 DTEND:20270123T190000Z
 SUMMARY:DSU Blue Hawks Cheer Invite Home Competition
@@ -855,7 +819,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b365fc7ee04c57eb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270124T200000Z
 DTEND:20270124T220000Z
 SUMMARY:Dickinson State University Women's JV Basketball vs Dawson Communit
@@ -873,7 +837,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:105ddfdbda6b5c11@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270124T220000Z
 DTEND:20270125T000000Z
 SUMMARY:Dickinson State University Men's JV Basketball vs Dawson Community 
@@ -891,7 +855,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8298bb6f63c5d222@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -908,7 +872,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec206ca3024dda7b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270127T020000Z
 DTEND:20270127T031500Z
 SUMMARY:Investment Workshop
@@ -924,7 +888,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4f6a6d0e256f5f3e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -942,7 +906,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b09a43978365a7f5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270130T160000Z
 DTEND:20270130T190000Z
 SUMMARY:Dickinson State University Men's Wrestling vs Tyler Plummer Classic
@@ -958,7 +922,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7b5e1b30ba7eb4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270202T013000Z
 DTEND:20270202T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -975,7 +939,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a9a2a750514b1493@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270204T030000Z
 DTEND:20270204T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -993,7 +957,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ca06492d28676efa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Bellevue Universit
@@ -1011,7 +975,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0dcfc032586cecf5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270206T020000Z
 DTEND:20270206T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Bellevue University
@@ -1028,7 +992,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:01336a43822b0719@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Dickinson Athletic Booster Club Sideline Social
@@ -1045,7 +1009,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e709886e345a041f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270206T130000Z
 DTEND:20270207T010000Z
 SUMMARY:Roughrider Judging
@@ -1062,7 +1026,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9277b4d887384ac7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270207T000000Z
 DTEND:20270207T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Dakota State Unive
@@ -1080,7 +1044,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f55b322ff74625dc@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
+DTSTAMP:20261210T102826Z
 DTSTART:20270207T020000Z
 DTEND:20270207T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Dakota State Univers
@@ -1093,121 +1057,6 @@ DESCRIPTION:In person\n\nDickinson State University Men's Basketball vs Dak
 LOCATION:Scott Gymnasium\, Dickinson\, ND
 URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
  D205844961
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:3549f859a3cfaf95@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20270207T200000Z
-DTEND:20270207T220000Z
-SUMMARY:Dickinson State University Women's JV Basketball vs Little Big Horn
-  College
-DESCRIPTION:In person\n\nDickinson State University Women's JV Basketball v
- s Little Big Horn College\n\nListed by Dickinson State University\n\nhttps
- ://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D2134992
- 20
-LOCATION:Scott Gymnasium\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D213499220
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b28eea4f19ea5fe5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20270207T220000Z
-DTEND:20270208T000000Z
-SUMMARY:Dickinson State University Men's JV Basketball vs Little Big Horn C
- ollege
-DESCRIPTION:In person\n\nDickinson State University Men's JV Basketball vs 
- Little Big Horn College Streaming Video: www.youtube.com…\n\nListed by D
- ickinson State University\n\nhttps://dickinsonstate.edu/events/?trumbaEmbe
- d=view%3Devent%26eventid%3D207473546
-LOCATION:Scott Gymnasium\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D207473546
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:95e40735051c2cb0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Enrollment census date
-DESCRIPTION:In person\n\nListed by Dickinson State University\n\nhttps://di
- ckinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D209425887
-LOCATION:Dickinson State University\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D209425887
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:d8031312f2d87366@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20270209T013000Z
-DTEND:20270209T023000Z
-SUMMARY:CAB Weekly Meetings
-DESCRIPTION:In person\n\nJoin the Campus Activities Board for our weekly me
- eting! We’ll plan upcoming events\, share ideas\, make decisions\, and w
- ork together to create fun and engaging experiences for the DSU community.
- \n\nListed by Dickinson State University\n\nhttps://dickinsonstate.edu/eve
- nts/?trumbaEmbed=view%3Devent%26eventid%3D206874614
-LOCATION:Student Center\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D206874614
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f5aa64bab68e4c8e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20270209T140000Z
-DTEND:20270209T230000Z
-SUMMARY:Math Counts
-DESCRIPTION:In person\n\nThank-you!\n\nListed by Dickinson State University
- \n\nhttps://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%
- 3D214771879
-LOCATION:Student Center\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D214771879
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:98e4a4a8c743d490@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20270211T030000Z
-DTEND:20270211T040000Z
-SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
-DESCRIPTION:In person\n\n🎭 August – Find Your Stage 🎤 September –
-  Spotlight Season 👻 October – Fear Factory 🛠️ November – Build
-  the Magic 🎄 December – Guild Traditions ✈️ January – ACTF Adve
- nture 🔍 February – Behind the Curtain ⭐ March – Master…\n\nList
- ed by Dickinson State University\n\nhttps://dickinsonstate.edu/events/?tru
- mbaEmbed=view%3Devent%26eventid%3D205917569
-LOCATION:May Hall\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D205917569
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:53a40f442a8a637c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261209T102915Z
-DTSTART:20270211T150000Z
-DTEND:20270212T000000Z
-SUMMARY:Science Olympiad
-DESCRIPTION:In person\n\nAnnual Southwest Regional Science Olympiad competi
- tion for middle and high school students\n\nListed by Dickinson State Univ
- ersity\n\nhttps://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26ev
- entid%3D210684964
-LOCATION:Murphy Hall Wienbergen Gymnasium Student Center May Hall\, Dickins
- on\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D210684964
 CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
