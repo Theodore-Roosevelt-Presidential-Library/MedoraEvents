@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T10:28:26+00:00",
+ "generated": "2026-12-11T10:28:57+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
  "note": "Events where calendars disagree on the start time (see extra.time_conflicts), and dates read from prose. Fix in config/overrides.yaml.",
- "count": 1,
+ "count": 2,
  "events": [
   {
    "source": "trpl",
@@ -72,10 +72,15 @@
      "source": "watford",
      "url": "https://www.visitwatfordcity.com/Calendar/Details/4798/Santa-Mrs.-Claus-Meet-and-Greet",
      "title": "Santa & Mrs. Claus Meet and Greet"
+    },
+    {
+     "source": "facebook",
+     "url": "https://www.facebook.com/events/1155199517016529/",
+     "title": "Visit with Santa Claus at Elkhorn Evenings"
     }
    ],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -83,6 +88,79 @@
    "drive_label": null,
    "lat": 46.9173441,
    "lon": -103.5494133,
+   "geo_precision": "venue"
+  },
+  {
+   "source": "medora",
+   "source_event_id": "MEC-737014b6a940e365341bafb671377514@medora.com",
+   "title": "Romance in Medora: A Valentine’s Getaway",
+   "start": "2027-02-06T16:00:00-07:00",
+   "end": "2027-02-06T21:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://medora.com/valentines/",
+   "description": "Plan a memorable Valentine’s getaway in Medora with an all-inclusive evening of dinner, wine, and a cozy stay at the Rough Riders Hotel.   Romance in Medora brings couples together for a Valentine’s celebration filled with great food and a relaxing stay.",
+   "image": "https://medora.com/wp-content/uploads/2023/01/2020-Theodores-Dining-Room-Flowers-tables-fireplace-15-scaled.jpg",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 129.95,
+   "price_max": 358.9,
+   "registration_required": null,
+   "registration_url": "https://medora.com/valentines/",
+   "venue": {
+    "name": "Rough Riders Hotel",
+    "address": "Medora, ND",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": null,
+    "country": "US",
+    "lat": 46.914997303746,
+    "lon": -103.52407163368
+   },
+   "organizer": "Theodore Roosevelt Medora Foundation",
+   "kind": "event",
+   "categories": [
+    "Daily",
+    "Entertainment",
+    "Events",
+    "Featured Events"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "1a173ad7763a",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "time_conflicts": [
+     {
+      "source": "facebook",
+      "start": "2027-02-06T17:00:00-07:00"
+     }
+    ]
+   },
+   "id": "e63c779bc59414b2",
+   "summary": "Plan a memorable Valentine’s getaway in Medora with an all-inclusive evening of dinner, wine, and a cozy stay at the Rough Riders Hotel. Romance in Medora brings couples together for a Valentine’s celebration filled…",
+   "source_name": "Theodore Roosevelt Medora Foundation",
+   "also_listed": [
+    {
+     "source": "facebook",
+     "url": "https://www.facebook.com/events/2586148955199290/",
+     "title": "Romance in Medora: A Valentine’s Getaway"
+    }
+   ],
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-12-11",
+   "region_label": "Medora, ND",
+   "area": "medora",
+   "area_label": "In Medora",
+   "drive_minutes": 0,
+   "drive_label": null,
+   "lat": 46.914997303746,
+   "lon": -103.52407163368,
    "geo_precision": "venue"
   }
  ]

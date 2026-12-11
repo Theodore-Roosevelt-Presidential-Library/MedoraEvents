@@ -9,4 +9,39 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/facebook.ics
+BEGIN:VEVENT
+UID:5afcebea03b75705@medoraevents.labs.trlibrary.com
+DTSTAMP:20261211T102858Z
+DTSTART:20270130T013000Z
+DTEND:20270130T023000Z
+SUMMARY:Girlfriend Getaway 2027
+DESCRIPTION:In person\n\nAbout the Girlfriend Getaway The Girlfriend Getawa
+ y was created from a simple belief: women need spaces where they can recon
+ nect with themselves and with each other. So many of us spend our days car
+ ing for everyone…\n\nListed by Facebook events near Medora\n\nhttps://ww
+ w.facebook.com/events/931803769390852/
+LOCATION:Medora\, North Dakota\, Medora\, North Dakota\, Medora\, ND\, Unit
+ ed States
+URL:https://www.facebook.com/events/931803769390852/
+GEO:46.9143;-103.525
+CATEGORIES:Facebook events near Medora,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ef77d6096cc629@medoraevents.labs.trlibrary.com
+DTSTAMP:20261211T102858Z
+DTSTART:20270807T130000Z
+DTEND:20270807T140000Z
+SUMMARY:Maah Daah Hey Bike (FIVE distances)
+DESCRIPTION:In person\n\nThe Maah Daah Hey 100 mountain bike racecourse tak
+ es you across one of the most majestic single-track adventures in the worl
+ d\, with miles of uninterrupted trail through the heart of the rugged Badl
+ ands. Make no mistake…\n\nListed by Facebook events near Medora\n\nhttps
+ ://www.facebook.com/events/1053512367777188/
+LOCATION:3410 Chateau Road\, Medora ND \, 3410 Chateau Road\, Medora ND 
+URL:https://www.facebook.com/events/1053512367777188/
+GEO:46.91512;-103.54493
+CATEGORIES:Facebook events near Medora,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
