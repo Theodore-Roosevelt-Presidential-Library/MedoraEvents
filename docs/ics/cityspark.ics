@@ -10,25 +10,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/cityspark.ics
 BEGIN:VEVENT
-UID:fa2ac751eedd92cd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
-DTSTART:20261216T150000Z
-DTEND:20261217T000000Z
-SUMMARY:Winter Session
-DESCRIPTION:In person\n\nWarm up for the Spring Semester with a Winter Sess
- ion class from DCC!\n\nListed by The Dickinson Press community calendar\n\
- nhttps://www.dawson.edu/news-events/event-calendar.html/event/2026/12/16/w
- inter-session/582593
-LOCATION:Glendive\, MT
-URL:https://www.dawson.edu/news-events/event-calendar.html/event/2026/12/16
- /winter-session/582593
-GEO:47.10529;-104.71246
-CATEGORIES:The Dickinson Press community calendar,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:80afc23802c1fb83@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20261218T023000Z
 DTEND:20261218T043000Z
 SUMMARY:Medora Musical Christmas
@@ -47,7 +30,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:831a1ff91c51298a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20261218T210000Z
 DTEND:20261218T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -65,7 +48,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fb0a6dc26bcd359b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20261218T230000Z
 DTEND:20261219T020000Z
 SUMMARY:Buccaneers Esports Open Lab Night
@@ -83,7 +66,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b0cd269bd0467f90@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20261219T210000Z
 DTEND:20261219T214000Z
 SUMMARY:Free Intro: Start to Finish Building a Business with AI (Live on Zo
@@ -101,7 +84,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bd48fbf74775600d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Carroll Co llege (
@@ -118,8 +101,42 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5ae00f70b4695760@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20261220T000000Z
+DTEND:20261220T010000Z
+SUMMARY:Road Rangers MC
+DESCRIPTION:In person\n\nAn event hosted by Road Rangers MC\, part of the c
+ lub's local community and social calendar.\n\nListed by The Dickinson Pres
+ s community calendar\n\nhttps://abatend.com/calendar/road-rangers-mc/
+LOCATION:The Emchanted Castle\, 607 Main St\, Regent\, ND
+URL:https://abatend.com/calendar/road-rangers-mc/
+GEO:46.41859;-102.56292
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2c5a9a548cea5158@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20261220T023000Z
+DTEND:20261220T043000Z
+SUMMARY:Medora Musical Christmas
+DESCRIPTION:In person\n\nA new Christmas tradition is coming to Medora! Joi
+ n us for Medora Musical Christmas at the Old Town Hall Theater\, featuring
+  Christmas carols\, seasonal favorites\, and a little western flair. Gathe
+ r your family\, plan a…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.facebook.com/events/2020697075268724/2020697128602052/?
+ active_tab=about
+LOCATION:Medora\, ND
+URL:https://www.facebook.com/events/2020697075268724/2020697128602052/?acti
+ ve_tab=about
+GEO:46.9139;-103.52435
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:13d4400b06f91914@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Year's Eve Skating Party
@@ -137,7 +154,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:08171582482f6498@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270101T040000Z
 DTEND:20270101T071500Z
 SUMMARY:Teen After Hours: NYE Party Edition
@@ -154,8 +171,25 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:4c9321358bd9c1e9@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20270109T210000Z
+DTEND:20270109T220000Z
+SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
+DESCRIPTION:In person\n\nGirls varsity basketball as part of the Trinity Sh
+ oot Out\, a competitive high school tournament game.\n\nListed by The Dick
+ inson Press community calendar\n\nhttps://www.washburncardinalsathletics.c
+ om/event/girls-varsity-basketball-trinity-shoot-out-2027-01-09-77361482
+LOCATION:Dickinson Trinity High School\, 810 Empire Rd\, Dickinson\, ND
+URL:https://www.washburncardinalsathletics.com/event/girls-varsity-basketba
+ ll-trinity-shoot-out-2027-01-09-77361482
+GEO:46.891286;-102.798252
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:30f1b1afde23250d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Dickinson State University Men's Wrestling vs Dakota Wesley an Univ
@@ -173,7 +207,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bacfeb0b52b7c749@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270115T200000Z
 DTEND:20270115T230000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Dual
@@ -190,8 +224,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:1cd0d5c0d726f42f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:14bf58c86faab542@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270115T230000Z
 DTEND:20270116T033000Z
 SUMMARY:Girls Basketball @ Killdeer
@@ -205,7 +239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad97377490eeb9f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270116T040000Z
 DTEND:20270116T060000Z
 SUMMARY:Teen After Hours
@@ -222,7 +256,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:21834c410db1be53@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270116T150000Z
 DTEND:20270116T160000Z
 SUMMARY:Winter Optimist Basketball Tournament
@@ -239,7 +273,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:266b06d684c00048@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:American Legion Oratorical Scholarship Contest
@@ -256,7 +290,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:510a71fc3b844d7a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Open
@@ -272,8 +306,24 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:53d42209e62683d3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:e83fbd9106e346c1@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:University of Mary Swimming & Diving at Southwest Minnesota State U
+ niversity
+DESCRIPTION:In person\n\nUniversity of Mary swimming and diving competes at
+  Southwest Minnesota State.\n\nListed by The Dickinson Press community cal
+ endar\n\nhttps://goumary.com/calendar.aspx?game_id=7548&sport_id=20
+LOCATION:Marshall\, ND
+URL:https://goumary.com/calendar.aspx?game_id=7548&sport_id=20
+GEO:47.13806;-102.33296
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fcc79df767de2fcb@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270122T230000Z
 DTEND:20270123T011500Z
 SUMMARY:Boys Basketball @ Killdeer
@@ -287,7 +337,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0979bddfa6575f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270123T150000Z
 DTEND:20270124T010000Z
 SUMMARY:Beat the Winter Blues
@@ -304,7 +354,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ff01074de77a60@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270130T160000Z
 DTEND:20270130T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -321,7 +371,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a535e615a3ad5eaf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270201T160000Z
 DTEND:20270201T190000Z
 SUMMARY:Buccaneer Day!
@@ -337,8 +387,42 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:1e450a333f098c07@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:d3aa234ff9084549@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20270205T003000Z
+DTEND:20270205T013000Z
+SUMMARY:Girls JV Basketball at Bowman County High School
+DESCRIPTION:In person\n\nJunior varsity girls basketball game against Bowma
+ n County.\n\nListed by The Dickinson Press community calendar\n\nhttps://w
+ ww.washburncardinalsathletics.com/event/girls-jv-basketball-bowman-county-
+ high-school-2027-02-04-78022567
+LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
+URL:https://www.washburncardinalsathletics.com/event/girls-jv-basketball-bo
+ wman-county-high-school-2027-02-04-78022567
+GEO:46.181103;-103.407235
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:91f7976504501b3a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Dickinson Athletic Booster Club Sideline Social
+DESCRIPTION:In person · Paid\n\nBuilding: Biesiot Activities Center Room: 
+ Main concourse Organizer: Dickinson Athletic Booster Club Category: Athlet
+ ics\,Non-DSU Athletic Events Audience: Prospective Students\,Public Cost t
+ o attend: $40 Link…\n\nListed by The Dickinson Press community calendar\
+ n\nhttp://www.dickinsonmavericks.com/
+LOCATION:Biesiot Activities Center\, Dickinson\, ND
+URL:http://www.dickinsonmavericks.com/
+GEO:46.87918;-102.78962
+CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:628e8844e86be785@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270205T230000Z
 DTEND:20270206T040000Z
 SUMMARY:Girls Basketball @ Dickinson Trinity
@@ -351,8 +435,25 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7ea4619224dc6942@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20270206T003000Z
+DTEND:20270206T013000Z
+SUMMARY:Boys Varsity Basketball at Bowman County High School
+DESCRIPTION:In person\n\nVarsity boys basketball game against Bowman County
+ .\n\nListed by The Dickinson Press community calendar\n\nhttps://www.washb
+ urncardinalsathletics.com/event/boys-varsity-basketball-bowman-county-high
+ -school-2027-02-05-78022508
+LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
+URL:https://www.washburncardinalsathletics.com/event/boys-varsity-basketbal
+ l-bowman-county-high-school-2027-02-05-78022508
+GEO:46.181103;-103.407235
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b5a59129c8229ac5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rogina Cusic Memorial Tennis Tournament
@@ -368,8 +469,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:0e8492bc3914553b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20270210T160000Z
+DTEND:20270210T203000Z
+SUMMARY:Discover DSU Day #3
+DESCRIPTION:In person\n\nBuilding: DSU Campus\,May Hall\,Student Center Roo
+ m: Stud ent Center Ballroom Organizer: Emily Beck/Kelly Dorval Category: A
+ dmissions\,Community Events\,K-12 Activities\,Special Events Audience : Pr
+ ospective Students\,Public…\n\nListed by The Dickinson Press community c
+ alendar\n\nhttps://dsu.my.salesforce-sites.com/events/targetX_eventsb__eve
+ nts#/esr?eid=a1ES6000002xRsfMAE
+LOCATION:Student Center\, Dickinson\, ND
+URL:https://dsu.my.salesforce-sites.com/events/targetX_eventsb__events#/esr
+ ?eid=a1ES6000002xRsfMAE
+GEO:46.87918;-102.78962
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ec8db9e65778b67c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270213T040000Z
 DTEND:20270213T060000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -385,8 +505,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:1e1ff6881942aa35@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:5343e3c604c25cb4@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270219T230000Z
 DTEND:20270220T040000Z
 SUMMARY:Boys Basketball @ Dickinson Trinity
@@ -400,7 +520,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:608611dd0cebecfa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270220T020000Z
 DTEND:20270220T033000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -417,7 +537,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dd73629eca444ce5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:4th Annual Coca-Cola Blue Hawk Youth Basketball Tournament
@@ -435,7 +555,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1e12ebebcec15fc4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sandy Deichert Memorial 4x4 Volleyball Tournament
@@ -453,15 +573,29 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:7f557a1e1dd70c98@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:073a55f5922c5516@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20270222T190000Z
+DTEND:20270222T200000Z
+SUMMARY:Girls Basketball: Region 4 Tournament
+DESCRIPTION:In person\n\nA regional tournament for girls basketball teams c
+ ompeting for a championship.\n\nListed by The Dickinson Press community ca
+ lendar\n\nhttps://www.wilton.k12.nd.us/athletics?page_no=4#857364
+LOCATION:Trinity High School\, 810 Empire Road\, Dickinson\, ND
+URL:https://www.wilton.k12.nd.us/athletics?page_no=4#857364
+GEO:46.891263;-102.798184
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:42c49135b12147c7@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270222T230000Z
 DTEND:20270223T040000Z
 SUMMARY:Girls Basketball Regional Tournament
-DESCRIPTION:In person\n\nA girls basketball regional tournament brings comp
- etitive play to Killdeer\, with teams vying for advancement.\n\nListed by 
- The Dickinson Press community calendar\n\nhttps://www.newtown.k12.nd.us/ev
- ents
+DESCRIPTION:In person\n\nA regional girls basketball tournament featuring c
+ ompetitive matchups.\n\nListed by The Dickinson Press community calendar\n
+ \nhttps://www.newtown.k12.nd.us/events
 LOCATION:1415 High St NW\, Killdeer\, ND
 URL:https://www.newtown.k12.nd.us/events
 GEO:47.3746;-102.77257
@@ -469,15 +603,14 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:100966317341d28f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:a99dbc1e0d9c6c6e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270223T230000Z
 DTEND:20270224T040000Z
 SUMMARY:Girls Basketball Regional Tournament
-DESCRIPTION:In person\n\nA girls basketball regional tournament brings comp
- etitive play to Killdeer\, with teams vying for advancement.\n\nListed by 
- The Dickinson Press community calendar\n\nhttps://www.newtown.k12.nd.us/ev
- ents
+DESCRIPTION:In person\n\nA regional girls basketball tournament featuring c
+ ompetitive matchups.\n\nListed by The Dickinson Press community calendar\n
+ \nhttps://www.newtown.k12.nd.us/events
 LOCATION:1415 High St NW\, Killdeer\, ND
 URL:https://www.newtown.k12.nd.us/events
 GEO:47.3746;-102.77257
@@ -485,15 +618,14 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:f66845f0115c0ce9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+UID:ae6bca6dfff96753@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
 DTSTART:20270225T230000Z
 DTEND:20270226T040000Z
 SUMMARY:Girls Basketball Regional Tournament
-DESCRIPTION:In person\n\nA girls basketball regional tournament brings comp
- etitive play to Killdeer\, with teams vying for advancement.\n\nListed by 
- The Dickinson Press community calendar\n\nhttps://www.newtown.k12.nd.us/ev
- ents
+DESCRIPTION:In person\n\nA regional girls basketball tournament featuring c
+ ompetitive matchups.\n\nListed by The Dickinson Press community calendar\n
+ \nhttps://www.newtown.k12.nd.us/events
 LOCATION:1415 High St NW\, Killdeer\, ND
 URL:https://www.newtown.k12.nd.us/events
 GEO:47.3746;-102.77257
@@ -502,7 +634,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a039c4ccd212b1c7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270301T160000Z
 DTEND:20270301T190000Z
 SUMMARY:Buccaneer Day!
@@ -519,7 +651,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d50d7fefa37e017d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270306T160000Z
 DTEND:20270306T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -536,7 +668,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ccb32f8bc1bedd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270313T020000Z
 DTEND:20270313T033000Z
 SUMMARY:CTRL Play: Grades 6-8
@@ -553,7 +685,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc9c1ee68405adf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270320T030000Z
 DTEND:20270320T050000Z
 SUMMARY:Teen After Hours
@@ -569,8 +701,55 @@ CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f79e4f4ade084ea6@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:University of Mary Baseball at Southwest Minnesota State University
+DESCRIPTION:In person\n\nCollege baseball action as University of Mary take
+ s on Southwest Minnesota State in a non-conference matchup.\n\nListed by T
+ he Dickinson Press community calendar\n\nhttps://goumary.com/calendar.aspx
+ ?game_id=7798&sport_id=1
+LOCATION:Marshall\, ND
+URL:https://goumary.com/calendar.aspx?game_id=7798&sport_id=1
+GEO:47.13806;-102.33296
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7f1394fa4894e178@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:University of Mary Baseball at Southwest Minnesota State University
+DESCRIPTION:In person\n\nCollege baseball action as University of Mary take
+ s on Southwest Minnesota State in a non-conference matchup.\n\nListed by T
+ he Dickinson Press community calendar\n\nhttps://goumary.com/calendar.aspx
+ ?game_id=7800&sport_id=1
+LOCATION:Marshall\, ND
+URL:https://goumary.com/calendar.aspx?game_id=7800&sport_id=1
+GEO:47.13806;-102.33296
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:49345fa00988a0df@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Parmalee featuring Rogue Royal with special guests\, Breaking Eight
+DESCRIPTION:In person\n\nParmalee featuring Rogue Royal with special guests
+ \, Breaking Eight. Doors open at 6pm.\n\nListed by The Dickinson Press com
+ munity calendar\n\nhttps://www.ndcountryfest.com/yourtowntour#dickinson
+LOCATION:West River Ice Center\, 1865 Empire Road\, Dickinson\, ND
+URL:https://www.ndcountryfest.com/yourtowntour#dickinson
+GEO:46.888747;-102.814867
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:7edf8775bbda9211@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270405T150000Z
 DTEND:20270405T180000Z
 SUMMARY:Buccaneer Day!
@@ -587,7 +766,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:27e237f3ab27a740@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270410T030000Z
 DTEND:20270410T050000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -604,7 +783,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:346afb272c2f115c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:"It's a Big Dill" Pickleball Tournament
@@ -620,8 +799,23 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3f719c2770b262b3@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:SBMC Bike and Car Show
+DESCRIPTION:In person\n\nA bike and car show featuring a display of vehicle
+ s\, from motorcycles to cars.\n\nListed by The Dickinson Press community c
+ alendar\n\nhttps://abatend.com/calendar/sbmc-bike-and-car-show/
+LOCATION:Dickinson\, ND
+URL:https://abatend.com/calendar/sbmc-bike-and-car-show/
+GEO:46.87918;-102.78962
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:edf5711f51e9aa1f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270501T010000Z
 DTEND:20270501T023000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -638,7 +832,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beef747a5bd8e0a7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270503T150000Z
 DTEND:20270503T180000Z
 SUMMARY:Buccaneer Day!
@@ -654,8 +848,24 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d02198e45291f045@medoraevents.labs.trlibrary.com
+DTSTAMP:20261217T102558Z
+DTSTART:20270508T190000Z
+DTEND:20270508T200000Z
+SUMMARY:University of Mary Softball at Southwest Minnesota State University
+DESCRIPTION:In person\n\nUniversity of Mary softball travels to face Southw
+ est Minnesota State in a road matchup.\n\nListed by The Dickinson Press co
+ mmunity calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7918&sport_i
+ d=7
+LOCATION:Marshall\, ND
+URL:https://goumary.com/calendar.aspx?game_id=7918&sport_id=7
+GEO:47.13806;-102.33296
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3bf25a325a73708c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270809T170000Z
 DTEND:20270809T180000Z
 SUMMARY:11th European Heart Congress
@@ -671,7 +881,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c521affd45622fe@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270810T030000Z
 DTEND:20270810T040000Z
 SUMMARY:11th European Heart Congress
@@ -688,7 +898,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae9aad552f07a388@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270811T000000Z
 DTEND:20270811T010000Z
 SUMMARY:11th European Heart Congress
@@ -705,7 +915,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1e833048ec6af2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261216T102339Z
+DTSTAMP:20261217T102558Z
 DTSTART:20270811T150000Z
 DTEND:20270812T000000Z
 SUMMARY:3rd European Congress on Infectious Diseases & Immunology
