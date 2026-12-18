@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "events": [
   {
    "source": "dsu",
@@ -45,52 +45,6 @@
    "extra": {},
    "id": "3e9737fb81d21fa8",
    "summary": "",
-   "source_name": "Dickinson State University"
-  },
-  {
-   "source": "dsu",
-   "source_event_id": "206440363",
-   "title": "Fall 2026 Pinning Ceremony",
-   "start": "2026-12-17T16:30:00-07:00",
-   "end": "2026-12-17T17:30:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D206440363",
-   "description": "School of Education Fall 2026 Pinning Ceremony",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "unknown",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": "Klinefelter Hall",
-    "address": null,
-    "city": "Dickinson",
-    "region": "ND",
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": "Dickinson State University",
-   "kind": "event",
-   "categories": [
-    "Dickinson State University Events"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "2ef441bce605",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {},
-   "id": "626f95dd258ac5cd",
-   "summary": "School of Education Fall 2026 Pinning Ceremony",
    "source_name": "Dickinson State University"
   },
   {
@@ -142,13 +96,13 @@
   {
    "source": "dsu",
    "source_event_id": "198228514",
-   "title": "Dickinson State University Women's Basketball vs Bismarck State College",
+   "title": "Dickinson State University Women's Basketball vs Bismarck State College - Scouting America Night",
    "start": "2026-12-18T17:00:00-07:00",
    "end": "2026-12-18T19:00:00-07:00",
    "all_day": false,
    "timezone": "America/Denver",
    "url": "https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D198228514",
-   "description": "Dickinson State University Women's Basketball vs Bismarck State College TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets: events.hometownticketing.com…",
+   "description": "Dickinson State University Women's Basketball vs Bismarck State College - Scouting America Night TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets: events.hometownticketing.com…",
    "image": null,
    "attendance": "in_person",
    "online_url": null,
@@ -182,19 +136,19 @@
    "accessibility": null,
    "extra": {},
    "id": "29a00bc148807dc3",
-   "summary": "Dickinson State University Women's Basketball vs Bismarck State College TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets…",
+   "summary": "Dickinson State University Women's Basketball vs Bismarck State College - Scouting America Night TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets…",
    "source_name": "Dickinson State University"
   },
   {
    "source": "dsu",
    "source_event_id": "205844947",
-   "title": "Dickinson State University Men's Basketball vs Bismarck State College",
+   "title": "Dickinson State University Men's Basketball vs Bismarck State College - Scouting America Night",
    "start": "2026-12-18T19:00:00-07:00",
    "end": "2026-12-18T21:00:00-07:00",
    "all_day": false,
    "timezone": "America/Denver",
    "url": "https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D205844947",
-   "description": "Dickinson State University Men's Basketball vs Bismarck State College TV: TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets: events.hometownticketing.com…",
+   "description": "Dickinson State University Men's Basketball vs Bismarck State College - Scouting America Night TV: TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets: events.hometownticketing.com…",
    "image": null,
    "attendance": "in_person",
    "online_url": null,
@@ -228,7 +182,7 @@
    "accessibility": null,
    "extra": {},
    "id": "aa0d9049de296dc0",
-   "summary": "Dickinson State University Men's Basketball vs Bismarck State College TV: TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net… Tickets…",
+   "summary": "Dickinson State University Men's Basketball vs Bismarck State College - Scouting America Night TV: TV: Consolidated Channel 18 Streaming Video: www.youtube.com… Streaming Audio: streamdb7web.securenetsystems.net……",
    "source_name": "Dickinson State University"
   },
   {
