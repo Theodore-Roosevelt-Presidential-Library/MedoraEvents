@@ -10,8 +10,27 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/cityspark.ics
 BEGIN:VEVENT
+UID:044dd7772118cb3e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20261222T210000Z
+DTEND:20261222T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c008d3edddffed52@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20261225T000000Z
 DTEND:20261225T010000Z
 SUMMARY:Christmas Eve at Living Word
@@ -31,8 +50,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f4823ed6e7627b3e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20261229T210000Z
+DTEND:20261229T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:13d4400b06f91914@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Year's Eve Skating Party
@@ -50,7 +88,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:08171582482f6498@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270101T040000Z
 DTEND:20270101T071500Z
 SUMMARY:Teen After Hours: NYE Party Edition
@@ -67,8 +105,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5e0eb690e9427cba@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270105T210000Z
+DTEND:20270105T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:d9574923a53a98b6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270109T210000Z
 DTEND:20270109T220000Z
 SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
@@ -85,7 +142,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:24a095d20d986006@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270109T223000Z
 DTEND:20270109T233000Z
 SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
@@ -101,8 +158,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d592cbe05838d23f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270112T210000Z
+DTEND:20270112T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:30f1b1afde23250d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Dickinson State University Men's Wrestling vs Dakota Wesley an Univ
@@ -120,7 +196,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bacfeb0b52b7c749@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270115T200000Z
 DTEND:20270115T230000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Dual
@@ -138,7 +214,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:14bf58c86faab542@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270115T230000Z
 DTEND:20270116T033000Z
 SUMMARY:Girls Basketball @ Killdeer
@@ -152,7 +228,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad97377490eeb9f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270116T040000Z
 DTEND:20270116T060000Z
 SUMMARY:Teen After Hours
@@ -169,7 +245,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:21834c410db1be53@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270116T150000Z
 DTEND:20270116T160000Z
 SUMMARY:Winter Optimist Basketball Tournament
@@ -186,7 +262,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:266b06d684c00048@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:American Legion Oratorical Scholarship Contest
@@ -203,7 +279,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:510a71fc3b844d7a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Open
@@ -219,8 +295,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:993ba387d42660f1@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270119T210000Z
+DTEND:20270119T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:37e513cef32c0a88@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:University of Mary Swimming & Diving at Southwest Minnesota State U
@@ -237,7 +332,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fcc79df767de2fcb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270122T230000Z
 DTEND:20270123T011500Z
 SUMMARY:Boys Basketball @ Killdeer
@@ -251,7 +346,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0979bddfa6575f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270123T150000Z
 DTEND:20270124T010000Z
 SUMMARY:Beat the Winter Blues
@@ -267,8 +362,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a2f427b9d884835b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270126T210000Z
+DTEND:20270126T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:d2ff01074de77a60@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270130T160000Z
 DTEND:20270130T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -285,7 +399,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a535e615a3ad5eaf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270201T160000Z
 DTEND:20270201T190000Z
 SUMMARY:Buccaneer Day!
@@ -301,8 +415,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f7a97d043ad0062c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270202T210000Z
+DTEND:20270202T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a40a2fcd1ade5902@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270205T003000Z
 DTEND:20270205T013000Z
 SUMMARY:Girls JV Basketball at Bowman County High School
@@ -319,7 +452,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a796f955ce0ecddf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270205T020000Z
 DTEND:20270205T030000Z
 SUMMARY:Girls JV Basketball at Bowman County High School
@@ -336,7 +469,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:91f7976504501b3a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Dickinson Athletic Booster Club Sideline Social
@@ -353,7 +486,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:628e8844e86be785@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270205T230000Z
 DTEND:20270206T040000Z
 SUMMARY:Girls Basketball @ Dickinson Trinity
@@ -367,7 +500,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d6329df987af0499@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270206T003000Z
 DTEND:20270206T013000Z
 SUMMARY:Boys Varsity Basketball at Bowman County High School
@@ -385,7 +518,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a59129c8229ac5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rogina Cusic Memorial Tennis Tournament
@@ -401,8 +534,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:beb02044e2bc4477@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270209T210000Z
+DTEND:20270209T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0e8492bc3914553b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270210T160000Z
 DTEND:20270210T203000Z
 SUMMARY:Discover DSU Day #3
@@ -421,7 +573,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8db9e65778b67c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270213T040000Z
 DTEND:20270213T060000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -437,8 +589,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3c69e8cc1105829b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270216T210000Z
+DTEND:20270217T010000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5343e3c604c25cb4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270219T230000Z
 DTEND:20270220T040000Z
 SUMMARY:Boys Basketball @ Dickinson Trinity
@@ -452,7 +623,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:608611dd0cebecfa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270220T020000Z
 DTEND:20270220T033000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -469,7 +640,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dd73629eca444ce5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:4th Annual Coca-Cola Blue Hawk Youth Basketball Tournament
@@ -487,7 +658,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1e12ebebcec15fc4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sandy Deichert Memorial 4x4 Volleyball Tournament
@@ -506,7 +677,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ac7630fb5e048a25@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270222T190000Z
 DTEND:20270222T200000Z
 SUMMARY:Girls Basketball: Region 4 Tournament
@@ -522,7 +693,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:42c49135b12147c7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270222T230000Z
 DTEND:20270223T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -536,8 +707,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5d3ea313923a7a89@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270223T210000Z
+DTEND:20270223T220000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a99dbc1e0d9c6c6e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270223T230000Z
 DTEND:20270224T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -552,7 +742,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:afdab353c81543f9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270224T013000Z
 DTEND:20270224T024500Z
 SUMMARY:(WATCH ONLINE) Dr. Laura Arnold Leibman with Dr. Shari Rabin
@@ -569,7 +759,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae6bca6dfff96753@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270225T230000Z
 DTEND:20270226T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -584,7 +774,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a039c4ccd212b1c7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270301T160000Z
 DTEND:20270301T190000Z
 SUMMARY:Buccaneer Day!
@@ -600,8 +790,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:16cdf90ee4d58846@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270302T210000Z
+DTEND:20270303T010000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:d50d7fefa37e017d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270306T160000Z
 DTEND:20270306T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -617,8 +826,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:62d7b73b3bf5521a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270309T210000Z
+DTEND:20270310T010000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b8ccb32f8bc1bedd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270313T020000Z
 DTEND:20270313T033000Z
 SUMMARY:CTRL Play: Grades 6-8
@@ -634,8 +862,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ae35ba6f148c3279@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270316T200000Z
+DTEND:20270317T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0bc9c1ee68405adf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270320T030000Z
 DTEND:20270320T050000Z
 SUMMARY:Teen After Hours
@@ -651,8 +898,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2f761981c2e1419a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270323T200000Z
+DTEND:20270324T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:7a602540abe5f80d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:University of Mary Baseball at Southwest Minnesota State University
@@ -667,7 +933,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2ffcf95c515d196d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:University of Mary Baseball at Southwest Minnesota State University
@@ -681,8 +947,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:8cccff46ace00b0d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270330T200000Z
+DTEND:20270330T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c89ca584072c3377@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270404T000000Z
 DTEND:20270404T010000Z
 SUMMARY:Parmalee featuring Rogue Royal with special guests\, Breaking Eight
@@ -697,7 +982,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7edf8775bbda9211@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270405T150000Z
 DTEND:20270405T180000Z
 SUMMARY:Buccaneer Day!
@@ -713,8 +998,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b9ccb78d657336ec@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270406T200000Z
+DTEND:20270407T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:27e237f3ab27a740@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270410T030000Z
 DTEND:20270410T050000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -730,8 +1034,46 @@ CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1458bfe6e387b016@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270413T200000Z
+DTEND:20270413T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f655665b3b13eef9@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270420T200000Z
+DTEND:20270421T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:346afb272c2f115c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:"It's a Big Dill" Pickleball Tournament
@@ -748,7 +1090,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3537b8f0f4e7c315@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SBMC Bike and Car Show
@@ -763,8 +1105,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:8c2036399c210623@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270427T200000Z
+DTEND:20270427T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:edf5711f51e9aa1f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270501T010000Z
 DTEND:20270501T023000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -781,7 +1142,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beef747a5bd8e0a7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270503T150000Z
 DTEND:20270503T180000Z
 SUMMARY:Buccaneer Day!
@@ -797,8 +1158,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:bf48d9a69317dc7f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270504T200000Z
+DTEND:20270504T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:905dc4262c4d989e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270508T190000Z
 DTEND:20270508T200000Z
 SUMMARY:University of Mary Softball at Southwest Minnesota State University
@@ -814,7 +1194,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:45086f26b5124ff4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270508T210000Z
 DTEND:20270508T220000Z
 SUMMARY:University of Mary Softball at Southwest Minnesota State University
@@ -829,8 +1209,255 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:335686122473be99@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270511T200000Z
+DTEND:20270511T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a4af823cabfb8894@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270518T200000Z
+DTEND:20270518T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b0581994d2a9b584@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270525T200000Z
+DTEND:20270525T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d993c32850b06b3a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270601T200000Z
+DTEND:20270601T210000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:97b232f836a63c6f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270608T200000Z
+DTEND:20270609T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cc7e922e52102501@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270615T200000Z
+DTEND:20270616T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e512a336952a5d63@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270622T200000Z
+DTEND:20270623T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9208a87ca32d7d84@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270629T200000Z
+DTEND:20270630T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c661e133cc42824b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270706T200000Z
+DTEND:20270707T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e10075004aea0cb0@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270713T200000Z
+DTEND:20270714T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:10d6f5dc1c1fdbe9@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270720T200000Z
+DTEND:20270721T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f1fb44cd894d8d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270727T200000Z
+DTEND:20270728T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:653a04ec678f3587@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270803T200000Z
+DTEND:20270804T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3bf25a325a73708c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270809T170000Z
 DTEND:20270809T180000Z
 SUMMARY:11th European Heart Congress
@@ -846,7 +1473,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c521affd45622fe@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270810T030000Z
 DTEND:20270810T040000Z
 SUMMARY:11th European Heart Congress
@@ -862,8 +1489,27 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:5744dd2a34b1aa47@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270810T200000Z
+DTEND:20270811T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ae9aad552f07a388@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270811T000000Z
 DTEND:20270811T010000Z
 SUMMARY:11th European Heart Congress
@@ -880,7 +1526,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1e833048ec6af2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261221T102646Z
+DTSTAMP:20261222T102432Z
 DTSTART:20270811T150000Z
 DTEND:20270812T000000Z
 SUMMARY:3rd European Congress on Infectious Diseases & Immunology
@@ -892,6 +1538,139 @@ DESCRIPTION:In person\n\nThe 3rd European Congress on Infectious Diseases &
 LOCATION:UK\, London\, New England\, ND
 URL:https://infectiousconference.org
 GEO:46.539303;-102.868036
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:82231dfe6b3b5658@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270817T200000Z
+DTEND:20270818T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e645d0b132e1143f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270824T200000Z
+DTEND:20270825T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2850d524f96e21@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270831T200000Z
+DTEND:20270901T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9e1caea391cbb321@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270907T200000Z
+DTEND:20270908T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:59f00fb709f03220@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270914T200000Z
+DTEND:20270915T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0ba5f3bea90cede6@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270921T200000Z
+DTEND:20270922T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3c02b003a8463dca@medoraevents.labs.trlibrary.com
+DTSTAMP:20261222T102432Z
+DTSTART:20270928T200000Z
+DTEND:20270929T000000Z
+SUMMARY:Craft & Chat
+DESCRIPTION:In person\n\nSolo crafting got you down? Drop in weekly for our
+  casual crafting sessions beginning Feb. 20. Meetings are informal and we 
+ welcome all project and skill levels. This is a social group\, not an inst
+ ructional class and is…\n\nListed by The Dickinson Press community calen
+ dar\n\nhttps://www.roundupweb.com/page/calendar-of-events/0803201118018036
+ 60374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
 CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT

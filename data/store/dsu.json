@@ -1,52 +1,6 @@
 {
- "fetched": "2026-12-21",
+ "fetched": "2026-12-22",
  "events": [
-  {
-   "source": "dsu",
-   "source_event_id": "206874607",
-   "title": "CAB Weekly Meetings",
-   "start": "2026-12-21T18:30:00-07:00",
-   "end": "2026-12-21T19:30:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D206874607",
-   "description": "Join the Campus Activities Board for our weekly meeting! We’ll plan upcoming events, share ideas, make decisions, and work together to create fun and engaging experiences for the DSU community.",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "unknown",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": "Student Center",
-    "address": null,
-    "city": "Dickinson",
-    "region": "ND",
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": "Dickinson State University",
-   "kind": "event",
-   "categories": [
-    "Dickinson State University Events"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "29f398a561b4",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {},
-   "id": "5d8a918d6202a2da",
-   "summary": "Join the Campus Activities Board for our weekly meeting! We’ll plan upcoming events, share ideas, make decisions, and work together to create fun and engaging experiences for the DSU community.",
-   "source_name": "Dickinson State University"
-  },
   {
    "source": "dsu",
    "source_event_id": "205917562",
