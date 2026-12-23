@@ -1,9 +1,80 @@
 {
- "generated": "2026-12-22T10:24:31+00:00",
+ "generated": "2026-12-23T10:28:08+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
  "note": "Events where calendars disagree on the start time (see extra.time_conflicts), and dates read from prose. Fix in config/overrides.yaml.",
- "count": 0,
- "events": []
+ "count": 1,
+ "events": [
+  {
+   "source": "dsu",
+   "source_event_id": "205023957",
+   "title": "Dickinson State University Men's Wrestling vs Tyler Plummer Classic",
+   "start": "2027-01-30T09:00:00-07:00",
+   "end": "2027-01-30T12:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D205023957",
+   "description": "Dickinson State University Men's Wrestling vs Tyler Plummer Classic",
+   "image": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/fc74d2ff-a558-4d48-ad55-5a1ad78131c0.large.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": null,
+   "venue": {
+    "name": "Dickinson State University",
+    "address": "N.D",
+    "city": "Dickinson",
+    "region": "ND",
+    "postal_code": null,
+    "country": "US",
+    "lat": 46.87918,
+    "lon": -102.78962
+   },
+   "organizer": "Dickinson State University",
+   "kind": "event",
+   "categories": [
+    "Athletics"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "4df622fa7087",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "time_conflicts": [
+     {
+      "source": "cityspark",
+      "start": "2027-01-30T08:00:00-07:00"
+     }
+    ]
+   },
+   "id": "b09a43978365a7f5",
+   "summary": "Dickinson State University Men's Wrestling vs Tyler Plummer Classic",
+   "source_name": "Dickinson State University",
+   "also_listed": [
+    {
+     "source": "cityspark",
+     "url": "https://bscmystics.com/calendar.aspx?game_id=3606&sport_id=14",
+     "title": "Bismarck State College Men's Wrestling at Plummer Open"
+    }
+   ],
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-23",
+   "region_label": "Dickinson, ND",
+   "area": "nearby",
+   "area_label": "Out of Medora",
+   "drive_minutes": 35,
+   "drive_label": "About 35 min from Medora",
+   "lat": 46.87918,
+   "lon": -102.78962,
+   "geo_precision": "venue"
+  }
+ ]
 }
