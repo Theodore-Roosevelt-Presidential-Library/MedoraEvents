@@ -1,52 +1,6 @@
 {
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "events": [
-  {
-   "source": "watford",
-   "source_event_id": "4806",
-   "title": "Holiday Mini Golf",
-   "start": "2026-12-23T16:00:00-06:00",
-   "end": "2026-12-23T19:00:00-06:00",
-   "all_day": false,
-   "timezone": "America/Chicago",
-   "url": "https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf",
-   "description": "HOLIDAY INDOOR MINI GOLF IS BACK!\n\nLooking for something fun to do over Christmas break? Grab your family and friends and head to the Rough Rider Center for some festive mini golf fun! Our Holiday Indoor Mini Golf is the perfect way to get out of the house, enjoy some friendly competition, and make memories with family and friends! Whether you're a mini golf pro or just playing for fun, everyone is welcome!\n\nOnly $5 per person!\n\nHOLIDAY MINI GOLF SCHEDULE:\n\nTuesday, Dec. 22 | 4 PM – 7 PM\n\nWednesday, Dec. 23 | 4 PM – 7 PM\n\nSaturday, Dec. 26 | 1 PM – 5 PM\n\nSunday, Dec. 27 | 1 PM – 5 PM\n\nMonday, Dec. 28 | 4 PM – 7 PM\n\nTuesday, Dec. 29 | 4 PM – 7 PM\n\nWednesday, Dec. 30 | 4 PM – 7 PM\n\nThursday, Dec. 31 | 11 AM – 3 PM\n\nSaturday, Jan. 2 | 1 PM – 5 PM\n\nSunday, Jan. 3 | 1 PM – 5 PM\n\nDon't let the cold weather keep you from having fun this holiday season! Come enjoy a round or two and see who can get that hole-in-one! For more information, visit www.roughridercenter.com or call 701-842-3665.",
-   "image": "https://watfordcalendar.blob.core.windows.net/public-images/4806/IndoorMiniGolf@4x.jpg",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": null,
-   "price_min": 5.0,
-   "price_max": 5.0,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": null,
-    "address": null,
-    "city": "Watford City",
-    "region": "ND",
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": null,
-   "kind": "event",
-   "categories": [
-    "Activities"
-   ],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "8ef38fb910a7",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {},
-   "id": "1c9fa30a70df0623",
-   "summary": "HOLIDAY INDOOR MINI GOLF IS BACK! Looking for something fun to do over Christmas break? Grab your family and friends and head to the Rough Rider Center for some festive mini golf fun! Our Holiday Indoor Mini Golf is the…",
-   "source_name": "Watford City events"
-  },
   {
    "source": "watford",
    "source_event_id": "4806",

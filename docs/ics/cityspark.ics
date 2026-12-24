@@ -11,7 +11,7 @@ X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/cityspark.ics
 BEGIN:VEVENT
 UID:c008d3edddffed52@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20261225T000000Z
 DTEND:20261225T010000Z
 SUMMARY:Christmas Eve at Living Word
@@ -32,7 +32,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f4823ed6e7627b3e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20261229T210000Z
 DTEND:20261229T220000Z
 SUMMARY:Craft & Chat
@@ -51,7 +51,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:13d4400b06f91914@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Year's Eve Skating Party
@@ -69,7 +69,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:08171582482f6498@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270101T040000Z
 DTEND:20270101T071500Z
 SUMMARY:Teen After Hours: NYE Party Edition
@@ -87,7 +87,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5e0eb690e9427cba@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270105T210000Z
 DTEND:20270105T220000Z
 SUMMARY:Craft & Chat
@@ -105,15 +105,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:2474a16a9ef0be37@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:60ce03428028f176@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270109T210000Z
 DTEND:20270109T220000Z
 SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
-DESCRIPTION:In person\n\nGirls varsity basketball takes part in the Trinity
-  Shoot Out.\n\nListed by The Dickinson Press community calendar\n\nhttps:/
- /www.washburncardinalsathletics.com/event/girls-varsity-basketball-trinity
- -shoot-out-2027-01-09-77361482
+DESCRIPTION:In person\n\nGirls varsity basketball action at the Trinity Sho
+ ot Out.\n\nListed by The Dickinson Press community calendar\n\nhttps://www
+ .washburncardinalsathletics.com/event/girls-varsity-basketball-trinity-sho
+ ot-out-2027-01-09-77361482
 LOCATION:Dickinson Trinity High School\, 810 Empire Rd\, Dickinson\, ND
 URL:https://www.washburncardinalsathletics.com/event/girls-varsity-basketba
  ll-trinity-shoot-out-2027-01-09-77361482
@@ -122,15 +122,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:48901011a2cba6da@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:93d39482eed81a36@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270109T223000Z
 DTEND:20270109T233000Z
 SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
-DESCRIPTION:In person\n\nGirls varsity basketball takes part in the Trinity
-  Shoot Out.\n\nListed by The Dickinson Press community calendar\n\nhttps:/
- /www.washburncardinalsathletics.com/event/boys-varsity-basketball-trinity-
- shoot-out-2027-01-09-77386509
+DESCRIPTION:In person\n\nGirls varsity basketball action at the Trinity Sho
+ ot Out.\n\nListed by The Dickinson Press community calendar\n\nhttps://www
+ .washburncardinalsathletics.com/event/boys-varsity-basketball-trinity-shoo
+ t-out-2027-01-09-77386509
 LOCATION:Dickinson Trinity High School\, 810 Empire Rd\, Dickinson\, ND
 URL:https://www.washburncardinalsathletics.com/event/boys-varsity-basketbal
  l-trinity-shoot-out-2027-01-09-77386509
@@ -140,7 +140,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d592cbe05838d23f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270112T210000Z
 DTEND:20270112T220000Z
 SUMMARY:Craft & Chat
@@ -159,7 +159,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:30f1b1afde23250d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Dickinson State University Men's Wrestling vs Dakota Wesley an Univ
@@ -176,8 +176,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1eb1ed1addae1490@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
+DTSTART:20270114T183000Z
+DTEND:20270114T200000Z
+SUMMARY:School's Out: A Documentary Film Screening
+DESCRIPTION:In person · Free\n\nWe invite you to join us for a special doc
+ umentary screening and luncheon hosted in partnership with the North Dakot
+ a OST Network.\n\nListed by The Dickinson Press community calendar\n\nhttp
+ s://www.eventbrite.com/e/schools-out-a-documentary-film-screening-tickets-
+ 2006567255677
+LOCATION:Dickinson Area Public Library\, 139 3rd St W\, Dickinson\, ND
+URL:https://www.eventbrite.com/e/schools-out-a-documentary-film-screening-t
+ ickets-2006567255677
+GEO:46.8819015473;-102.787194103
+CATEGORIES:The Dickinson Press community calendar,In person,Free,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:bacfeb0b52b7c749@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270115T200000Z
 DTEND:20270115T230000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Dual
@@ -195,7 +213,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bba2396ce490daca@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270115T230000Z
 DTEND:20270116T033000Z
 SUMMARY:Girls Basketball @ Killdeer
@@ -209,7 +227,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad97377490eeb9f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270116T040000Z
 DTEND:20270116T060000Z
 SUMMARY:Teen After Hours
@@ -226,7 +244,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:21834c410db1be53@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270116T150000Z
 DTEND:20270116T160000Z
 SUMMARY:Winter Optimist Basketball Tournament
@@ -243,7 +261,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:266b06d684c00048@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:American Legion Oratorical Scholarship Contest
@@ -260,7 +278,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:510a71fc3b844d7a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Open
@@ -277,7 +295,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:993ba387d42660f1@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270119T210000Z
 DTEND:20270119T220000Z
 SUMMARY:Craft & Chat
@@ -295,8 +313,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:f0f15fa15fea4f72@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:88ed4a8fab515e8e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270120T230000Z
 DTEND:20270121T020000Z
 SUMMARY:Bismarck State College JV Women's Basketball at Dawson Community Co
@@ -311,8 +329,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:c090113f42f5ff47@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:7f1ae343126c4914@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270121T010000Z
 DTEND:20270121T040000Z
 SUMMARY:Bismarck State College JV Women's Basketball at Dawson Community Co
@@ -327,16 +345,16 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cb94213cf3b23954@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:ec4bb0cfbee51269@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:University of Mary Swimming & Diving at Southwest Minnesota State U
  niversity
-DESCRIPTION:In person\n\nCollege swimming and diving meet featuring Univers
- ity of Mary athletes competing at Southwest Minnesota State University.\n\
- nListed by The Dickinson Press community calendar\n\nhttps://goumary.com/c
- alendar.aspx?game_id=7548&sport_id=20
+DESCRIPTION:In person\n\nUniversity of Mary swimming and diving team compet
+ es against Southwest Minnesota State.\n\nListed by The Dickinson Press com
+ munity calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7548&sport_id
+ =20
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7548&sport_id=20
 GEO:47.13806;-102.33296
@@ -345,7 +363,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:58bc1e22e774f2bb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270122T230000Z
 DTEND:20270123T011500Z
 SUMMARY:Boys Basketball @ Killdeer
@@ -359,7 +377,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0979bddfa6575f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270123T150000Z
 DTEND:20270124T010000Z
 SUMMARY:Beat the Winter Blues
@@ -376,7 +394,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a2f427b9d884835b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270126T210000Z
 DTEND:20270126T220000Z
 SUMMARY:Craft & Chat
@@ -395,7 +413,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ff01074de77a60@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270130T160000Z
 DTEND:20270130T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -412,7 +430,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a535e615a3ad5eaf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270201T160000Z
 DTEND:20270201T190000Z
 SUMMARY:Buccaneer Day!
@@ -429,7 +447,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f7a97d043ad0062c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270202T210000Z
 DTEND:20270202T220000Z
 SUMMARY:Craft & Chat
@@ -447,16 +465,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:87099b577c041c17@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:433c33344cd7a1af@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270205T003000Z
 DTEND:20270205T013000Z
 SUMMARY:Girls JV Basketball at Bowman County High School
-DESCRIPTION:In person\n\nGirls junior varsity basketball as the team travel
- s to Bowman County. A chance to catch young players in competitive high sc
- hool hoops.\n\nListed by The Dickinson Press community calendar\n\nhttps:/
- /www.washburncardinalsathletics.com/event/girls-jv-basketball-bowman-count
- y-high-school-2027-02-04-78022567
+DESCRIPTION:In person\n\nGirls junior varsity basketball travels to Bowman 
+ County for an away game.\n\nListed by The Dickinson Press community calend
+ ar\n\nhttps://www.washburncardinalsathletics.com/event/girls-jv-basketball
+ -bowman-county-high-school-2027-02-04-78022567
 LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
 URL:https://www.washburncardinalsathletics.com/event/girls-jv-basketball-bo
  wman-county-high-school-2027-02-04-78022567
@@ -465,16 +482,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:73559032fcdfd478@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:bcbbcd660115d668@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270205T020000Z
 DTEND:20270205T030000Z
 SUMMARY:Girls JV Basketball at Bowman County High School
-DESCRIPTION:In person\n\nGirls junior varsity basketball as the team travel
- s to Bowman County. A chance to catch young players in competitive high sc
- hool hoops.\n\nListed by The Dickinson Press community calendar\n\nhttps:/
- /www.washburncardinalsathletics.com/event/girls-varsity-basketball-bowman-
- county-high-school-2027-02-04-78022557
+DESCRIPTION:In person\n\nGirls junior varsity basketball travels to Bowman 
+ County for an away game.\n\nListed by The Dickinson Press community calend
+ ar\n\nhttps://www.washburncardinalsathletics.com/event/girls-varsity-baske
+ tball-bowman-county-high-school-2027-02-04-78022557
 LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
 URL:https://www.washburncardinalsathletics.com/event/girls-varsity-basketba
  ll-bowman-county-high-school-2027-02-04-78022557
@@ -484,7 +500,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:91f7976504501b3a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Dickinson Athletic Booster Club Sideline Social
@@ -501,7 +517,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:921b4ef10e8e23c3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270205T230000Z
 DTEND:20270206T040000Z
 SUMMARY:Girls Basketball @ Dickinson Trinity
@@ -514,16 +530,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:fe0843c80458284a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:1cdfa164e407632e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270206T003000Z
 DTEND:20270206T013000Z
 SUMMARY:Boys Varsity Basketball at Bowman County High School
-DESCRIPTION:In person\n\nBoys varsity basketball as the team travels to Bow
- man County. A competitive high school hoops matchup for local sports fans.
- \n\nListed by The Dickinson Press community calendar\n\nhttps://www.washbu
- rncardinalsathletics.com/event/boys-varsity-basketball-bowman-county-high-
- school-2027-02-05-78022508
+DESCRIPTION:In person\n\nBoys varsity basketball travels to Bowman County f
+ or an away game.\n\nListed by The Dickinson Press community calendar\n\nht
+ tps://www.washburncardinalsathletics.com/event/boys-varsity-basketball-bow
+ man-county-high-school-2027-02-05-78022508
 LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
 URL:https://www.washburncardinalsathletics.com/event/boys-varsity-basketbal
  l-bowman-county-high-school-2027-02-05-78022508
@@ -533,7 +548,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a59129c8229ac5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rogina Cusic Memorial Tennis Tournament
@@ -550,7 +565,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beb02044e2bc4477@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270209T210000Z
 DTEND:20270209T220000Z
 SUMMARY:Craft & Chat
@@ -569,7 +584,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0e8492bc3914553b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270210T160000Z
 DTEND:20270210T203000Z
 SUMMARY:Discover DSU Day #3
@@ -588,7 +603,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8db9e65778b67c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270213T040000Z
 DTEND:20270213T060000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -605,7 +620,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c69e8cc1105829b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270216T210000Z
 DTEND:20270217T010000Z
 SUMMARY:Craft & Chat
@@ -623,8 +638,25 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b66dd69f83154460@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
+DTSTART:20270219T193000Z
+DTEND:20270220T003000Z
+SUMMARY:Live2Lead-Glendive (26-27)
+DESCRIPTION:In person\n\nLive2Lead is a half-day leadership event with worl
+ d-class speakers and powerful tools to grow yourself and your team.\n\nLis
+ ted by The Dickinson Press community calendar\n\nhttps://www.eventbrite.co
+ m/e/live2lead-glendive-26-27-tickets-2007378956496
+LOCATION:DCC Ullman Center\, 300  College Dr.\, Glendive\, MT
+URL:https://www.eventbrite.com/e/live2lead-glendive-26-27-tickets-200737895
+ 6496
+GEO:47.085585;-104.72574
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:87acc8c7b2608246@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270219T230000Z
 DTEND:20270220T040000Z
 SUMMARY:Boys Basketball @ Dickinson Trinity
@@ -638,7 +670,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:608611dd0cebecfa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270220T020000Z
 DTEND:20270220T033000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -655,7 +687,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dd73629eca444ce5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:4th Annual Coca-Cola Blue Hawk Youth Basketball Tournament
@@ -673,7 +705,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f29d0e677c0f2b64@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sandy Deichert Memorial 4x4 Volleyball Tournament
@@ -691,14 +723,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:e215a7970b934614@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:5b728073580b6b1c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270222T190000Z
 DTEND:20270222T200000Z
 SUMMARY:Girls Basketball: Region 4 Tournament
-DESCRIPTION:In person\n\nGirls basketball regional tournament action.\n\nLi
- sted by The Dickinson Press community calendar\n\nhttps://www.wilton.k12.n
- d.us/athletics?page_no=4#857364
+DESCRIPTION:In person\n\nHigh school girls basketball teams compete in the 
+ Region 4 Tournament\, with postseason implications on the line.\n\nListed 
+ by The Dickinson Press community calendar\n\nhttps://www.wilton.k12.nd.us/
+ athletics?page_no=4#857364
 LOCATION:Trinity High School\, 810 Empire Road\, Dickinson\, ND
 URL:https://www.wilton.k12.nd.us/athletics?page_no=4#857364
 GEO:46.891263;-102.798184
@@ -707,7 +740,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bb23c677ca168a4e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270222T230000Z
 DTEND:20270223T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -723,7 +756,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5d3ea313923a7a89@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270223T210000Z
 DTEND:20270223T220000Z
 SUMMARY:Craft & Chat
@@ -742,7 +775,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1b302f29e488f5d2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270223T230000Z
 DTEND:20270224T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -758,7 +791,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:afdab353c81543f9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270224T013000Z
 DTEND:20270224T024500Z
 SUMMARY:(WATCH ONLINE) Dr. Laura Arnold Leibman with Dr. Shari Rabin
@@ -775,7 +808,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ed8f7f5d7866250f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270225T230000Z
 DTEND:20270226T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -791,7 +824,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a039c4ccd212b1c7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270301T160000Z
 DTEND:20270301T190000Z
 SUMMARY:Buccaneer Day!
@@ -808,7 +841,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:16cdf90ee4d58846@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270302T210000Z
 DTEND:20270303T010000Z
 SUMMARY:Craft & Chat
@@ -827,7 +860,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d50d7fefa37e017d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270306T160000Z
 DTEND:20270306T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -844,7 +877,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:62d7b73b3bf5521a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270309T210000Z
 DTEND:20270310T010000Z
 SUMMARY:Craft & Chat
@@ -863,7 +896,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ccb32f8bc1bedd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270313T020000Z
 DTEND:20270313T033000Z
 SUMMARY:CTRL Play: Grades 6-8
@@ -880,7 +913,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae35ba6f148c3279@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270316T200000Z
 DTEND:20270317T000000Z
 SUMMARY:Craft & Chat
@@ -899,7 +932,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc9c1ee68405adf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270320T030000Z
 DTEND:20270320T050000Z
 SUMMARY:Teen After Hours
@@ -916,7 +949,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2f761981c2e1419a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270323T200000Z
 DTEND:20270324T000000Z
 SUMMARY:Craft & Chat
@@ -934,14 +967,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:340355ed4437ef4d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:a23263b16e06b69e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:University of Mary Baseball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nUniversity of Mary baseball plays Southwest Minnes
- ota State in an away series.\n\nListed by The Dickinson Press community ca
- lendar\n\nhttps://goumary.com/calendar.aspx?game_id=7798&sport_id=1
+DESCRIPTION:In person\n\nUniversity of Mary baseball plays a two-game road 
+ series against Southwest Minnesota State.\n\nListed by The Dickinson Press
+  community calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7798&spor
+ t_id=1
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7798&sport_id=1
 GEO:47.13806;-102.33296
@@ -949,14 +983,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:2695ffabffbd461c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:8eceb7c8ace427ed@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:University of Mary Baseball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nUniversity of Mary baseball plays Southwest Minnes
- ota State in an away series.\n\nListed by The Dickinson Press community ca
- lendar\n\nhttps://goumary.com/calendar.aspx?game_id=7800&sport_id=1
+DESCRIPTION:In person\n\nUniversity of Mary baseball plays a two-game road 
+ series against Southwest Minnesota State.\n\nListed by The Dickinson Press
+  community calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7800&spor
+ t_id=1
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7800&sport_id=1
 GEO:47.13806;-102.33296
@@ -965,7 +1000,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8cccff46ace00b0d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270330T200000Z
 DTEND:20270330T210000Z
 SUMMARY:Craft & Chat
@@ -983,8 +1018,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:aaab320d32267751@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:873e03cb8f019c0b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270404T000000Z
 DTEND:20270404T010000Z
 SUMMARY:Parmalee featuring Rogue Royal with special guests\, Breaking Eight
@@ -999,7 +1034,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7edf8775bbda9211@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270405T150000Z
 DTEND:20270405T180000Z
 SUMMARY:Buccaneer Day!
@@ -1016,7 +1051,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ccb78d657336ec@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270406T200000Z
 DTEND:20270407T000000Z
 SUMMARY:Craft & Chat
@@ -1035,7 +1070,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:27e237f3ab27a740@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270410T030000Z
 DTEND:20270410T050000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -1052,7 +1087,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1458bfe6e387b016@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270413T200000Z
 DTEND:20270413T210000Z
 SUMMARY:Craft & Chat
@@ -1071,7 +1106,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f655665b3b13eef9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270420T200000Z
 DTEND:20270421T000000Z
 SUMMARY:Craft & Chat
@@ -1090,7 +1125,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:346afb272c2f115c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:"It's a Big Dill" Pickleball Tournament
@@ -1106,14 +1141,14 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:870b2c79b19d11b3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:5bf5d42a093e798e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SBMC Bike and Car Show
-DESCRIPTION:In person\n\nBike and car show featuring motorcycles and automo
- biles.\n\nListed by The Dickinson Press community calendar\n\nhttps://abat
- end.com/calendar/sbmc-bike-and-car-show/
+DESCRIPTION:In person\n\nA bike and car show from a local club\, with custo
+ m vehicles on display.\n\nListed by The Dickinson Press community calendar
+ \n\nhttps://abatend.com/calendar/sbmc-bike-and-car-show/
 LOCATION:Dickinson\, ND
 URL:https://abatend.com/calendar/sbmc-bike-and-car-show/
 GEO:46.87918;-102.78962
@@ -1122,7 +1157,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8c2036399c210623@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270427T200000Z
 DTEND:20270427T210000Z
 SUMMARY:Craft & Chat
@@ -1141,7 +1176,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:edf5711f51e9aa1f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270501T010000Z
 DTEND:20270501T023000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -1158,7 +1193,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beef747a5bd8e0a7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270503T150000Z
 DTEND:20270503T180000Z
 SUMMARY:Buccaneer Day!
@@ -1175,7 +1210,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bf48d9a69317dc7f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270504T200000Z
 DTEND:20270504T210000Z
 SUMMARY:Craft & Chat
@@ -1193,14 +1228,14 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:11ef61564162ad9d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:1f990991d3d0bccf@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270508T190000Z
 DTEND:20270508T200000Z
 SUMMARY:University of Mary Softball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nA collegiate softball game as University of Mary t
- akes on Southwest Minnesota State.\n\nListed by The Dickinson Press commun
- ity calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7918&sport_id=7
+DESCRIPTION:In person\n\nUniversity of Mary softball faces Southwest Minnes
+ ota State in a road doubleheader.\n\nListed by The Dickinson Press communi
+ ty calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7918&sport_id=7
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7918&sport_id=7
 GEO:47.13806;-102.33296
@@ -1208,14 +1243,14 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:7a45618966880761@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+UID:1aa330270aeb2929@medoraevents.labs.trlibrary.com
+DTSTAMP:20261224T102502Z
 DTSTART:20270508T210000Z
 DTEND:20270508T220000Z
 SUMMARY:University of Mary Softball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nA collegiate softball game as University of Mary t
- akes on Southwest Minnesota State.\n\nListed by The Dickinson Press commun
- ity calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7919&sport_id=7
+DESCRIPTION:In person\n\nUniversity of Mary softball faces Southwest Minnes
+ ota State in a road doubleheader.\n\nListed by The Dickinson Press communi
+ ty calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7919&sport_id=7
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7919&sport_id=7
 GEO:47.13806;-102.33296
@@ -1224,7 +1259,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:335686122473be99@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270511T200000Z
 DTEND:20270511T210000Z
 SUMMARY:Craft & Chat
@@ -1243,7 +1278,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a4af823cabfb8894@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270518T200000Z
 DTEND:20270518T210000Z
 SUMMARY:Craft & Chat
@@ -1262,7 +1297,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b0581994d2a9b584@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270525T200000Z
 DTEND:20270525T210000Z
 SUMMARY:Craft & Chat
@@ -1281,7 +1316,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d993c32850b06b3a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270601T200000Z
 DTEND:20270601T210000Z
 SUMMARY:Craft & Chat
@@ -1300,7 +1335,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:97b232f836a63c6f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270608T200000Z
 DTEND:20270609T000000Z
 SUMMARY:Craft & Chat
@@ -1319,7 +1354,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc7e922e52102501@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270615T200000Z
 DTEND:20270616T000000Z
 SUMMARY:Craft & Chat
@@ -1338,7 +1373,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e512a336952a5d63@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270622T200000Z
 DTEND:20270623T000000Z
 SUMMARY:Craft & Chat
@@ -1357,7 +1392,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9208a87ca32d7d84@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270629T200000Z
 DTEND:20270630T000000Z
 SUMMARY:Craft & Chat
@@ -1376,7 +1411,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c661e133cc42824b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270706T200000Z
 DTEND:20270707T000000Z
 SUMMARY:Craft & Chat
@@ -1395,7 +1430,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e10075004aea0cb0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270713T200000Z
 DTEND:20270714T000000Z
 SUMMARY:Craft & Chat
@@ -1414,7 +1449,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:10d6f5dc1c1fdbe9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270720T200000Z
 DTEND:20270721T000000Z
 SUMMARY:Craft & Chat
@@ -1433,7 +1468,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f1fb44cd894d8d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270727T200000Z
 DTEND:20270728T000000Z
 SUMMARY:Craft & Chat
@@ -1452,7 +1487,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:653a04ec678f3587@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270803T200000Z
 DTEND:20270804T000000Z
 SUMMARY:Craft & Chat
@@ -1471,7 +1506,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3bf25a325a73708c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270809T170000Z
 DTEND:20270809T180000Z
 SUMMARY:11th European Heart Congress
@@ -1487,7 +1522,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c521affd45622fe@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270810T030000Z
 DTEND:20270810T040000Z
 SUMMARY:11th European Heart Congress
@@ -1504,7 +1539,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5744dd2a34b1aa47@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270810T200000Z
 DTEND:20270811T000000Z
 SUMMARY:Craft & Chat
@@ -1523,7 +1558,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae9aad552f07a388@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270811T000000Z
 DTEND:20270811T010000Z
 SUMMARY:11th European Heart Congress
@@ -1540,7 +1575,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1e833048ec6af2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270811T150000Z
 DTEND:20270812T000000Z
 SUMMARY:3rd European Congress on Infectious Diseases & Immunology
@@ -1557,7 +1592,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:82231dfe6b3b5658@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270817T200000Z
 DTEND:20270818T000000Z
 SUMMARY:Craft & Chat
@@ -1576,7 +1611,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e645d0b132e1143f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270824T200000Z
 DTEND:20270825T000000Z
 SUMMARY:Craft & Chat
@@ -1595,7 +1630,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2850d524f96e21@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270831T200000Z
 DTEND:20270901T000000Z
 SUMMARY:Craft & Chat
@@ -1614,7 +1649,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9e1caea391cbb321@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270907T200000Z
 DTEND:20270908T000000Z
 SUMMARY:Craft & Chat
@@ -1633,7 +1668,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:59f00fb709f03220@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270914T200000Z
 DTEND:20270915T000000Z
 SUMMARY:Craft & Chat
@@ -1652,7 +1687,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0ba5f3bea90cede6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270921T200000Z
 DTEND:20270922T000000Z
 SUMMARY:Craft & Chat
@@ -1671,7 +1706,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c02b003a8463dca@medoraevents.labs.trlibrary.com
-DTSTAMP:20261223T102809Z
+DTSTAMP:20261224T102502Z
 DTSTART:20270928T200000Z
 DTEND:20270929T000000Z
 SUMMARY:Craft & Chat
