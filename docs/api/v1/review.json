@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-24T10:25:01+00:00",
+ "generated": "2026-12-25T10:26:22+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
  "note": "Events where calendars disagree on the start time (see extra.time_conflicts), and dates read from prose. Fix in config/overrides.yaml.",
- "count": 1,
+ "count": 2,
  "events": [
   {
    "source": "dsu",
@@ -66,7 +66,77 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "region_label": "Dickinson, ND",
+   "area": "nearby",
+   "area_label": "Out of Medora",
+   "drive_minutes": 35,
+   "drive_label": "About 35 min from Medora",
+   "lat": 46.87918,
+   "lon": -102.78962,
+   "geo_precision": "venue"
+  },
+  {
+   "source": "dsu",
+   "source_event_id": "204105562",
+   "title": "Dickinson State University Women's Wrestling vs Minot State University",
+   "start": "2027-02-12T18:00:00-07:00",
+   "end": "2027-02-12T21:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3D204105562",
+   "description": "Dickinson State University Women's Wrestling vs Minot State University",
+   "image": "https://citysparkstorage.blob.core.windows.net/portalimages/portalimages/aab838fc-5219-4aab-8ebc-cc4e311567ef.large.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": null,
+   "venue": {
+    "name": "Scott Gymnasium",
+    "address": null,
+    "city": "Dickinson",
+    "region": "ND",
+    "postal_code": null,
+    "country": "US",
+    "lat": 46.87918,
+    "lon": -102.78962
+   },
+   "organizer": "Dickinson State University",
+   "kind": "event",
+   "categories": [
+    "Athletics"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "2eca13f21131",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "time_conflicts": [
+     {
+      "source": "cityspark",
+      "start": "2027-02-12T19:00:00-07:00"
+     }
+    ]
+   },
+   "id": "5f66cc1e059bdcd6",
+   "summary": "Dickinson State University Women's Wrestling vs Minot State University",
+   "source_name": "Dickinson State University",
+   "also_listed": [
+    {
+     "source": "cityspark",
+     "url": "https://dsubluehawks.com/calendar.aspx?game_id=5599andsport_id=19",
+     "title": "Dickinson State University Women's Wrestling vs Minot State University"
+    }
+   ],
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-25",
    "region_label": "Dickinson, ND",
    "area": "nearby",
    "area_label": "Out of Medora",

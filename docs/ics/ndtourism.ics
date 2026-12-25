@@ -9,4 +9,303 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/ndtourism.ics
+BEGIN:VEVENT
+UID:5699e2afdce17292@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270111
+SUMMARY:In the Room: Sixty Years on the Front Lines of History
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.trli
+ brary.com/calendar/daily-activity/room-sixty-years-front-lines-history
+LOCATION:Theodore Roosevelt Presidential Library\, 3410 Chateau Road\, Medo
+ ra\, ND 58645\, Medora\, ND
+URL:https://www.trlibrary.com/calendar/daily-activity/room-sixty-years-fron
+ t-lines-history
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:87fa3425febf4d7d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:14th Annual Firemen's Chili Cook-Off
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/culinary-experience-events/14th-annual-firemens
+ -chili-cook
+LOCATION:Astoria Hotel & Event Center\, 363 15th St W\, Dickinson\, ND 5860
+ 1\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/culinary-experience-events/1
+ 4th-annual-firemens-chili-cook
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:574dc1a74a2b2327@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270425
+SUMMARY:2027 Medora Live Concerts
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://medora.c
+ om/medoralive/
+LOCATION:Old Town Hall Theater\, 275 Broadway\, Medora\, ND 58645\, Medora\
+ , ND
+URL:https://medora.com/medoralive/
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0f555c700da7e86a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:63rd Annual Trinity Mardi Gras
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.visi
+ tdickinson.com/events
+LOCATION:Trinity High School\, 810 Empire Rd\, Dickinson\, ND 58601\, Dicki
+ nson\, ND
+URL:https://www.visitdickinson.com/events
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:84e394bc6d79dcf6@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Be Mine Valentine Vendor Market
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/seasonal-events/be-mine-valentine-vendor-market
+LOCATION:Prairie Hills Mall\, 1681 3rd Ave W\, Dickinson\, ND 58601\, Dicki
+ nson\, ND
+URL:https://www.ndtourism.com/dickinson/events/seasonal-events/be-mine-vale
+ ntine-vendor-market
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4229cf08cf28a2a3@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Make A Splash Water Festival
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/free-events/make-splash-water-festival
+LOCATION:West River Community Center\, 2004 Fairway St\, Dickinson\, ND 586
+ 01\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/free-events/make-splash-wate
+ r-festival
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7b827880472af6a2@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:36th Annual Cabin Fever Benefit
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/concerts-live-music/36th-annual-cabin-fever-ben
+ efit
+LOCATION:Eagles Club\, 31 1st Ave E\, Dickinson\, ND 58601\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/concerts-live-music/36th-ann
+ ual-cabin-fever-benefit
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3e7227a4dbfe0eed@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Arcostrum: The Acrostrum Experience
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/concerts-live-music/arcostrum-acrostrum-experie
+ nce
+LOCATION:DSU Dorothy Stickney Auditorium\, 291 Campus Dr.\, Dickinson\, ND 
+ 58601\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/concerts-live-music/arcostru
+ m-acrostrum-experience
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:653dd526fb18d244@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Your Town Tour I Parmalee
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/concerts-live-music/your-town-tour-i-parmalee
+LOCATION:West River Ice Center\, 1865 Empire Rd\, Dickinson\, ND 58601\, Di
+ ckinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/concerts-live-music/your-tow
+ n-tour-i-parmalee
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0b243817fa7101d3@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:TITANIC I The Musical
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/concerts-live-music/titanic-i-musical
+LOCATION:DSU Dorothy Stickney Auditorium\, 291 Campus Dr.\, Dickinson\, ND 
+ 58601\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/concerts-live-music/titanic-
+ i-musical
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ced0a881c13998c8@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:The 70's Show
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/shows-performances/70s-show
+LOCATION:DSU Dorothy Stickney Auditorium\, 291 Campus Dr.\, Dickinson\, ND 
+ 58601\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/shows-performances/70s-show
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f2f3c2d20b7c5d67@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270812
+SUMMARY:Badlands Big Sticks Baseball
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/outdoor-events/badlands-big-sticks-baseball
+LOCATION:Dakota Community Bank & Trust Ballpark\, 240 2nd St SE\, Dickinson
+ \, ND 58601\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/outdoor-events/badlands-big-
+ sticks-baseball
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:97a7c2629ad19ad8@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270614
+SUMMARY:North Dakota State High School Rodeo Finals
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/bowman/events/outdoor-events/north-dakota-state-high-school-rode
+ o-finals
+LOCATION:Bowman County Fairgrounds\, 12 US-12\, Bowman\, ND 58623\, Bowman\
+ , ND
+URL:https://www.ndtourism.com/bowman/events/outdoor-events/north-dakota-sta
+ te-high-school-rodeo-finals
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0b9bd810d946a77f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:15th Annual Bakken BBQ
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/festivals-fairs/15th-annual-bakken-bbq
+LOCATION:West River Ice Center\, 1865 Empire Rd\, Dickinson\, ND 58601\, Di
+ ckinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/festivals-fairs/15th-annual-
+ bakken-bbq
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:39fb5324138d4048@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270704
+SUMMARY:RoughriderDays Fair & Expo
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.roug
+ hriderdaysfair.com/
+LOCATION:Stark County Fairgrounds / Dickinson Area\, 4024 Highway 22 S\, Di
+ ckinson\, ND 58601\, Dickinson\, ND
+URL:https://www.roughriderdaysfair.com/
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8ce63a64ce495a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270628
+SUMMARY:Roughrider Days Fair & Expo: a Rodeo and so much more
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.roug
+ hriderdaysfair.com/
+LOCATION:Stark County Fairgrounds and other various locations\, South 4024\
+ , ND-22\, Dickinson\, ND 58601\, Dickinson\, ND
+URL:https://www.roughriderdaysfair.com/
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:384a2df1df2a9589@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270705
+SUMMARY:Killdeer Mountain Roundup Rodeo 104th Annual PRCA Rodeo
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.kill
+ deermountainrounduprodeo.com/
+LOCATION:Killdeer Saddle Club Arena\, 311 ND-22 Bypass\, Killdeer\, ND 5864
+ 0\, Killdeer\, ND
+URL:https://www.killdeermountainrounduprodeo.com/
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7c85ea18e882b84b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Killdeer Mountain Roundup Rodeo Concert
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/killdeer/events/concerts-live-music/killdeer-mountain-roundup-ro
+ deo-concert
+LOCATION:Killdeer Saddle Club Arena\, 311 ND-22 Bypass\, Killdeer\, ND 5864
+ 0\, Killdeer\, ND
+URL:https://www.ndtourism.com/killdeer/events/concerts-live-music/killdeer-
+ mountain-roundup-rodeo-concert
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:165411827bd15b29@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Roughrider Days Fair & Expo I Fireworks
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://www.ndto
+ urism.com/dickinson/events/shows-performances/roughrider-days-fair-expo-i-
+ fireworks
+LOCATION:Biesiot Activities Center\, 398 State Ave. N.\, Dickinson\, ND 586
+ 01\, Dickinson\, ND
+URL:https://www.ndtourism.com/dickinson/events/shows-performances/roughride
+ r-days-fair-expo-i-fireworks
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0e0b1b238a017acd@medoraevents.labs.trlibrary.com
+DTSTAMP:20261225T102623Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270731
+SUMMARY:Badlands Big Sticks I Bird Dogs Baseball
+DESCRIPTION:In person\n\nListed by North Dakota Tourism\n\nhttps://northwoo
+ dsleague.com/badlands-big-sticks/schedule/2027-schedule/
+LOCATION:Dakota Community Bank & Trust Ballpark\, 240 2nd St SE\, Dickinson
+ \, ND 58601\, Dickinson\, ND
+URL:https://northwoodsleague.com/badlands-big-sticks/schedule/2027-schedule
+ /
+CATEGORIES:North Dakota Tourism,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

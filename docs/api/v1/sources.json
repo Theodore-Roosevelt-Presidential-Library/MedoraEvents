@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:25:01+00:00",
+ "generated": "2026-12-25T10:26:22+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": [
@@ -13,9 +13,9 @@
    "ok": true,
    "count": 107,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:23:58+00:00",
-   "seconds": 21.7
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:15+00:00",
+   "seconds": 23.2
   },
   {
    "id": "nps",
@@ -27,9 +27,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:20+00:00",
-   "seconds": 0.4
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:38+00:00",
+   "seconds": 0.5
   },
   {
    "id": "medora",
@@ -39,11 +39,11 @@
    "type": "partner",
    "region": "Medora, ND",
    "ok": true,
-   "count": 2221,
+   "count": 2222,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:20+00:00",
-   "seconds": 2.7
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:38+00:00",
+   "seconds": 3.1
   },
   {
    "id": "chateau",
@@ -55,9 +55,9 @@
    "ok": true,
    "count": 54,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:23+00:00",
-   "seconds": 0.6
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:41+00:00",
+   "seconds": 0.8
   },
   {
    "id": "chamber",
@@ -66,13 +66,12 @@
    "url": "https://medorachamber.org/events/",
    "type": "partner",
    "region": "Medora, ND",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "last_success": "2026-12-20",
-   "checked": "2026-12-24T10:24:24+00:00",
-   "using_cached_from": null,
-   "seconds": 0.3
+   "error": null,
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:42+00:00",
+   "seconds": 13.7
   },
   {
    "id": "discover",
@@ -84,9 +83,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:24+00:00",
-   "seconds": 1.1
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:56+00:00",
+   "seconds": 0.6
   },
   {
    "id": "ndchf",
@@ -95,13 +94,12 @@
    "url": "https://northdakotacowboy.org/events/",
    "type": "partner",
    "region": "Medora, ND",
-   "ok": false,
+   "ok": true,
    "count": 1,
-   "error": "FetchError: no page body (likely blocked)",
-   "last_success": "2026-12-20",
-   "checked": "2026-12-24T10:24:25+00:00",
-   "using_cached_from": "2026-12-20",
-   "seconds": 0.2
+   "error": null,
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:22:57+00:00",
+   "seconds": 15.0
   },
   {
    "id": "uncorkd",
@@ -113,9 +111,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:25+00:00",
-   "seconds": 3.6
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:12+00:00",
+   "seconds": 6.2
   },
   {
    "id": "littlemo",
@@ -127,9 +125,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:29+00:00",
-   "seconds": 0.5
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:18+00:00",
+   "seconds": 0.4
   },
   {
    "id": "boots",
@@ -141,9 +139,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:29+00:00",
-   "seconds": 0.5
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:18+00:00",
+   "seconds": 0.2
   },
   {
    "id": "badlandsministries",
@@ -155,9 +153,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:30+00:00",
-   "seconds": 1.0
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:18+00:00",
+   "seconds": 0.2
   },
   {
    "id": "shsnd",
@@ -169,9 +167,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:31+00:00",
-   "seconds": 1.8
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:19+00:00",
+   "seconds": 2.4
   },
   {
    "id": "runsignup",
@@ -183,8 +181,8 @@
    "ok": true,
    "count": 9,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:33+00:00",
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:21+00:00",
    "seconds": 0.3
   },
   {
@@ -197,9 +195,9 @@
    "ok": true,
    "count": 51,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:33+00:00",
-   "seconds": 0.2
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:21+00:00",
+   "seconds": 0.4
   },
   {
    "id": "watford",
@@ -211,8 +209,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:33+00:00",
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:22+00:00",
    "seconds": 0.3
   },
   {
@@ -225,9 +223,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:33+00:00",
-   "seconds": 0.3
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:22+00:00",
+   "seconds": 0.4
   },
   {
    "id": "cityspark",
@@ -237,11 +235,11 @@
    "type": "regional",
    "region": "Southwest North Dakota",
    "ok": true,
-   "count": 173,
+   "count": 217,
    "error": null,
-   "last_success": "2026-12-24",
-   "checked": "2026-12-24T10:24:34+00:00",
-   "seconds": 0.3
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:22+00:00",
+   "seconds": 0.4
   },
   {
    "id": "ndtourism",
@@ -251,13 +249,12 @@
    "type": "regional",
    "region": "North Dakota",
    "every_days": 3,
-   "ok": false,
-   "count": 0,
-   "error": "FetchError: Firecrawl 429: {\"success\":false,\"error\":\"Rate limit exceeded. Consumed (req/min): 11, Remaining (req/min): 0. Upgrade your plan at https://www.firecrawl.dev/app/t/a6b2255f-bffe-4b61-8aae-8ace48316265/settings?tab=bi",
-   "last_success": "2026-10-30",
-   "checked": "2026-12-24T10:24:34+00:00",
-   "using_cached_from": null,
-   "seconds": 26.9
+   "ok": true,
+   "count": 29,
+   "error": null,
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:23:23+00:00",
+   "seconds": 97.8
   },
   {
    "id": "facebook",
@@ -270,9 +267,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2026-12-23",
-   "checked": "2026-12-23T10:27:06+00:00",
-   "seconds": 62.0
+   "last_success": "2026-12-25",
+   "checked": "2026-12-25T10:25:01+00:00",
+   "seconds": 69.7
   }
  ]
 }
