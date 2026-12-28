@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-25",
+ "fetched": "2026-12-28",
  "events": [
   {
    "source": "ndtourism",
    "source_event_id": "room-sixty-years-front-lines-history",
    "title": "In the Room: Sixty Years on the Front Lines of History",
-   "start": "2026-12-23",
+   "start": "2026-12-28",
    "end": "2027-01-10",
    "all_day": true,
    "timezone": "America/Denver",
@@ -45,7 +45,7 @@
    "extra": {
     "ndtourism_url": "https://www.ndtourism.com/medora/events/top-events-legendary-featured/room-sixty-years-front-lines-history"
    },
-   "id": "5699e2afdce17292",
+   "id": "094194b50634643e",
    "summary": "",
    "source_name": "North Dakota Tourism"
   },
@@ -142,6 +142,54 @@
     "ndtourism_url": "https://www.ndtourism.com/dickinson/events/festivals-fairs/new-years-skating-party"
    },
    "id": "8fd03790e70456aa",
+   "summary": "",
+   "source_name": "North Dakota Tourism"
+  },
+  {
+   "source": "ndtourism",
+   "source_event_id": "8th-annual-winterfest",
+   "title": "8th Annual Winterfest",
+   "start": "2027-01-16",
+   "end": null,
+   "all_day": true,
+   "timezone": "America/Denver",
+   "url": "https://www.ndtourism.com/dickinson/events/festivals-fairs/8th-annual-winterfest",
+   "description": "",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": null,
+   "venue": {
+    "name": "Prairie Hills Mall",
+    "address": "1681 3rd Ave W, Dickinson, ND 58601",
+    "city": "Dickinson",
+    "region": "ND",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": null,
+   "kind": "event",
+   "categories": [
+    "Festivals Fairs"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "d1836c3bbf36",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "ndtourism_url": "https://www.ndtourism.com/dickinson/events/festivals-fairs/8th-annual-winterfest"
+   },
+   "id": "1317cb5cccdf7c2c",
    "summary": "",
    "source_name": "North Dakota Tourism"
   },
