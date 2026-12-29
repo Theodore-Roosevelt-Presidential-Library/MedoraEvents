@@ -11,42 +11,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://medoraevents.labs.trlibrary.com/ics/nearby.ics
 BEGIN:VEVENT
-UID:e1c08c226bb31d0d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
-DTSTART:20261228T220000Z
-DTEND:20261229T010000Z
-SUMMARY:Holiday Mini Golf
-DESCRIPTION:In person · Paid\n\nHOLIDAY INDOOR MINI GOLF IS BACK! Looking 
- for something fun to do over Christmas break? Grab your family and friends
-  and head to the Rough Rider Center for some festive mini golf fun! Our Ho
- liday Indoor Mini Golf is the…\n\nListed by Watford City events\n\nhttps
- ://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Golf
-LOCATION:Watford City\, ND
-URL:https://www.visitwatfordcity.com/Calendar/Details/4806/Holiday-Mini-Gol
- f
-CATEGORIES:Watford City events,In person,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:10004c4baf2c34a9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
-DTSTART:20261229T013000Z
-DTEND:20261229T023000Z
-SUMMARY:CAB Weekly Meetings
-DESCRIPTION:In person\n\nJoin the Campus Activities Board for our weekly me
- eting! We’ll plan upcoming events\, share ideas\, make decisions\, and w
- ork together to create fun and engaging experiences for the DSU community.
- \n\nListed by Dickinson State University\n\nhttps://dickinsonstate.edu/eve
- nts/?trumbaEmbed=view%3Devent%26eventid%3D206874608
-LOCATION:Student Center\, Dickinson\, ND
-URL:https://dickinsonstate.edu/events/?trumbaEmbed=view%3Devent%26eventid%3
- D206874608
-CATEGORIES:Dickinson State University,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:5bc7a4e40ae53585@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261229T190000Z
 DTEND:20261229T220000Z
 SUMMARY:The Little Elf Workshop
@@ -63,7 +29,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f4823ed6e7627b3e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261229T210000Z
 DTEND:20261229T220000Z
 SUMMARY:Craft & Chat
@@ -82,7 +48,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:517ba41288d0442f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261229T220000Z
 DTEND:20261230T010000Z
 SUMMARY:Holiday Mini Golf
@@ -99,7 +65,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:558a803121e6fe31@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261230T060000Z
 DTEND:20261230T070000Z
 SUMMARY:WRBC Winter Bucking Bonanza
@@ -115,8 +81,26 @@ CATEGORIES:Watford City events,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:455472d19d42df82@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20261230T170000Z
+DTEND:20261230T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:7d57f1b6fbc21272@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261230T220000Z
 DTEND:20261231T010000Z
 SUMMARY:Holiday Mini Golf
@@ -133,7 +117,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2725d7bd44e7a820@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261231T030000Z
 DTEND:20261231T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -151,7 +135,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4b297b56e66a07e9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20261231T170000Z
 DTEND:20261231T210000Z
 SUMMARY:Holiday Mini Golf
@@ -168,7 +152,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:13d4400b06f91914@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270101T010000Z
 DTEND:20270101T040000Z
 SUMMARY:New Year's Eve Skating Party
@@ -186,7 +170,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4dbf76945d46194@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270101T020000Z
 DTEND:20270101T030000Z
 SUMMARY:2026 Leather & Lace
@@ -203,7 +187,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:08171582482f6498@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270101T040000Z
 DTEND:20270101T071500Z
 SUMMARY:Teen After Hours: NYE Party Edition
@@ -221,7 +205,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:06abdde8c1427761@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027 New Year's Day Virtual 5K - Beulah
@@ -238,7 +222,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ce9a3e5a4df85ce7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270101T173000Z
 DTEND:20270101T183000Z
 SUMMARY:Sensory Story-Time
@@ -256,7 +240,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:427e8e13ba2753e2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270101T180000Z
 DTEND:20270101T190000Z
 SUMMARY:First Day Hike
@@ -274,7 +258,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4716914c21787f3d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270102T000000Z
 DTEND:20270102T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Valley City State 
@@ -293,7 +277,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e0cdded97f24e1ff@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270102T020000Z
 DTEND:20270102T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Valley City State Un
@@ -312,7 +296,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:10857648b3e05ed8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270102T190000Z
 DTEND:20270102T230000Z
 SUMMARY:Holiday Mini Golf
@@ -329,7 +313,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb6d861e31e7123@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Mayville State Uni
@@ -348,7 +332,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:01e9504fecfd875a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Mayville State Unive
@@ -367,7 +351,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e00f0f855523f537@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270103T190000Z
 DTEND:20270103T230000Z
 SUMMARY:Holiday Mini Golf
@@ -384,7 +368,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e995005f7bf49eb5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270105T013000Z
 DTEND:20270105T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -401,7 +385,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5e0eb690e9427cba@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270105T210000Z
 DTEND:20270105T220000Z
 SUMMARY:Craft & Chat
@@ -419,8 +403,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:58fe649e4a075448@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270106T170000Z
+DTEND:20270106T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:423440fe6cdaf2e3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
 SUMMARY:Dickinson State University Men's Wrestling vs Montana State Univers
@@ -438,7 +440,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aa86f4d21e89badf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270107T030000Z
 DTEND:20270107T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -456,7 +458,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ee5fcaf2c1573795@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270107T230000Z
 DTEND:20270108T010000Z
 SUMMARY:Writers Open Studio #1
@@ -473,7 +475,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6b57bb998760e6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:Dickinson State University Men's Wrestling at University of Jamesto
@@ -489,7 +491,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:628378f601b8f20e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270108T173000Z
 DTEND:20270108T183000Z
 SUMMARY:Sensory Story-Time
@@ -507,7 +509,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4854d819ed8cd142@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270109T160000Z
 DTEND:20270109T220000Z
 SUMMARY:Clay Sculpting Open Studio- January
@@ -524,8 +526,29 @@ CATEGORIES:Watford City events,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:4e28cd6bf500bd93@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:4fb07fc3ae0ea289@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Coffee with the Legislators - State Funds
+DESCRIPTION:In person\n\nJoin the Dickinson Area Chamber of Commerce for ou
+ r Coffee with the Legislators Series this winter! These informal morning c
+ onversations are an opportunity to connect with our North Dakota legislato
+ rs\, hear updates\, ask…\n\nListed by The Dickinson Press community cale
+ ndar\n\nhttps://www.facebook.com/events/1723329406039210/?acontext=%7B%22e
+ vent_action_history%22%3A[%7B%22mechanism%22%3A%22lov_feed%22%2C%22surface
+ %22%3A%22bookmark%22%7D]%2C%22ref_notif_type%22%3Anull%7D
+LOCATION:Dickinson Area Public Library\, 139 3rd St W\, Dickinson\, ND
+URL:https://www.facebook.com/events/1723329406039210/?acontext=%7B%22event_
+ action_history%22%3A[%7B%22mechanism%22%3A%22lov_feed%22%2C%22surface%22%3
+ A%22bookmark%22%7D]%2C%22ref_notif_type%22%3Anull%7D
+GEO:46.8819015473;-102.787194103
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:70d2b6c77c0102ff@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270109T210000Z
 DTEND:20270109T220000Z
 SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
@@ -541,8 +564,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:41adad54e0d47d5c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:78e3394c35ff876c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270109T223000Z
 DTEND:20270109T233000Z
 SUMMARY:Girls Varsity Basketball: Trinity Shoot Out
@@ -559,7 +582,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:68027ad477aca766@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270110T070000Z
 DTEND:20270118T065500Z
 SUMMARY:2027 DSU Alumni & Friends Caribbean Cruise
@@ -577,7 +600,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:40e98a9fd78d3c3c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270110T210000Z
 DTEND:20270111T000000Z
 SUMMARY:Dickinson State University Women's Wrestling vs University of James
@@ -594,7 +617,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0c7d718dbb6fb850@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Residual registration
@@ -608,7 +631,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d1dd43c9267ff08b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -625,7 +648,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d592cbe05838d23f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270112T210000Z
 DTEND:20270112T220000Z
 SUMMARY:Craft & Chat
@@ -643,8 +666,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3a2db922fdcd0afe@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270113T170000Z
+DTEND:20270113T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:7b69188d02cfc8de@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -662,7 +703,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:30f1b1afde23250d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Dickinson State University Men's Wrestling vs Dakota Wesley an Univ
@@ -680,7 +721,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb1ed1addae1490@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270114T183000Z
 DTEND:20270114T200000Z
 SUMMARY:School's Out: A Documentary Film Screening
@@ -698,7 +739,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:17aef67276f6b2dc@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270114T230000Z
 DTEND:20270115T010000Z
 SUMMARY:Artist's Open Studio: January
@@ -716,7 +757,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b251978d39f8691d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270115T173000Z
 DTEND:20270115T183000Z
 SUMMARY:Sensory Story-Time
@@ -734,7 +775,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bacfeb0b52b7c749@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270115T200000Z
 DTEND:20270115T230000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Dual
@@ -752,7 +793,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bba2396ce490daca@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270115T230000Z
 DTEND:20270116T033000Z
 SUMMARY:Girls Basketball @ Killdeer
@@ -766,7 +807,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f1b539fb5c254298@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270116T000000Z
 DTEND:20270116T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs University of Prov
@@ -785,7 +826,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5575d0cfe6bd9148@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270116T020000Z
 DTEND:20270116T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs University of Provid
@@ -804,7 +845,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad97377490eeb9f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270116T040000Z
 DTEND:20270116T060000Z
 SUMMARY:Teen After Hours
@@ -821,7 +862,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:87fa3425febf4d7d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:14th Annual Firemen's Chili Cook-Off
@@ -837,7 +878,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1317cb5cccdf7c2c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:8th Annual Winterfest
@@ -852,7 +893,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:21834c410db1be53@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270116T150000Z
 DTEND:20270116T160000Z
 SUMMARY:Winter Optimist Basketball Tournament
@@ -869,7 +910,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:266b06d684c00048@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:American Legion Oratorical Scholarship Contest
@@ -886,7 +927,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:510a71fc3b844d7a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270116T160000Z
 DTEND:20270116T190000Z
 SUMMARY:Dickinson State University Women's Wrestling at Chadron Sta te Open
@@ -903,7 +944,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:97237114f570e076@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Montana State Univ
@@ -922,7 +963,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1665bb9733941816@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270117T020000Z
 DTEND:20270117T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Montana State Univer
@@ -941,7 +982,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:626c1ab47476c1c5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270117T140000Z
 DTEND:20270118T030000Z
 SUMMARY:Winter Optimist Youth Basketball
@@ -955,7 +996,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f0ffb69a2e764927@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Martin Luther King Jr. holiday
@@ -969,7 +1010,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f28f1cf65f639118@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270119T013000Z
 DTEND:20270119T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -986,7 +1027,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cd3af472487e063@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270119T200000Z
 DTEND:20270119T230000Z
 SUMMARY:Intelligent Design Book event
@@ -1003,7 +1044,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:993ba387d42660f1@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270119T210000Z
 DTEND:20270119T220000Z
 SUMMARY:Craft & Chat
@@ -1022,7 +1063,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a5f1283a07d134f5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270119T230000Z
 DTEND:20270120T010000Z
 SUMMARY:Writers Open Studio #2
@@ -1038,8 +1079,26 @@ CATEGORIES:Watford City events,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:d65ec4a270e5b784@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:3be79be7893ee925@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270120T170000Z
+DTEND:20270120T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:182546c27b119817@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270120T230000Z
 DTEND:20270121T020000Z
 SUMMARY:Bismarck State College JV Women's Basketball at Dawson Community Co
@@ -1054,8 +1113,8 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:ce6f056a04f07586@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:f3349ca6d7845119@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270121T010000Z
 DTEND:20270121T040000Z
 SUMMARY:Bismarck State College JV Women's Basketball at Dawson Community Co
@@ -1070,8 +1129,24 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:c808991d2a28a985@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270121T020000Z
+DTEND:20270121T030000Z
+SUMMARY:Bismarck State College JV Men's Basketball at Dawson Community Coll
+ ege
+DESCRIPTION:In person\n\nBismarck State College JV Men's Basketball at Daws
+ on Community College\n\nListed by The Dickinson Press community calendar\n
+ \nhttps://bscmystics.com/calendar.aspx?game_id=3561&sport_id=25
+LOCATION:Glendive\, MT
+URL:https://bscmystics.com/calendar.aspx?game_id=3561&sport_id=25
+GEO:47.10529;-104.71246
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:42cc9b2f863c2440@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270121T030000Z
 DTEND:20270121T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1088,16 +1163,15 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:9ed010ddefcc2966@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:f68a09687b002050@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:University of Mary Swimming & Diving at Southwest Minnesota State U
  niversity
-DESCRIPTION:In person\n\nA collegiate swimming and diving meet featuring th
- e University of Mary and Southwest Minnesota State.\n\nListed by The Dicki
- nson Press community calendar\n\nhttps://goumary.com/calendar.aspx?game_id
- =7548&sport_id=20
+DESCRIPTION:In person\n\nUniversity of Mary swimming and diving competes at
+  Southwest Minnesota State.\n\nListed by The Dickinson Press community cal
+ endar\n\nhttps://goumary.com/calendar.aspx?game_id=7548&sport_id=20
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7548&sport_id=20
 GEO:47.13806;-102.33296
@@ -1106,7 +1180,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:70829b67e9a06345@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270122T060000Z
 DTEND:20270123T060000Z
 SUMMARY:McKenzie County Ag Expo Arenacross
@@ -1123,7 +1197,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c666b1ac53fed19a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270122T173000Z
 DTEND:20270122T183000Z
 SUMMARY:Sensory Story-Time
@@ -1141,7 +1215,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:58bc1e22e774f2bb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270122T230000Z
 DTEND:20270123T011500Z
 SUMMARY:Boys Basketball @ Killdeer
@@ -1155,7 +1229,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:582aa58bbf424297@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270123T010000Z
 DTEND:20270123T040000Z
 SUMMARY:Dickinson State University Women's Wrestling vs Bismarck State Coll
@@ -1172,7 +1246,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc0979bddfa6575f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270123T150000Z
 DTEND:20270124T010000Z
 SUMMARY:Beat the Winter Blues
@@ -1189,7 +1263,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0ef15d9c141cfbe3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270123T150000Z
 DTEND:20270123T190000Z
 SUMMARY:DSU Blue Hawks Cheer Invite Home Competition
@@ -1204,7 +1278,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b365fc7ee04c57eb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270124T200000Z
 DTEND:20270124T220000Z
 SUMMARY:Dickinson State University Women's JV Basketball vs Dawson Communit
@@ -1222,7 +1296,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:105ddfdbda6b5c11@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270124T220000Z
 DTEND:20270125T000000Z
 SUMMARY:Dickinson State University Men's JV Basketball vs Dawson Community 
@@ -1240,7 +1314,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8298bb6f63c5d222@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1257,7 +1331,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a2f427b9d884835b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270126T210000Z
 DTEND:20270126T220000Z
 SUMMARY:Craft & Chat
@@ -1276,7 +1350,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9d7c6c17ef61a5fd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270126T230000Z
 DTEND:20270127T010000Z
 SUMMARY:Artist's Open Studio: January #2
@@ -1294,7 +1368,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec206ca3024dda7b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270127T020000Z
 DTEND:20270127T031500Z
 SUMMARY:Investment Workshop
@@ -1309,8 +1383,26 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f91577e5e4c0c381@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270127T170000Z
+DTEND:20270127T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:4f6a6d0e256f5f3e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1328,7 +1420,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0f555c700da7e86a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:63rd Annual Trinity Mardi Gras
@@ -1342,7 +1434,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:73012127982c6882@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270129T173000Z
 DTEND:20270129T183000Z
 SUMMARY:Sensory Story-Time
@@ -1360,7 +1452,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b8bf54b937080fa4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270130T060000Z
 DTEND:20270130T070000Z
 SUMMARY:Sippin' Singin' Slayin'
@@ -1377,7 +1469,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b09a43978365a7f5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270130T160000Z
 DTEND:20270130T190000Z
 SUMMARY:Dickinson State University Men's Wrestling vs Tyler Plummer Classic
@@ -1393,7 +1485,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d2ff01074de77a60@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270130T160000Z
 DTEND:20270130T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -1409,8 +1501,29 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:13a2f5612bfd622e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270130T170000Z
+DTEND:20270130T190000Z
+SUMMARY:Coffee with the Legislators - AI & Banking
+DESCRIPTION:In person\n\nJoin the Dickinson Area Chamber of Commerce for ou
+ r Coffee with the Legislators Series this winter! These informal morning c
+ onversations are an opportunity to connect with our North Dakota legislato
+ rs\, hear updates\, ask…\n\nListed by The Dickinson Press community cale
+ ndar\n\nhttps://www.facebook.com/events/1827670511796211/?acontext=%7B%22e
+ vent_action_history%22%3A[%7B%22mechanism%22%3A%22lov_feed%22%2C%22surface
+ %22%3A%22bookmark%22%7D]%2C%22ref_notif_type%22%3Anull%7D
+LOCATION:Dickinson Area Public Library\, 139 3rd St W\, Dickinson\, ND
+URL:https://www.facebook.com/events/1827670511796211/?acontext=%7B%22event_
+ action_history%22%3A[%7B%22mechanism%22%3A%22lov_feed%22%2C%22surface%22%3
+ A%22bookmark%22%7D]%2C%22ref_notif_type%22%3Anull%7D
+GEO:46.8819015473;-102.787194103
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a535e615a3ad5eaf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270201T160000Z
 DTEND:20270201T190000Z
 SUMMARY:Buccaneer Day!
@@ -1427,7 +1540,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7b5e1b30ba7eb4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270202T013000Z
 DTEND:20270202T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1444,7 +1557,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9317483f639bb832@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270202T160000Z
 DTEND:20270203T000000Z
 SUMMARY:Farm & Ranch Show 2027
@@ -1461,7 +1574,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f7a97d043ad0062c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270202T210000Z
 DTEND:20270202T220000Z
 SUMMARY:Craft & Chat
@@ -1480,7 +1593,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:251fcb2c17fe1c6d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270203T160000Z
 DTEND:20270203T220000Z
 SUMMARY:Farm & Ranch Show 2027
@@ -1496,8 +1609,26 @@ CATEGORIES:Watford City events,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:1b522026bf667d3c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270203T170000Z
+DTEND:20270203T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a9a2a750514b1493@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270204T030000Z
 DTEND:20270204T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1514,15 +1645,15 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:c2616bd4c3ecc4c3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:8ac8e7eb41039e24@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270205T003000Z
 DTEND:20270205T013000Z
 SUMMARY:Girls JV Basketball at Bowman County High School
-DESCRIPTION:In person\n\nGirls junior varsity basketball travels to Bowman 
- County for a road game.\n\nListed by The Dickinson Press community calenda
- r\n\nhttps://www.washburncardinalsathletics.com/event/girls-jv-basketball-
- bowman-county-high-school-2027-02-04-78022567
+DESCRIPTION:In person\n\nHigh school girls junior varsity basketball as the
+  team travels to Bowman County.\n\nListed by The Dickinson Press community
+  calendar\n\nhttps://www.washburncardinalsathletics.com/event/girls-jv-bas
+ ketball-bowman-county-high-school-2027-02-04-78022567
 LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
 URL:https://www.washburncardinalsathletics.com/event/girls-jv-basketball-bo
  wman-county-high-school-2027-02-04-78022567
@@ -1531,15 +1662,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:f84ebec285189620@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:d4e143772e60da7c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270205T020000Z
 DTEND:20270205T030000Z
 SUMMARY:Girls JV Basketball at Bowman County High School
-DESCRIPTION:In person\n\nGirls junior varsity basketball travels to Bowman 
- County for a road game.\n\nListed by The Dickinson Press community calenda
- r\n\nhttps://www.washburncardinalsathletics.com/event/girls-varsity-basket
- ball-bowman-county-high-school-2027-02-04-78022557
+DESCRIPTION:In person\n\nHigh school girls junior varsity basketball as the
+  team travels to Bowman County.\n\nListed by The Dickinson Press community
+  calendar\n\nhttps://www.washburncardinalsathletics.com/event/girls-varsit
+ y-basketball-bowman-county-high-school-2027-02-04-78022557
 LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
 URL:https://www.washburncardinalsathletics.com/event/girls-varsity-basketba
  ll-bowman-county-high-school-2027-02-04-78022557
@@ -1549,7 +1680,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:91f7976504501b3a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Dickinson Athletic Booster Club Sideline Social
@@ -1566,7 +1697,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3276771185e879ec@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270205T173000Z
 DTEND:20270205T183000Z
 SUMMARY:Sensory Story-Time
@@ -1584,7 +1715,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:921b4ef10e8e23c3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270205T230000Z
 DTEND:20270206T040000Z
 SUMMARY:Girls Basketball @ Dickinson Trinity
@@ -1598,7 +1729,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ca06492d28676efa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270206T000000Z
 DTEND:20270206T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Bellevue Universit
@@ -1616,15 +1747,15 @@ CATEGORIES:Dickinson State University,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:307c4f2ca6ceb89b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:d5d9bd9faeefd5f9@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270206T003000Z
 DTEND:20270206T013000Z
 SUMMARY:Boys Varsity Basketball at Bowman County High School
-DESCRIPTION:In person\n\nBoys varsity basketball travels to Bowman County f
- or a road game.\n\nListed by The Dickinson Press community calendar\n\nhtt
- ps://www.washburncardinalsathletics.com/event/boys-varsity-basketball-bowm
- an-county-high-school-2027-02-05-78022508
+DESCRIPTION:In person\n\nHigh school boys varsity basketball as the team tr
+ avels to Bowman County.\n\nListed by The Dickinson Press community calenda
+ r\n\nhttps://www.washburncardinalsathletics.com/event/boys-varsity-basketb
+ all-bowman-county-high-school-2027-02-05-78022508
 LOCATION:Bowman County High School\, 102 8th Ave SW\, Bowman\, ND
 URL:https://www.washburncardinalsathletics.com/event/boys-varsity-basketbal
  l-bowman-county-high-school-2027-02-05-78022508
@@ -1634,7 +1765,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0dcfc032586cecf5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270206T020000Z
 DTEND:20270206T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Bellevue University
@@ -1652,7 +1783,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:84e394bc6d79dcf6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Be Mine Valentine Vendor Market
@@ -1667,7 +1798,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:01336a43822b0719@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Dickinson Athletic Booster Club Sideline Social
@@ -1686,7 +1817,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4229cf08cf28a2a3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Make A Splash Water Festival
@@ -1701,7 +1832,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a59129c8229ac5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rogina Cusic Memorial Tennis Tournament
@@ -1718,7 +1849,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e709886e345a041f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270206T130000Z
 DTEND:20270207T010000Z
 SUMMARY:Roughrider Judging
@@ -1735,7 +1866,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9277b4d887384ac7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270207T000000Z
 DTEND:20270207T020000Z
 SUMMARY:Dickinson State University Women's Basketball vs Dakota State Unive
@@ -1754,7 +1885,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f55b322ff74625dc@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270207T020000Z
 DTEND:20270207T040000Z
 SUMMARY:Dickinson State University Men's Basketball vs Dakota State Univers
@@ -1773,7 +1904,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3549f859a3cfaf95@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270207T200000Z
 DTEND:20270207T220000Z
 SUMMARY:Dickinson State University Women's JV Basketball vs Little Big Horn
@@ -1791,7 +1922,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b28eea4f19ea5fe5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270207T220000Z
 DTEND:20270208T000000Z
 SUMMARY:Dickinson State University Men's JV Basketball vs Little Big Horn C
@@ -1809,7 +1940,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:95e40735051c2cb0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Enrollment census date
@@ -1823,7 +1954,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d8031312f2d87366@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270209T013000Z
 DTEND:20270209T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -1840,7 +1971,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f5aa64bab68e4c8e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270209T140000Z
 DTEND:20270209T230000Z
 SUMMARY:Math Counts
@@ -1855,7 +1986,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beb02044e2bc4477@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270209T210000Z
 DTEND:20270209T220000Z
 SUMMARY:Craft & Chat
@@ -1874,7 +2005,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0e8492bc3914553b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270210T160000Z
 DTEND:20270210T203000Z
 SUMMARY:Discover DSU Day #3
@@ -1892,8 +2023,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:47aace61b9a95799@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270210T170000Z
+DTEND:20270210T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:98e4a4a8c743d490@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270211T030000Z
 DTEND:20270211T040000Z
 SUMMARY:Blue Hawk Theatre Guild Weekly Meet Up
@@ -1911,7 +2060,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:53a40f442a8a637c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270211T150000Z
 DTEND:20270212T000000Z
 SUMMARY:Science Olympiad
@@ -1928,7 +2077,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ef1fad5ceb077f08@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Dickinson State University Men's Track and Field at SDSU In door Cl
@@ -1946,7 +2095,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7affb30ed2761bb5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270212T173000Z
 DTEND:20270212T183000Z
 SUMMARY:Sensory Story-Time
@@ -1964,7 +2113,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5f66cc1e059bdcd6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270213T010000Z
 DTEND:20270213T040000Z
 SUMMARY:Dickinson State University Women's Wrestling vs Minot State Univers
@@ -1981,7 +2130,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3165f2fcd78ec4b6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270213T020000Z
 DTEND:20270213T050000Z
 SUMMARY:Dickinson State University Women's Wrestling vs University of Provi
@@ -1998,7 +2147,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8db9e65778b67c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270213T040000Z
 DTEND:20270213T060000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -2015,7 +2164,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7b827880472af6a2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:36th Annual Cabin Fever Benefit
@@ -2030,7 +2179,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:61cb0831002115bf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270213T233030Z
 DTEND:20270214T003030Z
 SUMMARY:Lover's Lane | Valentine's Day Comedy Show
@@ -2048,7 +2197,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:04f290f1ad6fa8e7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270214T010000Z
 DTEND:20270214T030000Z
 SUMMARY:Tap Into Soul
@@ -2066,7 +2215,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c18e6c1e6d325e43@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:President's Day holiday
@@ -2080,7 +2229,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3df816a9328e13f3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270216T013000Z
 DTEND:20270216T023000Z
 SUMMARY:CAB Weekly Meetings
@@ -2097,7 +2246,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c69e8cc1105829b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270216T210000Z
 DTEND:20270217T010000Z
 SUMMARY:Craft & Chat
@@ -2115,8 +2264,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a8611a458d33699f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270217T170000Z
+DTEND:20270217T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:dc6f376e6bd23e75@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270219T173000Z
 DTEND:20270219T183000Z
 SUMMARY:Sensory Story-Time
@@ -2134,7 +2301,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b66dd69f83154460@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270219T193000Z
 DTEND:20270220T003000Z
 SUMMARY:Live2Lead-Glendive (26-27)
@@ -2151,7 +2318,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:87acc8c7b2608246@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270219T230000Z
 DTEND:20270220T040000Z
 SUMMARY:Boys Basketball @ Dickinson Trinity
@@ -2165,7 +2332,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:608611dd0cebecfa@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270220T020000Z
 DTEND:20270220T033000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -2182,7 +2349,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dd73629eca444ce5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:4th Annual Coca-Cola Blue Hawk Youth Basketball Tournament
@@ -2200,7 +2367,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f29d0e677c0f2b64@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sandy Deichert Memorial 4x4 Volleyball Tournament
@@ -2218,14 +2385,14 @@ CATEGORIES:The Dickinson Press community calendar,In person,Paid,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:45b6d18104667fba@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:6c16af1ffba4820b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270222T190000Z
 DTEND:20270222T200000Z
 SUMMARY:Girls Basketball: Region 4 Tournament
-DESCRIPTION:In person\n\nHigh school girls basketball teams compete in the 
- Region 4 Tournament.\n\nListed by The Dickinson Press community calendar\n
- \nhttps://www.wilton.k12.nd.us/athletics?page_no=4#857364
+DESCRIPTION:In person\n\nA girls high school regional basketball tournament
+ .\n\nListed by The Dickinson Press community calendar\n\nhttps://www.wilto
+ n.k12.nd.us/athletics?page_no=4#857364
 LOCATION:Trinity High School\, 810 Empire Road\, Dickinson\, ND
 URL:https://www.wilton.k12.nd.us/athletics?page_no=4#857364
 GEO:46.891263;-102.798184
@@ -2234,7 +2401,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bb23c677ca168a4e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270222T230000Z
 DTEND:20270223T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -2250,7 +2417,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5d3ea313923a7a89@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270223T210000Z
 DTEND:20270223T220000Z
 SUMMARY:Craft & Chat
@@ -2269,7 +2436,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1b302f29e488f5d2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270223T230000Z
 DTEND:20270224T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -2285,7 +2452,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:afdab353c81543f9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270224T013000Z
 DTEND:20270224T024500Z
 SUMMARY:(WATCH ONLINE) Dr. Laura Arnold Leibman with Dr. Shari Rabin
@@ -2301,8 +2468,26 @@ CATEGORIES:The Dickinson Press community calendar,Virtual,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:48751eefdbf9dd3e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270224T170000Z
+DTEND:20270224T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ed8f7f5d7866250f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270225T230000Z
 DTEND:20270226T040000Z
 SUMMARY:Girls Basketball Regional Tournament
@@ -2318,7 +2503,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3e7227a4dbfe0eed@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Arcostrum: The Acrostrum Experience
@@ -2334,7 +2519,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:36344632a6955a44@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270226T173000Z
 DTEND:20270226T183000Z
 SUMMARY:Sensory Story-Time
@@ -2352,7 +2537,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a039c4ccd212b1c7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270301T160000Z
 DTEND:20270301T190000Z
 SUMMARY:Buccaneer Day!
@@ -2369,7 +2554,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:16cdf90ee4d58846@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270302T210000Z
 DTEND:20270303T010000Z
 SUMMARY:Craft & Chat
@@ -2387,8 +2572,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:c9f9ed940844eb5a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270303T170000Z
+DTEND:20270303T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:efcab6681de36f24@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270305T173000Z
 DTEND:20270305T183000Z
 SUMMARY:Sensory Story-Time
@@ -2406,7 +2609,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d50d7fefa37e017d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270306T160000Z
 DTEND:20270306T170000Z
 SUMMARY:Double Dinks: Dink\, Laugh\, Repeat
@@ -2423,7 +2626,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:62d7b73b3bf5521a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270309T210000Z
 DTEND:20270310T010000Z
 SUMMARY:Craft & Chat
@@ -2441,8 +2644,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:9312e21bdf7ea194@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270310T170000Z
+DTEND:20270310T180000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2cb384141a8c98f2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270312T060000Z
 DTEND:20270313T060000Z
 SUMMARY:His Gun and Her Vendor Show | 4th Annual
@@ -2460,7 +2681,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd91453024df2280@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270312T173000Z
 DTEND:20270312T183000Z
 SUMMARY:Sensory Story-Time
@@ -2478,7 +2699,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ccb32f8bc1bedd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270313T020000Z
 DTEND:20270313T033000Z
 SUMMARY:CTRL Play: Grades 6-8
@@ -2495,7 +2716,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:025f77bcfbeb8ff3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270313T060000Z
 DTEND:20270313T070000Z
 SUMMARY:McKenzie County Day of The Cowboy
@@ -2513,7 +2734,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae35ba6f148c3279@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270316T200000Z
 DTEND:20270317T000000Z
 SUMMARY:Craft & Chat
@@ -2531,8 +2752,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:6497ab14fbadd58b@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270317T160000Z
+DTEND:20270317T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c3c72b9d32b823a8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270319T163000Z
 DTEND:20270319T173000Z
 SUMMARY:Sensory Story-Time
@@ -2550,7 +2789,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc9c1ee68405adf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270320T030000Z
 DTEND:20270320T050000Z
 SUMMARY:Teen After Hours
@@ -2567,7 +2806,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2f761981c2e1419a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270323T200000Z
 DTEND:20270324T000000Z
 SUMMARY:Craft & Chat
@@ -2585,14 +2824,33 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:58bc96fdf2b99d9b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:d9d39f071299e947@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270324T160000Z
+DTEND:20270324T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f47d4dce184d34ce@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:University of Mary Baseball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nUniversity of Mary baseball heads to Southwest Min
- nesota State for a two-game series.\n\nListed by The Dickinson Press commu
- nity calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7798&sport_id=1
+DESCRIPTION:In person\n\nUniversity of Mary baseball plays a road series at
+  Southwest Minnesota State\, a conference matchup.\n\nListed by The Dickin
+ son Press community calendar\n\nhttps://goumary.com/calendar.aspx?game_id=
+ 7798&sport_id=1
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7798&sport_id=1
 GEO:47.13806;-102.33296
@@ -2601,7 +2859,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:934563e63276d89e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270326T163000Z
 DTEND:20270326T173000Z
 SUMMARY:Sensory Story-Time
@@ -2618,14 +2876,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:b1706b259355efcf@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:06564f973e8bd19e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:University of Mary Baseball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nUniversity of Mary baseball heads to Southwest Min
- nesota State for a two-game series.\n\nListed by The Dickinson Press commu
- nity calendar\n\nhttps://goumary.com/calendar.aspx?game_id=7800&sport_id=1
+DESCRIPTION:In person\n\nUniversity of Mary baseball plays a road series at
+  Southwest Minnesota State\, a conference matchup.\n\nListed by The Dickin
+ son Press community calendar\n\nhttps://goumary.com/calendar.aspx?game_id=
+ 7800&sport_id=1
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7800&sport_id=1
 GEO:47.13806;-102.33296
@@ -2634,7 +2893,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8cccff46ace00b0d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270330T200000Z
 DTEND:20270330T210000Z
 SUMMARY:Craft & Chat
@@ -2652,8 +2911,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:531633837de8ec2f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270331T160000Z
+DTEND:20270331T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cccccf26391fda0e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270402T163000Z
 DTEND:20270402T173000Z
 SUMMARY:Sensory Story-Time
@@ -2671,7 +2948,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:653dd526fb18d244@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Your Town Tour I Parmalee
@@ -2685,8 +2962,8 @@ CATEGORIES:North Dakota Tourism,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:3e632472f803fb9c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:19371f7dc50df573@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270404T000000Z
 DTEND:20270404T010000Z
 SUMMARY:Parmalee featuring Rogue Royal with special guests\, Breaking Eight
@@ -2701,7 +2978,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7edf8775bbda9211@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270405T150000Z
 DTEND:20270405T180000Z
 SUMMARY:Buccaneer Day!
@@ -2718,7 +2995,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ccb78d657336ec@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270406T200000Z
 DTEND:20270407T000000Z
 SUMMARY:Craft & Chat
@@ -2736,8 +3013,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:cd91aedbf05e1bda@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270407T160000Z
+DTEND:20270407T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0b243817fa7101d3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:TITANIC I The Musical
@@ -2752,7 +3047,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:12ab133cbb953676@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270409T163000Z
 DTEND:20270409T173000Z
 SUMMARY:Sensory Story-Time
@@ -2770,7 +3065,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:27e237f3ab27a740@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270410T030000Z
 DTEND:20270410T050000Z
 SUMMARY:Teen After Hours: Middle School Edition
@@ -2787,7 +3082,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1458bfe6e387b016@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270413T200000Z
 DTEND:20270413T210000Z
 SUMMARY:Craft & Chat
@@ -2805,8 +3100,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:71e3bd9fb10b2b3c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270414T160000Z
+DTEND:20270414T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:546ff8b5e653bf87@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270416T163000Z
 DTEND:20270416T173000Z
 SUMMARY:Sensory Story-Time
@@ -2824,7 +3137,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f655665b3b13eef9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270420T200000Z
 DTEND:20270421T000000Z
 SUMMARY:Craft & Chat
@@ -2842,8 +3155,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b12138caab289c8d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270421T160000Z
+DTEND:20270421T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:346afb272c2f115c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:"It's a Big Dill" Pickleball Tournament
@@ -2860,7 +3191,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f3bb9392dcab9456@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270423T163000Z
 DTEND:20270423T173000Z
 SUMMARY:Sensory Story-Time
@@ -2877,15 +3208,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:aa09275ff270f5ba@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:dae4c4279e7a95ec@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SBMC Bike and Car Show
-DESCRIPTION:In person\n\nA bike and car show for enthusiasts\, featuring a 
- mix of motorcycles and vehicles on display.\n\nListed by The Dickinson Pre
- ss community calendar\n\nhttps://abatend.com/calendar/sbmc-bike-and-car-sh
- ow/
+DESCRIPTION:In person\n\nA motorcycle and car show showcasing vehicles and 
+ local enthusiast culture. A good stop for fans of bikes\, cars\, and custo
+ m builds.\n\nListed by The Dickinson Press community calendar\n\nhttps://a
+ batend.com/calendar/sbmc-bike-and-car-show/
 LOCATION:Dickinson\, ND
 URL:https://abatend.com/calendar/sbmc-bike-and-car-show/
 GEO:46.87918;-102.78962
@@ -2894,7 +3225,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8c2036399c210623@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270427T200000Z
 DTEND:20270427T210000Z
 SUMMARY:Craft & Chat
@@ -2912,8 +3243,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e44b30291f290c43@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270428T160000Z
+DTEND:20270428T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5ea7fbeef654063e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20271031
 SUMMARY:Mdh Buck-Fifty Ultra Endurance Race
@@ -2930,7 +3279,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:50f5474e436f73b5@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270430T163000Z
 DTEND:20270430T173000Z
 SUMMARY:Sensory Story-Time
@@ -2948,7 +3297,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:edf5711f51e9aa1f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270501T010000Z
 DTEND:20270501T023000Z
 SUMMARY:CTRL Play: Grades 9-12
@@ -2965,7 +3314,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:beef747a5bd8e0a7@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270503T150000Z
 DTEND:20270503T180000Z
 SUMMARY:Buccaneer Day!
@@ -2982,7 +3331,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bf48d9a69317dc7f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270504T200000Z
 DTEND:20270504T210000Z
 SUMMARY:Craft & Chat
@@ -3000,8 +3349,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:75409c7d2cc8345d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270505T160000Z
+DTEND:20270505T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3b02592bdf7d6c53@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270507T163000Z
 DTEND:20270507T173000Z
 SUMMARY:Sensory Story-Time
@@ -3018,14 +3385,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:c3a72c6971a84873@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:432ce2b1e5b1a580@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270508T190000Z
 DTEND:20270508T200000Z
 SUMMARY:University of Mary Softball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nUniversity of Mary softball plays a doubleheader a
- t Southwest Minnesota State.\n\nListed by The Dickinson Press community ca
- lendar\n\nhttps://goumary.com/calendar.aspx?game_id=7918&sport_id=7
+DESCRIPTION:In person\n\nUniversity of Mary softball takes on Southwest Min
+ nesota State in a college doubleheader. Live college softball action.\n\nL
+ isted by The Dickinson Press community calendar\n\nhttps://goumary.com/cal
+ endar.aspx?game_id=7918&sport_id=7
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7918&sport_id=7
 GEO:47.13806;-102.33296
@@ -3033,14 +3401,15 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:2665f811324488f2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+UID:6219591b07fb557a@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
 DTSTART:20270508T210000Z
 DTEND:20270508T220000Z
 SUMMARY:University of Mary Softball at Southwest Minnesota State University
-DESCRIPTION:In person\n\nUniversity of Mary softball plays a doubleheader a
- t Southwest Minnesota State.\n\nListed by The Dickinson Press community ca
- lendar\n\nhttps://goumary.com/calendar.aspx?game_id=7919&sport_id=7
+DESCRIPTION:In person\n\nUniversity of Mary softball takes on Southwest Min
+ nesota State in a college doubleheader. Live college softball action.\n\nL
+ isted by The Dickinson Press community calendar\n\nhttps://goumary.com/cal
+ endar.aspx?game_id=7919&sport_id=7
 LOCATION:Marshall\, ND
 URL:https://goumary.com/calendar.aspx?game_id=7919&sport_id=7
 GEO:47.13806;-102.33296
@@ -3049,7 +3418,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:335686122473be99@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270511T200000Z
 DTEND:20270511T210000Z
 SUMMARY:Craft & Chat
@@ -3067,8 +3436,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d99912e881fe286e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270512T160000Z
+DTEND:20270512T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ced0a881c13998c8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:The 70's Show
@@ -3082,7 +3469,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8d9927956e05e55a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270514T000000Z
 DTEND:20270514T020000Z
 SUMMARY:One of these Nights: The Ultimate Tribute to the Eagles
@@ -3100,7 +3487,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:af54483695ad1177@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270514T163000Z
 DTEND:20270514T173000Z
 SUMMARY:Sensory Story-Time
@@ -3118,7 +3505,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a4af823cabfb8894@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270518T200000Z
 DTEND:20270518T210000Z
 SUMMARY:Craft & Chat
@@ -3136,8 +3523,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:d86620f2954f9a7d@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270519T160000Z
+DTEND:20270519T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b9fcdb819176d00b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270521T163000Z
 DTEND:20270521T173000Z
 SUMMARY:Sensory Story-Time
@@ -3155,7 +3560,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b0581994d2a9b584@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270525T200000Z
 DTEND:20270525T210000Z
 SUMMARY:Craft & Chat
@@ -3173,8 +3578,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b6338aa53db55a6e@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270526T160000Z
+DTEND:20270526T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:f2f3c2d20b7c5d67@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270812
 SUMMARY:Badlands Big Sticks Baseball
@@ -3189,7 +3612,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:56d2fca79173c975@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270528T163000Z
 DTEND:20270528T173000Z
 SUMMARY:Sensory Story-Time
@@ -3207,7 +3630,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d993c32850b06b3a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270601T200000Z
 DTEND:20270601T210000Z
 SUMMARY:Craft & Chat
@@ -3225,8 +3648,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b033644600c799c5@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270602T160000Z
+DTEND:20270602T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ca9217e1db819d50@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270604T163000Z
 DTEND:20270604T173000Z
 SUMMARY:Sensory Story-Time
@@ -3244,7 +3685,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6b75268650c8b495@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Williston Marathon
@@ -3261,7 +3702,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:97b232f836a63c6f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270608T200000Z
 DTEND:20270609T000000Z
 SUMMARY:Craft & Chat
@@ -3280,7 +3721,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:97a7c2629ad19ad8@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270614
 SUMMARY:North Dakota State High School Rodeo Finals
@@ -3295,8 +3736,26 @@ CATEGORIES:North Dakota Tourism,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:9dd93499f54edd19@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270609T160000Z
+DTEND:20270609T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0b9bd810d946a77f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:15th Annual Bakken BBQ
@@ -3311,7 +3770,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:288aaf4ad06b0226@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270611T163000Z
 DTEND:20270611T173000Z
 SUMMARY:Sensory Story-Time
@@ -3329,7 +3788,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:39fb5324138d4048@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270704
 SUMMARY:RoughriderDays Fair & Expo
@@ -3343,7 +3802,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cc7e922e52102501@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270615T200000Z
 DTEND:20270616T000000Z
 SUMMARY:Craft & Chat
@@ -3361,8 +3820,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:656a764c0badc168@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270616T160000Z
+DTEND:20270616T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3568e561488ab007@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270618T163000Z
 DTEND:20270618T173000Z
 SUMMARY:Sensory Story-Time
@@ -3380,7 +3857,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3b8ce63a64ce495a@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270628
 SUMMARY:Roughrider Days Fair & Expo: a Rodeo and so much more
@@ -3394,7 +3871,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e512a336952a5d63@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270622T200000Z
 DTEND:20270623T000000Z
 SUMMARY:Craft & Chat
@@ -3412,8 +3889,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f1b9d7f93af846ef@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270623T160000Z
+DTEND:20270623T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:6ee0f5d9feca5eeb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270625T163000Z
 DTEND:20270625T173000Z
 SUMMARY:Sensory Story-Time
@@ -3431,7 +3926,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9208a87ca32d7d84@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270629T200000Z
 DTEND:20270630T000000Z
 SUMMARY:Craft & Chat
@@ -3449,8 +3944,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:bd1b268a9667656c@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270630T160000Z
+DTEND:20270630T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:384a2df1df2a9589@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270705
 SUMMARY:Killdeer Mountain Roundup Rodeo 104th Annual PRCA Rodeo
@@ -3464,7 +3977,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7c85ea18e882b84b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:Killdeer Mountain Roundup Rodeo Concert
@@ -3480,7 +3993,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eba6bdefcdca7614@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270702T163000Z
 DTEND:20270702T173000Z
 SUMMARY:Sensory Story-Time
@@ -3498,7 +4011,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:165411827bd15b29@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Roughrider Days Fair & Expo I Fireworks
@@ -3514,7 +4027,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c661e133cc42824b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270706T200000Z
 DTEND:20270707T000000Z
 SUMMARY:Craft & Chat
@@ -3532,8 +4045,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2c824407cb701bae@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270707T160000Z
+DTEND:20270707T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0e0b1b238a017acd@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270731
 SUMMARY:Badlands Big Sticks I Bird Dogs Baseball
@@ -3548,7 +4079,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:926b232731a8ab2b@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270709T163000Z
 DTEND:20270709T173000Z
 SUMMARY:Sensory Story-Time
@@ -3566,7 +4097,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e10075004aea0cb0@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270713T200000Z
 DTEND:20270714T000000Z
 SUMMARY:Craft & Chat
@@ -3584,8 +4115,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eacbbbc85cfdd52f@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270714T160000Z
+DTEND:20270714T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:04c013ddaab918bb@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270716T163000Z
 DTEND:20270716T173000Z
 SUMMARY:Sensory Story-Time
@@ -3603,7 +4152,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:10d6f5dc1c1fdbe9@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270720T200000Z
 DTEND:20270721T000000Z
 SUMMARY:Craft & Chat
@@ -3621,8 +4170,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a0809e4ad16755d8@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270721T160000Z
+DTEND:20270721T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:36f67d1d3cf7cab4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270723T163000Z
 DTEND:20270723T173000Z
 SUMMARY:Sensory Story-Time
@@ -3640,7 +4207,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f1fb44cd894d8d@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270727T200000Z
 DTEND:20270728T000000Z
 SUMMARY:Craft & Chat
@@ -3658,8 +4225,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:80ecb3e1fa9c1d56@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270728T160000Z
+DTEND:20270728T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:4f9f4d8d2ebcdd6e@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270730T163000Z
 DTEND:20270730T173000Z
 SUMMARY:Sensory Story-Time
@@ -3677,7 +4262,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:653a04ec678f3587@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270803T200000Z
 DTEND:20270804T000000Z
 SUMMARY:Craft & Chat
@@ -3695,8 +4280,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a9bc46367c676749@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270804T160000Z
+DTEND:20270804T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3e3752029ff4309f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270806T163000Z
 DTEND:20270806T173000Z
 SUMMARY:Sensory Story-Time
@@ -3714,7 +4317,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3bf25a325a73708c@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270809T170000Z
 DTEND:20270809T180000Z
 SUMMARY:11th European Heart Congress
@@ -3730,7 +4333,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2c521affd45622fe@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270810T030000Z
 DTEND:20270810T040000Z
 SUMMARY:11th European Heart Congress
@@ -3747,7 +4350,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5744dd2a34b1aa47@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270810T200000Z
 DTEND:20270811T000000Z
 SUMMARY:Craft & Chat
@@ -3766,7 +4369,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ae9aad552f07a388@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270811T000000Z
 DTEND:20270811T010000Z
 SUMMARY:11th European Heart Congress
@@ -3783,7 +4386,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd1e833048ec6af2@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270811T150000Z
 DTEND:20270812T000000Z
 SUMMARY:3rd European Congress on Infectious Diseases & Immunology
@@ -3799,8 +4402,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:486e2ab291bc78fd@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270811T160000Z
+DTEND:20270811T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ec58e90280dc7771@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270813T163000Z
 DTEND:20270813T173000Z
 SUMMARY:Sensory Story-Time
@@ -3818,7 +4439,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:82231dfe6b3b5658@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270817T200000Z
 DTEND:20270818T000000Z
 SUMMARY:Craft & Chat
@@ -3836,8 +4457,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b6e6b689d94e2db1@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270818T160000Z
+DTEND:20270818T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:45bc07e669563045@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270820T163000Z
 DTEND:20270820T173000Z
 SUMMARY:Sensory Story-Time
@@ -3855,7 +4494,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e645d0b132e1143f@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270824T200000Z
 DTEND:20270825T000000Z
 SUMMARY:Craft & Chat
@@ -3873,8 +4512,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a2cb385c26531cc7@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270825T160000Z
+DTEND:20270825T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:a025904780339837@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270827T163000Z
 DTEND:20270827T173000Z
 SUMMARY:Sensory Story-Time
@@ -3892,7 +4549,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2850d524f96e21@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270831T200000Z
 DTEND:20270901T000000Z
 SUMMARY:Craft & Chat
@@ -3910,8 +4567,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b8332771ca273891@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270901T160000Z
+DTEND:20270901T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:32d4f7c94be2efc3@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270903T163000Z
 DTEND:20270903T173000Z
 SUMMARY:Sensory Story-Time
@@ -3929,7 +4604,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9e1caea391cbb321@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270907T200000Z
 DTEND:20270908T000000Z
 SUMMARY:Craft & Chat
@@ -3947,8 +4622,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7a873b347b646edc@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270908T160000Z
+DTEND:20270908T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:f02c804aea8b1ff4@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270910T163000Z
 DTEND:20270910T173000Z
 SUMMARY:Sensory Story-Time
@@ -3966,7 +4659,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:59f00fb709f03220@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270914T200000Z
 DTEND:20270915T000000Z
 SUMMARY:Craft & Chat
@@ -3984,8 +4677,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:0b23f6cb8d92f247@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270915T160000Z
+DTEND:20270915T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ef2cd37b3a178288@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270917T163000Z
 DTEND:20270917T173000Z
 SUMMARY:Sensory Story-Time
@@ -4003,7 +4714,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0ba5f3bea90cede6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270921T200000Z
 DTEND:20270922T000000Z
 SUMMARY:Craft & Chat
@@ -4021,8 +4732,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:45af64f220c72038@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270922T160000Z
+DTEND:20270922T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:27d35cc961685286@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270924T163000Z
 DTEND:20270924T173000Z
 SUMMARY:Sensory Story-Time
@@ -4040,7 +4769,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c02b003a8463dca@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20270928T200000Z
 DTEND:20270929T000000Z
 SUMMARY:Craft & Chat
@@ -4058,8 +4787,26 @@ CATEGORIES:The Dickinson Press community calendar,In person,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ac5b80f35f0f0e37@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20270929T160000Z
+DTEND:20270929T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:688ab56ed3a0a7f6@medoraevents.labs.trlibrary.com
-DTSTAMP:20261228T102524Z
+DTSTAMP:20261229T102456Z
 DTSTART:20271001T163000Z
 DTEND:20271001T173000Z
 SUMMARY:Sensory Story-Time
@@ -4068,6 +4815,24 @@ DESCRIPTION:In person\n\nToddlers and preschoolers listen to a story andthe
  me. Be prepared for messy learningand fun.\n\nListed by The Dickinson Pres
  s community calendar\n\nhttps://www.roundupweb.com/page/calendar-of-events
  /080320111801803660374.html
+LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
+URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
+ 4.html
+GEO:47.10399876;-104.71587937
+CATEGORIES:The Dickinson Press community calendar,In person,Event
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d55f501172cdf9e7@medoraevents.labs.trlibrary.com
+DTSTAMP:20261229T102456Z
+DTSTART:20271006T160000Z
+DTEND:20271006T170000Z
+SUMMARY:Baby Bookworm
+DESCRIPTION:In person\n\nThis story-time is geared towards children ages0 m
+ onths to 3 years. Interactive stories are read to the infants andtoddlers.
+  Children engage in songs\,rhymes\, finger-plays\, bounces\, and more.\n\n
+ Listed by The Dickinson Press community calendar\n\nhttps://www.roundupweb
+ .com/page/calendar-of-events/080320111801803660374.html
 LOCATION:Glendive Public Library\, 200 S Kendrick Ave\, Glendive\, MT
 URL:https://www.roundupweb.com/page/calendar-of-events/08032011180180366037
  4.html
