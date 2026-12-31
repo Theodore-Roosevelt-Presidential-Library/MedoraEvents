@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-28",
+ "fetched": "2026-12-31",
  "events": [
   {
    "source": "ndtourism",
    "source_event_id": "room-sixty-years-front-lines-history",
    "title": "In the Room: Sixty Years on the Front Lines of History",
-   "start": "2026-12-28",
+   "start": "2026-12-31",
    "end": "2027-01-10",
    "all_day": true,
    "timezone": "America/Denver",
@@ -45,7 +45,7 @@
    "extra": {
     "ndtourism_url": "https://www.ndtourism.com/medora/events/top-events-legendary-featured/room-sixty-years-front-lines-history"
    },
-   "id": "094194b50634643e",
+   "id": "a599e605c0503e74",
    "summary": "",
    "source_name": "North Dakota Tourism"
   },
