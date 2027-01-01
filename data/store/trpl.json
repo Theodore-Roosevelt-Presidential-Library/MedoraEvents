@@ -1,57 +1,6 @@
 {
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "events": [
-  {
-   "source": "trpl",
-   "source_event_id": "free-final-hour",
-   "title": "Free Final Hour",
-   "start": "2026-12-31T15:00:00-07:00",
-   "end": "2026-12-31T16:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
-   "description": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-06/TRPL-MainGuest_Threefold-004.jpg.webp?h=2b7c700d&itok=Djn5AJa8",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": 0.0,
-   "price_max": 0.0,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "program",
-   "categories": [
-    "Daily Activity"
-   ],
-   "audiences": [
-    "All Ages"
-   ],
-   "recurring": true,
-   "series_id": "c11d7fcc3324",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Accessible for all",
-   "extra": {
-    "room": "Accessibility",
-    "setting": "Indoor"
-   },
-   "id": "bb8225bf13563d68",
-   "summary": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
-   "source_name": "Theodore Roosevelt Presidential Library"
-  },
   {
    "source": "trpl",
    "source_event_id": "free-final-hour",
@@ -4946,7 +4895,26 @@
     "hours": [
      "Oct 02–Nov 30: Tue – Fri 9:00 am – 4:00 pm",
      "Oct 03–Nov 30: Sun, Sat 9:00 am – 6:00 pm",
-     "Dec 02–Jan 10: Sun, Wed – Sat 10:00 am – 4:00 pm"
+     "Dec 01–Dec 01: Tue 9:00 am – 4:00 pm",
+     "Dec 02–Dec 02: Wed 9:00 am – 4:00 pm",
+     "Dec 02–Jan 10: Sun, Wed – Sat 10:00 am – 4:00 pm",
+     "Dec 03–Dec 03: Thu 9:00 am – 4:00 pm",
+     "Dec 04–Dec 04: Fri 9:00 am – 4:00 pm",
+     "Dec 08–Dec 08: Tue 9:00 am – 4:00 pm",
+     "Dec 09–Dec 09: Wed 9:00 am – 4:00 pm",
+     "Dec 10–Dec 10: Thu 9:00 am – 4:00 pm",
+     "Dec 11–Dec 11: Fri 9:00 am – 4:00 pm",
+     "Dec 15–Dec 15: Tue 9:00 am – 4:00 pm",
+     "Dec 16–Dec 16: Wed 9:00 am – 4:00 pm",
+     "Dec 17–Dec 17: Thu 9:00 am – 4:00 pm",
+     "Dec 18–Dec 18: Fri 9:00 am – 4:00 pm",
+     "Dec 22–Dec 22: Tue 9:00 am – 4:00 pm",
+     "Dec 23–Dec 23: Wed 9:00 am – 4:00 pm",
+     "Dec 24–Dec 24: Thu 9:00 am – 4:00 pm",
+     "Dec 25–Dec 25: Fri 9:00 am – 4:00 pm",
+     "Dec 29–Dec 29: Tue 9:00 am – 4:00 pm",
+     "Dec 30–Dec 30: Wed 9:00 am – 4:00 pm",
+     "Dec 31–Dec 31: Thu 9:00 am – 4:00 pm"
     ]
    },
    "id": "72ffbb8a6f6a8fea",
@@ -5512,57 +5480,6 @@
    },
    "id": "f8dd31545e4ecd3e",
    "summary": "Every decision a president makes abroad is a trade. This 60-minute guided tour of the Theodore Roosevelt Presidential Library looks at three of Roosevelt's biggest choices: making Britain a partner instead of a rival…",
-   "source_name": "Theodore Roosevelt Presidential Library"
-  },
-  {
-   "source": "trpl",
-   "source_event_id": "theodore-roosevelt-and-american-empire-tour",
-   "title": "Theodore Roosevelt and American Empire Tour",
-   "start": "2027-01-06T15:00:00-07:00",
-   "end": "2027-01-06T16:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
-   "description": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-11/roosevelt_and_the_canal.jpg.webp?h=32751ef5&itok=rfSf4npc",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": 0.0,
-   "price_max": 0.0,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "tour",
-   "categories": [
-    "Specialty Tour"
-   ],
-   "audiences": [
-    "All Ages"
-   ],
-   "recurring": true,
-   "series_id": "1b43374f83cb",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Accessible for all",
-   "extra": {
-    "room": "West Lobby",
-    "setting": "Indoor"
-   },
-   "id": "ea55fc3b5299b8c8",
-   "summary": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
    "source_name": "Theodore Roosevelt Presidential Library"
   },
   {
