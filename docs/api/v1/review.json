@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:23:29+00:00",
+ "generated": "2027-01-02T10:23:49+00:00",
  "site": "https://medoraevents.labs.trlibrary.com",
  "fields": "https://medoraevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://medoraevents.labs.trlibrary.com/api/v1/sources.json",
@@ -66,7 +66,7 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Dickinson, ND",
    "area": "nearby",
    "area_label": "Out of Medora",
@@ -144,7 +144,7 @@
     }
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Medora, ND",
    "area": "medora",
    "area_label": "In Medora",
@@ -214,7 +214,7 @@
     }
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Dickinson, ND",
    "area": "nearby",
    "area_label": "Out of Medora",
